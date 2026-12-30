@@ -1,4 +1,3 @@
-Laptop won't charge: what to check first
 No sound from your computer: check the output device
 Second monitor not detected: cable, input, then display settings
 Laptop getting hot: vents, soft surfaces and busy apps

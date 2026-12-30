@@ -1,0 +1,38 @@
+{
+ "format": "short",
+ "youtube": {
+  "title": "Laptop won't charge? Check these three things",
+  "description": "Start with the simple checks that do not need any tools or software. Stop and involve IT if the charger, port, or battery may be faulty.\n\nPractise with a timed drill: https://fifteen-minute-fix.lovable.app\n\n#ITSupport #Laptop #Charging\n\n© 2027 Kayle McCarthy, 15-Minute Fix. Please don't re-upload."
+ },
+ "skool": {
+  "title": "Laptop won't charge?",
+  "post": "Before asking IT for help, which charging check would you try first: the cable, the power socket, or the charger indicator?"
+ },
+ "scenes": [
+  {
+   "chapter": "Quick checks",
+   "title": "Start without opening it",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Laptop will not charge? Start at the plug. Check the laptop, charger and wall socket. Make sure every connection is firm. Try another working socket. Never use damaged equipment.",
+     "show": "Check every connection"
+    },
+    {
+     "say": "Next, look for a charger or laptop indicator light. Check the cable and plug for damage. If a cable is frayed or hot, unplug it and stop.",
+     "show": "Check the light and cable"
+    },
+    {
+     "say": "If available, try one compatible charger on the laptop, or this charger on another compatible laptop. Never mix parts without checking their specifications.",
+     "show": "Test only compatible parts"
+    },
+    {
+     "say": "For work laptops, involve IT instead of opening the device or replacing parts. What charging check will you try first?",
+     "show": "Ask IT for work devices"
+    }
+   ]
+  }
+ ],
+ "footer": "15-Minute Fix",
+ "by": "copilot"
+}
