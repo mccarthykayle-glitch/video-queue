@@ -1,0 +1,416 @@
+{
+ "format": "wide",
+ "footer": "15-Minute Fix",
+ "youtube": {
+  "title": "Laptop slow after startup? Find the cause, step by step",
+  "description": "Your laptop reaches the desktop, then crawls for minutes. This lesson shows how to see what is keeping it busy, how to stop apps opening by themselves, and how to tell when the problem is something else.\n\n{chapters}\n\nPractise with a timed drill: https://fifteen-minute-fix.lovable.app\n\n#Windows #ITSupport #TechTips\n\n© 2027 Kayle McCarthy, 15-Minute Fix. Please don't re-upload."
+ },
+ "skool": {
+  "title": "Slow for ten minutes, then fine",
+  "post": "A user says their laptop is slow for ten minutes every morning, then works normally all day. Task Manager shows the disk at 100% during that time. What do you check first, what would you change, and what would you leave alone? Say why."
+ },
+ "scenes": [
+  {
+   "chapter": "The problem",
+   "title": "Slow after you sign in",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "You sign in, the desktop appears, and then nothing wants to open. You click, you wait, and you click again."
+    },
+    {
+     "say": "Many people decide at this point that the laptop is finished. Often it is only busy.",
+     "show": "Slow is often just busy"
+    },
+    {
+     "say": "A busy laptop and a worn out laptop feel the same from the chair. The difference is easy to see once you know where to look."
+    },
+    {
+     "say": "In this lesson we find out what the laptop is doing, before we change anything.",
+     "show": "Look first, change second"
+    }
+   ]
+  },
+  {
+   "chapter": "The problem",
+   "title": "What you will be able to do",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "By the end, you will be able to do three things."
+    },
+    {
+     "say": "Measure what is slowing the laptop down after you sign in.",
+     "show": "Measure the slow part"
+    },
+    {
+     "say": "Choose which apps are allowed to open by themselves.",
+     "show": "Choose what opens at startup"
+    },
+    {
+     "say": "And decide when the cause is something else, such as low storage or a waiting update.",
+     "show": "Know when it is something else"
+    },
+    {
+     "say": "If this is a work laptop, ask your IT team before you switch anything off. Some startup apps are there to protect it.",
+     "show": "Work laptop? Ask IT first"
+    }
+   ]
+  },
+  {
+   "chapter": "How startup works",
+   "title": "Two parts to starting up",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Starting a laptop has two parts, and it helps to keep them apart."
+    },
+    {
+     "say": "In the first part, Windows itself loads. This ends when you can sign in.",
+     "show": "Part 1: Windows loads"
+    },
+    {
+     "say": "In the second part, your own apps load. Chat apps, cloud storage, music players and update checkers can all open at once.",
+     "show": "Part 2: your apps load"
+    },
+    {
+     "say": "So ask one question. Is it slow before the sign in screen, or after it?",
+     "show": "Slow before or after sign-in?"
+    },
+    {
+     "say": "Today is about the second part, because that is the part a beginner can safely change."
+    }
+   ]
+  },
+  {
+   "chapter": "How startup works",
+   "title": "Why many small apps add up",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Think of a narrow doorway. One person walks through quickly. Twenty people arriving together have to queue."
+    },
+    {
+     "say": "Your laptop has the same kind of queue. Each app wants the processor, the memory and the disk at the same moment.",
+     "show": "Every app wants the same parts"
+    },
+    {
+     "say": "No single app has to be broken. The crowd is the problem.",
+     "show": "The crowd is the problem"
+    },
+    {
+     "say": "That is why removing a few people from the queue can help, even when every app is a good one."
+    }
+   ]
+  },
+  {
+   "chapter": "Easy checks",
+   "title": "Check one: restart properly",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Start with the easiest check. Restart the laptop, using Restart and not Shut down.",
+     "show": "Use Restart, not Shut down"
+    },
+    {
+     "say": "On many Windows laptops, shutting down saves part of the system to make the next start quicker. Restart begins fresh.",
+     "show": "Restart begins fresh"
+    },
+    {
+     "say": "Save your work first, because a restart closes everything.",
+     "show": "Save your work first"
+    },
+    {
+     "say": "If the laptop is quick after one restart, a stuck program may have been the cause. Watch it for a few days before you change more."
+    }
+   ]
+  },
+  {
+   "chapter": "Easy checks",
+   "title": "Check two: time it",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Now measure. You need a number, so that you can tell later whether anything improved.",
+     "show": "Get a number first"
+    },
+    {
+     "say": "Restart again. Start a timer when you sign in. Stop it when a simple app, such as Notepad, opens without a delay.",
+     "show": "Time from sign-in to a usable laptop"
+    },
+    {
+     "say": "Write the time down, and note whether the charger was plugged in. Some laptops run slower on battery to save power.",
+     "show": "Note: charger in or out?"
+    },
+    {
+     "say": "Test the same way each time. If you change the test, you cannot compare the results."
+    }
+   ]
+  },
+  {
+   "chapter": "Look inside",
+   "title": "Check three: open Task Manager",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Next, look at what is busy. Press Control, Shift and Escape together to open Task Manager.",
+     "show": "Ctrl + Shift + Esc"
+    },
+    {
+     "say": "Open the Processes page. You will see columns for {CPU|C P U}, memory, disk and network.",
+     "show": "Processes page"
+    },
+    {
+     "say": "Click the name of a column to sort by it. The busiest app moves to the top.",
+     "show": "Click a column to sort it"
+    },
+    {
+     "say": "Do this in the first minutes after signing in, while the laptop is still slow. Later on, the evidence is gone.",
+     "show": "Look while it is slow"
+    },
+    {
+     "say": "Only look for now. Do not end anything you do not recognise, because it may belong to Windows."
+    }
+   ]
+  },
+  {
+   "chapter": "Look inside",
+   "title": "Read the columns",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Each column points in a different direction, so read them one at a time."
+    },
+    {
+     "say": "High {CPU|C P U} means something is working hard. If it drops after a minute or two, that is normal after signing in.",
+     "show": "High CPU: something is working hard"
+    },
+    {
+     "say": "High memory, with only a few apps open, means that too much is loaded at once.",
+     "show": "High memory: too much is loaded"
+    },
+    {
+     "say": "A disk that stays near one hundred per cent means that apps are waiting for files. This is common on older laptops with a hard disk.",
+     "show": "High disk: apps wait for files"
+    },
+    {
+     "say": "Write down the top two names. You will use them in the next check.",
+     "show": "Write down the top two"
+    }
+   ]
+  },
+  {
+   "chapter": "Startup apps",
+   "title": "Check four: the startup list",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Now see which apps open by themselves. In Task Manager, find the page called Startup apps. In some versions it is just called Startup.",
+     "show": "Task Manager: Startup apps"
+    },
+    {
+     "say": "Each app has a status, enabled or disabled. Many also have a startup impact, such as low or high.",
+     "show": "Look at status and impact"
+    },
+    {
+     "say": "Impact is a rough guide to how much work the app adds when you sign in. It does not say that the app is bad."
+    },
+    {
+     "say": "If an app says not measured, Windows has no figure for it yet. That is not a warning.",
+     "show": "Not measured is not a warning"
+    }
+   ]
+  },
+  {
+   "chapter": "Startup apps",
+   "title": "What can wait, and what should stay",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Before you switch anything off, sort the list into three groups."
+    },
+    {
+     "say": "The first group can wait. Music players, game launchers and chat apps you rarely use can open when you need them.",
+     "show": "Can wait: music, games, rare chat apps"
+    },
+    {
+     "say": "The second group should stay. That is security software, and anything that helps you see, hear, type or point.",
+     "show": "Keep: security and accessibility"
+    },
+    {
+     "say": "The third group is things you do not recognise. Look up the name and the publisher first, and leave it alone until you know.",
+     "show": "Unknown: look it up first"
+    },
+    {
+     "say": "Be careful with cloud storage. If you switch it off, your files may stop syncing until you open it yourself.",
+     "show": "Cloud storage: files may stop syncing"
+    }
+   ]
+  },
+  {
+   "chapter": "Startup apps",
+   "title": "Change one thing at a time",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Pick one app from the first group. Select it, and choose Disable.",
+     "show": "Choose one app, then Disable"
+    },
+    {
+     "say": "Disable does not remove the app. It only stops it opening by itself, and you can choose Enable to put it back.",
+     "show": "Disable is not uninstall"
+    },
+    {
+     "say": "Restart, and time it again in the same way as before.",
+     "show": "Restart and time it again"
+    },
+    {
+     "say": "If it is quicker, you have a result. If nothing changed, put it back and try the next one.",
+     "show": "No change? Put it back"
+    }
+   ]
+  },
+  {
+   "chapter": "Other causes",
+   "title": "Check five: storage and updates",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "If the startup list is short and the laptop is still slow, look at two other common causes."
+    },
+    {
+     "say": "The first is storage. Open Settings, then System, then Storage. A nearly full drive leaves Windows little room to work.",
+     "show": "Settings > System > Storage"
+    },
+    {
+     "say": "The second is updates. Open Windows Update in Settings, and see if something is downloading or waiting for a restart.",
+     "show": "Settings > Windows Update"
+    },
+    {
+     "say": "An update can keep a laptop busy for a while. Let it finish with the charger plugged in, then test again.",
+     "show": "Let updates finish, then test"
+    }
+   ]
+  },
+  {
+   "chapter": "Other causes",
+   "title": "When software is not the answer",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Sometimes the checks point to the laptop itself."
+    },
+    {
+     "say": "If the disk stays busy long after startup, day after day, the drive may be old and slow, or it may be starting to fail.",
+     "show": "Disk always busy? The drive may be the cause"
+    },
+    {
+     "say": "If you also hear clicking, or files go missing, back up your important files first and get help.",
+     "show": "Clicking or lost files? Back up first"
+    },
+    {
+     "say": "Opening the laptop is not part of this lesson. A repair shop or your IT team can test the parts safely.",
+     "show": "Leave the inside to a technician"
+    }
+   ]
+  },
+  {
+   "chapter": "Practice",
+   "title": "Practice case one",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Try two cases. In the first, a student says that the laptop is slow for five minutes after signing in, and then it is fine."
+    },
+    {
+     "say": "In Task Manager, a game launcher and a music player are near the top, and both are enabled at startup.",
+     "show": "Game launcher and music player: enabled"
+    },
+    {
+     "say": "What would you change first, and how would you prove that it helped?",
+     "show": "What would you change first?",
+     "pause": 3
+    },
+    {
+     "say": "Disable one of them, restart, and time it again. Both can wait until they are needed, and the timer is your proof.",
+     "show": "One change, then time it"
+    }
+   ]
+  },
+  {
+   "chapter": "Practice",
+   "title": "Practice case two",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "In the second case, somebody has a work laptop that is slow all day, not only after signing in."
+    },
+    {
+     "say": "The startup list is short. The drive is almost full, and an update is waiting for a restart.",
+     "show": "Drive almost full, update waiting"
+    },
+    {
+     "say": "Is this a startup problem?",
+     "show": "Is it a startup problem?",
+     "pause": 3
+    },
+    {
+     "say": "Probably not, because it is slow all day. Report the full drive and the waiting update to the IT team, and send them what you saw.",
+     "show": "Slow all day: look beyond startup"
+    }
+   ]
+  },
+  {
+   "chapter": "Write it down",
+   "title": "A note you can reuse",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Good support work leaves a note. Yours can be four short lines."
+    },
+    {
+     "say": "When it is slow, and for how long.",
+     "show": "1. When, and for how long"
+    },
+    {
+     "say": "What was at the top in Task Manager.",
+     "show": "2. Top names in Task Manager"
+    },
+    {
+     "say": "The one thing you changed.",
+     "show": "3. What you changed"
+    },
+    {
+     "say": "And the time before and after. If you need help later, this note saves everybody from starting again.",
+     "show": "4. Time before and after"
+    }
+   ]
+  },
+  {
+   "chapter": "Recap",
+   "title": "The order to remember",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Here is the whole lesson in one go."
+    },
+    {
+     "say": "Restart, and time it. Then look in Task Manager while the laptop is still slow.",
+     "show": "Restart, time it, look"
+    },
+    {
+     "say": "Disable one startup app at a time, and test after each change.",
+     "show": "One change at a time"
+    },
+    {
+     "say": "If that does not help, check the storage and the updates.",
+     "show": "Then storage and updates"
+    },
+    {
+     "say": "Now open your own startup list, but do not change it yet. Which app on it surprised you? Tell me in the comments.",
+     "show": "Which app surprised you?"
+    }
+   ]
+  }
+ ]
+}

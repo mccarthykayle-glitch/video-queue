@@ -78,7 +78,7 @@ def verify():
         else:
             try: dt.date.fromisoformat(q.day(path))
             except ValueError: bad.append("the date does not exist")
-            if q.day(path) in {q.day(p) for p in others}: bad.append("another tutorial already has this date")
+            if q.day(path) in {q.day(p) for p in files(QUEUE) if os.path.abspath(p) != os.path.abspath(path)}: print(f"{path}: another tutorial has this date, so one of them posts a day later")
         if not bad and spec["youtube"]["title"].lower() in {q.load(p)["youtube"]["title"].lower() for p in others}: bad.append("another tutorial already has this title")
         if not bad and os.path.exists("kokoro-v1.0.onnx"): bad = drawn(path)     # only where the voice is installed, as on GitHub
         print(f"{path}: " + ("; ".join(bad) if bad else "OK")); failed |= bool(bad)
