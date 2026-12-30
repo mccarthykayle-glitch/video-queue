@@ -4,6 +4,6 @@
   "features": { "ghcr.io/devcontainers/features/github-cli:1": {} },
   "customizations": {
     "vscode": { "extensions": ["GitHub.copilot-chat", "GitHub.vscode-pull-request-github"] },
-    "codespaces": { "openFiles": ["ask-copilot.txt"] }
+    "codespaces": { "openFiles": ["ask-copilot.txt", "AGENTS.md"] }
   }
 }

@@ -1,0 +1,58 @@
+{
+ "format": "short",
+ "youtube": {
+  "title": "Printer says offline? Try this order",
+  "description": "Offline means your computer can't reach the printer. Check the power, the network and the queue, in that order.\n\nPractise with a timed drill: https://fifteen-minute-fix.lovable.app\n\n#Printer #ITSupport #TechTips\n\n© 2027 Kayle McCarthy, 15-Minute Fix. Please don't re-upload."
+ },
+ "skool": {
+  "title": "One user or everyone?",
+  "post": "One person says the office printer is offline, but everyone else can print. What does that tell you, and what would you check first?"
+ },
+ "scenes": [
+  {
+   "chapter": "Offline",
+   "title": "Offline, but it's switched on",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "The printer is on, but your computer says offline. They've lost touch with each other.",
+     "show": "The computer can't reach it"
+    }
+   ]
+  },
+  {
+   "chapter": "In order",
+   "title": "Power, network, queue",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "First, turn the printer off and unplug it. Wait thirty seconds, then start it again.",
+     "show": "1. Off, wait 30 seconds, on"
+    },
+    {
+     "say": "Next, check that the printer and the computer are on the same Wi-Fi. A guest network often won't work.",
+     "show": "2. Same Wi-Fi for both?"
+    },
+    {
+     "say": "Then open the print queue and cancel any stuck jobs.",
+     "show": "3. Clear stuck print jobs"
+    },
+    {
+     "say": "Is it an office printer? Tell the {IT|I T} team instead of changing it.",
+     "show": "Office printer? Tell IT"
+    }
+   ]
+  },
+  {
+   "chapter": "Remember",
+   "title": "Power, network, queue",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Which one fixed yours: power, network or queue?"
+    }
+   ]
+  }
+ ],
+ "footer": "15-Minute Fix"
+}

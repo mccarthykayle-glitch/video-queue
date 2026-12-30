@@ -1,0 +1,69 @@
+{
+ "comments": {
+  "short": "What would you check first? Tell me below 👇",
+  "tutorial": "Which step was new to you, or where did you get stuck? Tell me below and I'll help 👇",
+  "videos": {}
+ },
+ "posts": [
+  {
+   "title": "Connected, but nothing loads",
+   "post": "A laptop says \"Wi-Fi connected\", but no websites load. Other devices on the same Wi-Fi work fine.\n\nWhat are your first three checks, and why that order?",
+   "answer": "Other devices work, so start with the laptop, not the router.\n1. Check its address with ipconfig. If it starts with 169.254, it never got one from the network.\n2. Ping the router. If that fails, the fault is between the laptop and the router.\n3. Ping 8.8.8.8, then try a website by name. If the number works and the name does not, look at DNS.\n\nThe order goes from near to far, so the first failure shows you where to look."
+  },
+  {
+   "title": "The account that keeps locking",
+   "post": "You reset someone's password and unlock their account. Ten minutes later it is locked again. They swear they are typing it correctly.\n\nWhat do you suspect?",
+   "answer": "Something is probably still using the old password. Check their phone's email app, saved passwords, mapped drives, and any other computer where they are still signed in. If none of those explain it, treat it as a possible attack and tell your security team."
+  },
+  {
+   "title": "\"My computer is slow\"",
+   "post": "Someone says: \"My computer is slow.\" That is the whole ticket.\n\nWhich three questions do you ask first?",
+   "answer": "1. Is everything slow, or one app or website?\n2. When did it start, and did anything change around then?\n3. Is it slow all the time, or only at certain moments?\n\nThe answers tell you whether to look at one app, the network or the whole computer. Then open Task Manager and see what is busy."
+  },
+  {
+   "title": "Sound gone after a new monitor",
+   "post": "A user plugs in a new monitor and the laptop speakers go silent. Nothing is broken.\n\nWhat happened?",
+   "answer": "Windows may have switched the sound to the monitor. A monitor connected by HDMI or DisplayPort can appear as a sound device, even if it has no speakers. Click the speaker icon, open the list of outputs and choose the laptop speakers."
+  },
+  {
+   "title": "They clicked the link",
+   "post": "A colleague says: \"I clicked a link in a strange email and typed in my password.\"\n\nWhat do you do in the first five minutes?",
+   "answer": "1. Thank them for speaking up. Blame makes the next person stay quiet.\n2. Tell the IT or security team straight away.\n3. Change the password from a different, trusted device, and anywhere else it was used.\n4. Keep the email, because the security team may need it.\n5. Say no to any sign-in prompt they did not start."
+  },
+  {
+   "title": "Works on mobile data, not on Wi-Fi",
+   "post": "One website opens on a phone's mobile data, but not on the office Wi-Fi. Every other site is fine on both.\n\nWhere is the fault most likely to be?",
+   "answer": "The site is up, because mobile data reaches it. So look at what the office network does differently: a web filter or firewall blocking it, or the office DNS giving a wrong or old answer. Compare the nslookup result on both networks. If it is blocked on purpose, ask the network team. Do not work around it."
+  },
+  {
+   "title": "Fix this ticket",
+   "post": "Here is a real-sounding ticket: \"Printer not working. Please fix ASAP.\"\n\nRewrite it so that someone could start work without calling the user.",
+   "answer": "One good version:\n\"Since 9 am today, Thandi in Accounts cannot print to the second-floor printer. It shows as offline on her PC. Two colleagues can print to it. She has restarted her PC. She needs payslips printed by 2 pm.\"\n\nIt says who, what, since when, who else is affected, what was tried and how urgent it is."
+  },
+  {
+   "title": "VPN on, shared drive missing",
+   "post": "The VPN says connected. Websites work. The shared drive will not open.\n\nWhat do you check next?",
+   "answer": "Websites may not use the VPN at all, so they prove little. Try another work-only system. If that fails too, suspect the VPN connection. If it works, try the file server by its full name. If the name is not found, look at DNS. If you get \"access denied\", it is permissions, not the network."
+  },
+  {
+   "title": "The wrong date",
+   "post": "A computer's clock is two years behind. Suddenly many secure websites show certificate warnings.\n\nWhy would the clock do that?",
+   "answer": "A website's certificate is only valid between two dates. If the clock says it is two years ago, the certificate looks as if it has not started yet, so the browser warns you. Set the time to update automatically. If it is wrong again after the PC has been unplugged, a weak motherboard battery is a common cause."
+  },
+  {
+   "title": "Second screen not found",
+   "post": "A second monitor shows \"No signal\". The laptop screen is fine.\n\nPut these in order: update the driver, check the cable, check the monitor's input, press Windows + P.",
+   "answer": "1. Check the cable at both ends.\n2. Check that the monitor is set to the right input.\n3. Press Windows + P and choose Extend or Duplicate.\n4. Look at the driver.\n\nStart with what is quick and changes nothing. Swapping in a cable that you know works is a very useful test."
+  },
+  {
+   "title": "One user or everyone?",
+   "post": "Three calls in five minutes: nobody on the third floor can get online. The other floors are fine.\n\nDo you start with a laptop? If not, where?",
+   "answer": "Not with a laptop. Ask what those people share. One floor going down together points to shared equipment, such as the switch or Wi-Fi access points for that floor, or its power. Raise it as one incident, tell people that you know, and pass it to the network team."
+  },
+  {
+   "title": "The fix worked. Now what?",
+   "post": "You restart a service and the problem goes away. The user is happy.\n\nAre you finished? What would you still do before closing the ticket?",
+   "answer": "1. Ask the user to test the exact thing that failed.\n2. Write down what was wrong, what you did and how you checked it.\n3. Look for a pattern. If it has happened before, a restart is hiding the real cause, so raise it.\n\nGood notes save the next person from starting again."
+  }
+ ]
+}

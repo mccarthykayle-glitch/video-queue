@@ -1,8 +1,8 @@
 """The daily queue. Commands: make (next due video), skool (send today's Skool post), add (queue a script from an issue), verify (check script files)."""
-import datetime as dt, glob, html, json, os, re, shutil, subprocess, sys, urllib.error, urllib.parse, urllib.request
+import datetime as dt, glob, html, json, os, re, shutil, subprocess, sys, time, urllib.error, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 from email.utils import format_datetime
-from payment_queue import paypal
+from paypal import paypal, sponsor
 
 REPO = os.environ.get("GITHUB_REPOSITORY", "")
 OWNER = os.environ.get("GITHUB_REPOSITORY_OWNER") or REPO.split("/")[0]
@@ -23,8 +23,13 @@ def issue(title, body): print(gh("issue", "create", "-R", REPO, "--title", title
 def commit(message):
     run("git", "add", "-A")
     if subprocess.run(["git", "diff", "--cached", "--quiet"]).returncode == 0: return
-    run("git", "-c", "user.name=github-actions[bot]", "-c", "user.email=41898282+github-actions[bot]@users.noreply.github.com", "commit", "-qm", message)
-    run("git", "pull", "-q", "--rebase"); run("git", "push", "-q")
+    me = ("-c", "user.name=github-actions[bot]", "-c", "user.email=41898282+github-actions[bot]@users.noreply.github.com")
+    run("git", *me, "commit", "-qm", message)
+    for wait in (2, 5, 10, 20, 0):   # another job may be saving at the same moment
+        run("git", *me, "pull", "-q", "--rebase")   # the rebase makes a new commit, so it needs a name too
+        if subprocess.run(["git", "push", "-q"]).returncode == 0: return
+        time.sleep(wait)
+    sys.exit("could not save the change to GitHub after 5 tries")
 
 def check(spec):
     """Reasons that a script cannot be queued. Empty means it is fine."""
@@ -61,6 +66,7 @@ def write_feed(items):
     open("feed.xml", "w", encoding="utf-8").write(f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>15-Minute Fix video queue</title><link>https://github.com/{REPO}</link><description>New videos, ready for YouTube</description>\n' + "\n".join(items) + "\n</channel></rss>\n")
 
 def make():
+    sponsor()
     due = [p for p in sorted(glob.glob("queue/*.json")) if day(p) <= today]
     if due and not any(load(p).get("made") == today for p in glob.glob("done/*.json")):   # one a day
         path = due[0]; slug = os.path.basename(path)[:-5]; spec = load(path)
@@ -72,14 +78,21 @@ def make():
         if os.environ.get("YOUTUBE_VIA") != "github": add_to_feed(spec, slug, os.path.getsize(f"{slug}.mp4"))   # Zapier posts from the feed
         spec["made"] = today; os.remove(path); save(f"done/{slug}.json", spec)
         commit(f"Make {slug}"); print("made", slug)
-    else: print("nothing is due")
+    else: commit("Update the Sponsor button"); print("nothing is due")
     left = len(glob.glob("queue/*.json"))
     if left < 5 and not json.loads(gh("issue", "list", "-R", REPO, "--state", "open", "--search", "in:title Queue is running low", "--json", "number")):
         issue(f"Queue is running low: {left} left", f"@{OWNER} only {left} videos are left in the queue.\n\n1. Copy the request below into Claude (the free plan works) and fill in the topic and date.\n2. Paste the script here: https://github.com/{REPO}/issues/new?template=queue-a-video.yml\n\n```text\n{open('ask-claude.txt').read()}\n```")
 
-def on_channel():
+def channel_feed():
+    """The channel's public feed. YouTube sometimes refuses it for a short time, so try for about five minutes."""
     req = urllib.request.Request(f"https://www.youtube.com/feeds/videos.xml?channel_id={CHANNEL}", headers={"User-Agent": "Mozilla/5.0"})
-    root = ET.fromstring(urllib.request.urlopen(req, timeout=30).read())
+    for wait in (10, 30, 60, 90, 120, 0):
+        try: return ET.fromstring(urllib.request.urlopen(req, timeout=30).read())
+        except (OSError, ET.ParseError) as e: problem = e; print("the channel feed did not answer:", e); time.sleep(wait)
+    sys.exit(f"YouTube's channel feed is not answering ({problem}). Nothing is lost: run this again later.")
+
+def on_channel():
+    root = channel_feed()
     n = {"a": "http://www.w3.org/2005/Atom", "y": "http://www.youtube.com/xml/schemas/2015"}
     return {e.findtext("a:title", "", n).strip(): e.findtext("y:videoId", "", n) for e in root.findall("a:entry", n)}
 

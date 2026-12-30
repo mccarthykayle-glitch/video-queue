@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>15-Minute Fix: short IT troubleshooting videos</title>
+<meta name="description" content="Short videos that show you how to fix everyday computer problems, one step at a time.">
+<meta name="theme-color" content="#111a1f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23f2b84b'/%3E%3Cpath d='M13 9l10 7-10 7z' fill='%23111a1f'/%3E%3C/svg%3E">
+<style>
+:root{color-scheme:dark;--bg:#111a1f;--card:#1a262d;--line:#2d3d46;--text:#eef3f5;--soft:#a9bac3;--accent:#f2b84b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:1.0625rem/1.55 "DM Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main,footer{max-width:60rem;margin:auto;padding:0 1.25rem}
+header{padding:4rem 0 3rem;max-width:38rem}
+h1{font-size:clamp(2.1rem,7vw,3.4rem);line-height:1.08;letter-spacing:-.02em;margin:0 0 1rem;text-wrap:balance}
+header p{color:var(--soft);margin:0 0 1.75rem;font-size:1.15rem}
+.buttons{display:flex;flex-wrap:wrap;gap:.75rem}
+.button{padding:.75rem 1.2rem;border-radius:.6rem;border:1px solid var(--line);color:var(--text);text-decoration:none;font-weight:600}
+.main{background:var(--accent);border-color:var(--accent);color:#111a1f}
+.button:hover{border-color:var(--accent)}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+h2{font-size:1.4rem;margin:0 0 1rem}
+#videos{list-style:none;margin:0;padding:0;display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fill,minmax(min(100%,17rem),1fr))}
+#videos a{display:block;height:100%;background:var(--card);border:1px solid var(--line);border-radius:.8rem;overflow:hidden;color:inherit;text-decoration:none}
+#videos a:hover{border-color:var(--accent)}
+#videos img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#0b1114}
+#videos span{display:block;padding:.9rem 1rem 1.1rem;font-weight:600}
+#note{color:var(--soft)}
+#note a,footer a{color:var(--accent)}
+footer{margin-top:4rem;padding-top:1.5rem;padding-bottom:2.5rem;color:var(--soft);font-size:.95rem}
+</style>
+</head>
+<body>
+<main>
+<header>
+<h1>Fix everyday computer problems</h1>
+<p>Short videos on Wi-Fi, printers, sound and more. Watch one, then practise with a timed drill.</p>
+<div class="buttons">
+<a class="button main" href="https://www.youtube.com/@kaylemccarthy9648">Watch on YouTube</a>
+<a class="button" href="https://fifteen-minute-fix.lovable.app">Practise with a drill</a>
+</div>
+</header>
+<section aria-labelledby="latest">
+<h2 id="latest">Latest videos</h2>
+<ul id="videos"></ul>
+<p id="note" role="status">Loading videos. You can also <a href="https://www.youtube.com/@kaylemccarthy9648">see them all on YouTube</a>.</p>
+</section>
+</main>
+<footer>© Kayle McCarthy. <a href="https://github.com/mccarthykayle-glitch/video-queue">See how these videos are made</a></footer>
+<script>
+// The list is read from this repository's main branch, so new videos show without rebuilding the page.
+const RAW = "https://raw.githubusercontent.com/mccarthykayle-glitch/video-queue/main/";
+const get = async path => {
+  for (const base of [RAW, "./"]) {
+    try { const r = await fetch(base + path); if (r.ok) return await r.json(); } catch {}
+  }
+  return null;
+};
+(async () => {
+  const note = document.getElementById("note"), list = document.getElementById("videos");
+  const state = await get("state.json");
+  const posted = Object.entries(state?.posted ?? {})
+    .filter(([, id]) => /^[\w-]{11}$/.test(id))
+    .sort(([a], [b]) => b.localeCompare(a)).slice(0, 12);
+  const scripts = await Promise.all(posted.map(async ([slug]) => await get(`done/${slug}.json`) ?? await get(`early/${slug}.json`)));
+  posted.forEach(([slug, id], i) => {
+    const li = document.createElement("li"), a = document.createElement("a"), img = document.createElement("img"), name = document.createElement("span");
+    a.href = "https://www.youtube.com/shorts/" + id;
+    img.src = `https://i.ytimg.com/vi/${id}/hqdefault.jpg`; img.alt = ""; img.loading = "lazy";
+    name.textContent = scripts[i]?.youtube?.title ?? slug.slice(11).replaceAll("-", " ");
+    a.append(img, name); li.append(a); list.append(li);
+  });
+  if (posted.length) note.hidden = true;
+  else note.firstChild.textContent = "The list could not load just now. You can ";
+})();
+</script>
+</body>
+</html>

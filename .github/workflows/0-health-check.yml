@@ -1,0 +1,22 @@
+name: 0. Health check
+# Tests the code, every queued script and the public channel feed. It posts and changes nothing.
+on:
+  pull_request:
+  push: { branches: [main], paths: ["*.py", ".github/workflows/*.yml", "engagement.json"] }
+  schedule: [{ cron: "7 4 * * *" }]   # 06:07 in South Africa, before the day's jobs
+  workflow_dispatch:
+permissions: { contents: read }
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Test the code
+        run: python3 -m unittest test_engagement
+      - name: Check every queued script
+        if: always()
+        run: python3 queue_tool.py verify queue/*.json
+      - name: Read the YouTube channel
+        if: always()
+        run: python3 engagement.py check

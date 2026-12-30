@@ -1,0 +1,20 @@
+name: 10. Save a Jarvis request
+on:
+  issues: { types: [opened, edited] }
+permissions: { contents: write, issues: write }
+concurrency: requests
+jobs:
+  save:
+    # Only the owner of this repository can add requests.
+    if: github.event.issue.user.login == github.repository_owner && github.actor == github.repository_owner && startsWith(github.event.issue.title, 'Jarvis:')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: "${{ github.token }}"
+      ISSUE_NUMBER: "${{ github.event.issue.number }}"
+      ISSUE_TITLE: "${{ github.event.issue.title }}"
+      ISSUE_BODY: "${{ github.event.issue.body }}"
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: "${{ github.event.repository.default_branch }}" }
+      - run: python3 engagement.py request

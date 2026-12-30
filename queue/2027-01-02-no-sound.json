@@ -1,0 +1,57 @@
+{
+ "format": "short",
+ "youtube": {
+  "title": "No sound on your PC? Check where it's going",
+  "description": "Your computer may be playing sound through the wrong device. Check the output, the volume and the app before anything else.\n\nPractise with a timed drill: https://fifteen-minute-fix.lovable.app\n\n#Windows #ITSupport #NoSound\n\n© 2027 Kayle McCarthy, 15-Minute Fix. Please don't re-upload."
+ },
+ "skool": {
+  "title": "Sound in one app only",
+  "post": "A user hears system sounds, but one app is silent. Which part of the computer can you rule out, and where would you look next?"
+ },
+ "scenes": [
+  {
+   "chapter": "No sound",
+   "title": "Is it playing somewhere else?",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "No sound? Your computer may be playing it somewhere else, like a screen or headphones."
+    }
+   ]
+  },
+  {
+   "chapter": "Check 1",
+   "title": "Pick the right output",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "In Windows, open Settings, then System, then Sound. Under Output, choose your speakers.",
+     "show": "Settings > System > Sound"
+    },
+    {
+     "say": "While you're there, check that the volume is up and not muted.",
+     "show": "Volume up, not muted"
+    }
+   ]
+  },
+  {
+   "chapter": "Check 2",
+   "title": "Is it only one app?",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Still quiet in one app? Open the volume mixer, and check that the app isn't muted.",
+     "show": "Volume mixer: app muted?"
+    },
+    {
+     "say": "External speakers? Check their power and cable too.",
+     "show": "Speakers: power and cable"
+    },
+    {
+     "say": "Where was your sound hiding? Tell me in the comments."
+    }
+   ]
+  }
+ ],
+ "footer": "15-Minute Fix"
+}
