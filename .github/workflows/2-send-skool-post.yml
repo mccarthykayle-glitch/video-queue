@@ -7,7 +7,7 @@ concurrency: queue
 jobs:
   send:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 25   # YouTube's feed alone can take 20 on a bad day
     env: { GH_TOKEN: "${{ github.token }}", DISCORD_WEBHOOK: "${{ secrets.DISCORD_WEBHOOK }}" }
     steps:
       - uses: actions/checkout@v4

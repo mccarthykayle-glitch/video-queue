@@ -73,7 +73,7 @@ Sync or upload again after big changes, because the Project keeps a copy.
 
 ## If something goes wrong
 
-**Start here:** open **Actions > 0. Health check**. Green means that the code, the queued scripts and the channel feed all work. It runs every morning and you can press **Run workflow** at any time. It never posts anything.
+**Start here:** open **Actions > 0. Health check**. Green means that the code and the queued scripts work, and so does the channel feed unless there is a yellow warning, "YouTube was not checked". It runs every morning and you can press **Run workflow** at any time. It never posts anything.
 
 **"Exit code 1"** only means that some command stopped early. The reason is in the few lines above it. Open the red run, click the red step and copy those lines, not the list of files. Then press **Re-run failed jobs** once. If it fails again, send Jarvis a request with the copied lines, after removing anything private.
 
@@ -82,7 +82,7 @@ Sync or upload again after big changes, because the Project keeps a copy.
 | No video today | **Actions > 1. Make today's video**: open the red run and read the last lines |
 | Video made but not on YouTube | Look in Zapier. The video file is under **Releases**, so you can post it by phone |
 | "could not save the change to GitHub" | Other jobs were saving at the same time. Press **Re-run failed jobs** |
-| "YouTube's channel feed is not answering" | YouTube is busy. Nothing is lost. Run it again later |
+| "YouTube's channel feed is not answering" | YouTube refused for about 15 minutes. This is not a fault in the code. In the health check you can ignore it. For another job, wait an hour or two, then open the workflow and press **Run workflow** (not Re-run, which uses an old copy) |
 | Comments job is red, "invalid_grant" | The Google permission has ended. Make a new refresh token (YOUTUBE.md, step 2) |
 | Comments job is red, "commentsDisabled" | Turn on comments for that video in YouTube Studio |
 | No new script | The free Copilot credits may be used up. It tries again each day |

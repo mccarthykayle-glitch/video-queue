@@ -90,7 +90,8 @@ def request():
 
 def check():
     """Used by the health check. It reads the public channel and changes nothing."""
-    videos = feed()
+    try: videos = feed()
+    except SystemExit as e: return print(f"::warning title=YouTube was not checked::{e}")   # YouTube's fault, not the code's: a yellow note on GitHub, not a red run
     if not videos: sys.exit("The channel feed answered, but it holds no 15-Minute Fix videos.")
     for v in videos: print("Short   " if v["short"] else "Tutorial", v["id"], v["title"])
 

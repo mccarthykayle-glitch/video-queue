@@ -1,5 +1,6 @@
-import io, os, subprocess, tempfile, unittest, urllib.error
+import contextlib, io, os, subprocess, tempfile, unittest, urllib.error
 from unittest import mock
+from http.client import IncompleteRead
 import engagement as e, queue_tool as q
 
 REAL_COMMIT = q.commit
@@ -63,11 +64,48 @@ class Engagement(unittest.TestCase):
         with mock.patch.object(q, "run", run), mock.patch.object(q.time, "sleep"): REAL_COMMIT("mine")
         self.assertEqual(subprocess.run(["git", "log", "--format=%s", "origin/main"], capture_output=True, text=True).stdout.split(), ["mine", "two", "one"])
 
+    def read_feed(self, *answers):
+        """Read a pretend channel feed. Each answer is bytes that YouTube sends or an error. The last one repeats."""
+        left = list(answers)
+        def urlopen(*a, **k):
+            x = left.pop(0) if len(left) > 1 else left[0]
+            if isinstance(x, Exception): raise x
+            return io.BytesIO(x)
+        with mock.patch.object(q.time, "sleep") as sleep, mock.patch.object(q.urllib.request, "urlopen", side_effect=urlopen) as u:
+            try: return q.channel_feed().tag, u.call_count, sleep
+            except SystemExit as x: return str(x), u.call_count, sleep
+
     def test_feed_is_tried_again(self):
-        bad = urllib.error.HTTPError("u", 503, "busy", {}, None)
-        with mock.patch.object(q.time, "sleep"), mock.patch.object(q.urllib.request, "urlopen", side_effect=[bad, bad, io.BytesIO(b"<feed/>")]) as u:
-            self.assertEqual(q.channel_feed().tag, "feed"); self.assertEqual(u.call_count, 3)
-        with mock.patch.object(q.time, "sleep"), mock.patch.object(q.urllib.request, "urlopen", side_effect=bad), self.assertRaises(SystemExit): q.channel_feed()
+        busy = lambda: urllib.error.HTTPError("u", 503, "busy", {}, io.BytesIO())
+        for bad in (busy(), TimeoutError("slow"), urllib.error.URLError("no network"), IncompleteRead(b"<fe"), b"", b"<feed>", b"<html/>"):
+            with self.subTest(bad=bad): self.assertEqual(self.read_feed(bad, bad, b"<feed/>")[:2], ("feed", 3))
+
+    def test_feed_gives_up_with_a_plain_message(self):
+        said, tries, sleep = self.read_feed(urllib.error.HTTPError("u", 503, "busy", {}, io.BytesIO()))
+        self.assertIn("503", said); self.assertIn("run this again later", said); self.assertEqual(tries, 8)
+        waited = sum(c[0][0] for c in sleep.call_args_list)
+        self.assertGreaterEqual(waited, 14 * 60); self.assertLess(waited + tries * 30, 20 * 60)   # the jobs that read the feed stop after 25 minutes
+
+    def check(self, answer):
+        """Run the real check on a pretend answer. Gives back what it prints and why it stopped, if it did."""
+        with mock.patch.object(q.time, "sleep"), mock.patch.object(q.urllib.request, "urlopen", side_effect=lambda *a, **k: self.answer(answer)), contextlib.redirect_stdout(io.StringIO()) as out:
+            try: e.check()
+            except SystemExit as x: return out.getvalue(), str(x)
+        return out.getvalue(), ""
+
+    def answer(self, x):
+        if isinstance(x, Exception): raise x
+        return io.BytesIO(x.encode())
+
+    def test_check_lists_only_my_videos(self):
+        entry = lambda id, path, by: f'<entry><y:videoId>{id}</y:videoId><title>About {id}</title><link href="https://www.youtube.com/{path}{id}"/><m:group><m:description>{by}</m:description></m:group></entry>'
+        head = "<feed " + " ".join(f'xmlns{":" + k if k != "a" else ""}="{v}"' for k, v in e.NS.items()) + ">"
+        self.assertEqual(self.check(head + entry("A1", "shorts/", q.MARK) + entry("B2", "watch?v=", q.MARK) + entry("C3", "watch?v=", "other") + "</feed>"), ("Short    A1 About A1\nTutorial B2 About B2\n", ""))
+        self.assertIn("holds no 15-Minute Fix videos", self.check(head + "</feed>")[1])
+
+    def test_check_warns_when_youtube_is_down(self):
+        out, stopped = self.check(urllib.error.HTTPError("u", 503, "busy", {}, io.BytesIO()))
+        self.assertEqual(stopped, ""); self.assertIn("::warning title=YouTube was not checked::", out); self.assertIn("503", out)
 
     def test_request_is_saved_and_answered_once(self):
         env = {"ISSUE_NUMBER": "12", "ISSUE_TITLE": "Jarvis: more printers", "ISSUE_BODY": "Add `$(x)` please"}

@@ -2,6 +2,7 @@
 import datetime as dt, glob, html, json, os, re, shutil, subprocess, sys, time, urllib.error, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 from email.utils import format_datetime
+from http.client import HTTPException
 from paypal import paypal, sponsor
 
 REPO = os.environ.get("GITHUB_REPOSITORY", "")
@@ -84,11 +85,17 @@ def make():
         issue(f"Queue is running low: {left} left", f"@{OWNER} only {left} videos are left in the queue.\n\n1. Copy the request below into Claude (the free plan works) and fill in the topic and date.\n2. Paste the script here: https://github.com/{REPO}/issues/new?template=queue-a-video.yml\n\n```text\n{open('ask-claude.txt').read()}\n```")
 
 def channel_feed():
-    """The channel's public feed. YouTube sometimes refuses it for a short time, so try for about five minutes."""
+    """The channel's public feed. YouTube sometimes refuses it for several minutes, so keep trying for about 15 minutes."""
     req = urllib.request.Request(f"https://www.youtube.com/feeds/videos.xml?channel_id={CHANNEL}", headers={"User-Agent": "Mozilla/5.0"})
-    for wait in (10, 30, 60, 90, 120, 0):
-        try: return ET.fromstring(urllib.request.urlopen(req, timeout=30).read())
-        except (OSError, ET.ParseError) as e: problem = e; print("the channel feed did not answer:", e); time.sleep(wait)
+    waits = (10, 30, 60, 120, 180, 240, 240)
+    for n, wait in enumerate(waits + (0,), 1):
+        try:
+            with urllib.request.urlopen(req, timeout=30) as answer: root = ET.fromstring(answer.read())
+            if root.tag.endswith("feed"): return root
+            problem = "it sent a web page instead of the feed"
+        except (OSError, HTTPException, ET.ParseError) as e: problem = str(e) or type(e).__name__   # HTTPException: the answer was cut off
+        print(f"YouTube's channel feed did not answer, try {n} of {len(waits) + 1}: {problem}." + (f" Trying again in {wait} seconds." if wait else ""), flush=True)
+        time.sleep(wait)
     sys.exit(f"YouTube's channel feed is not answering ({problem}). Nothing is lost: run this again later.")
 
 def on_channel():
