@@ -1,0 +1,13 @@
+name: Report a software problem
+description: Something went wrong for you. It becomes the next topic for a video.
+title: "Problem: "
+body:
+  - type: markdown
+    attributes: { value: "**Anyone can read this.** Leave out names, passwords, customers, email addresses and anything about your employer." }
+  - type: textarea
+    id: problem
+    attributes: { label: What went wrong, description: "The app, what you were doing, and the message on screen." }
+    validations: { required: true }
+  - type: textarea
+    id: fix
+    attributes: { label: What fixed it, description: "Only what really worked. Leave this empty if it is not fixed." }
