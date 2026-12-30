@@ -22,7 +22,7 @@ jobs:
       - name: Install free tools
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
-          pip install -q kokoro-onnx soundfile pillow
+          pip install -q --require-hashes --only-binary :all: -r requirements.txt
           F=/usr/share/fonts/truetype/google-fonts/ofl/dmsans; sudo mkdir -p $F
           sudo curl -fsSL -o "$F/DMSans[opsz,wght].ttf" "https://raw.githubusercontent.com/google/fonts/main/ofl/dmsans/DMSans%5Bopsz%2Cwght%5D.ttf"
           for f in kokoro-v1.0.onnx voices-v1.0.bin; do
