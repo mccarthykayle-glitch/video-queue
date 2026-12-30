@@ -23,7 +23,7 @@ If a request is unclear, ask Kayle. Do not guess at anything that will be public
 | New Skool or LinkedIn challenge | add to the end of `posts` in `engagement.json` |
 | Your own comment for one video | `comments.videos` in `engagement.json`, as `"video id": "text"` |
 
-Workflows write `done/`, `feed.xml`, `state.json`, `engagement_state.json`, `payments.json` and `PAYMENTS.md`. Do not edit those.
+Workflows write `done/`, `feed.xml`, `state.json` and `engagement_state.json`. Do not edit those.
 
 ## A good challenge
 
@@ -33,7 +33,7 @@ Workflows write `done/`, `feed.xml`, `state.json`, `engagement_state.json`, `pay
 
 ## Never
 
-- Put passwords, tokens, keys, customer names or private details in a file, issue or pull request. This repository is public.
+- Put passwords, tokens, keys, customer names, payments or private details in a file, issue or pull request. This repository is public.
 - Invent stories, results, reviews, viewers or members.
 - Post the same comment on many videos, comment on other people's channels, or write viewer comments or likes. YouTube treats that as spam.
 - Answer viewers as Kayle. Suggest wording and let Kayle send it.
@@ -43,6 +43,6 @@ Workflows write `done/`, `feed.xml`, `state.json`, `engagement_state.json`, `pay
 ## Checks
 
 ```sh
-python3 -m unittest -q test_engagement test_payment_queue
+python3 -m unittest -q test_engagement
 python3 -B queue_tool.py verify queue/NEW-FILE.json   # only for a new video script
 ```
