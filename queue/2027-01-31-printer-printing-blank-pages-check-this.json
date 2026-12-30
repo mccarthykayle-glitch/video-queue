@@ -1,0 +1,58 @@
+{
+ "format": "short",
+ "youtube": {
+  "title": "Printer printing blank pages? Check this first",
+  "description": "Blank pages usually come from the ink, the paper or the file. Find out which one in two quick tests.\n\nPractise with a timed drill: https://fifteen-minute-fix.lovable.app\n\n#Printer #ITSupport #TechTips\n\n© 2027 Kayle McCarthy, 15-Minute Fix. Please don't re-upload."
+ },
+ "skool": {
+  "title": "Printer or file?",
+  "post": "A user's report prints as blank pages, but the printer's own test page prints perfectly. Which parts can you rule out, and what would you check next?"
+ },
+ "scenes": [
+  {
+   "chapter": "Clue",
+   "title": "The page comes out blank",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Your printer is running, but every page is blank. Two tests show you why.",
+     "show": "Paper moves, no ink"
+    }
+   ]
+  },
+  {
+   "chapter": "Test 1",
+   "title": "Print a test page",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Print a test page from the printer's own menu, not from the computer.",
+     "show": "Use the printer's own menu"
+    },
+    {
+     "say": "If that is blank too, check the ink or toner, and look for packing tape on a new cartridge.",
+     "show": "Blank too? Ink, toner or tape"
+    }
+   ]
+  },
+  {
+   "chapter": "Test 2",
+   "title": "Print a different file",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Test page fine? Then the printer works. Try another file, and check the print preview.",
+     "show": "Test page fine = look at the file"
+    },
+    {
+     "say": "Is it an office printer? Tell the {IT|I T} team before you open it.",
+     "show": "Office printer? Tell IT"
+    },
+    {
+     "say": "Which one was it for you?"
+    }
+   ]
+  }
+ ],
+ "footer": "15-Minute Fix"
+}
