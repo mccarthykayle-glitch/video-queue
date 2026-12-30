@@ -1,0 +1,16 @@
+name: Temporary probe
+on: { pull_request: { paths: [".github/workflows/probe-temporary.yml"] } }
+permissions: { contents: read }
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - run: |
+          f=https://www.youtube.com/feeds/videos.xml
+          for i in 1 2 3; do
+            for u in "$f?channel_id=UCfe_8ER2ycQQli_hyeDZ4TA" "$f?playlist_id=UUfe_8ER2ycQQli_hyeDZ4TA" "$f?playlist_id=UULFfe_8ER2ycQQli_hyeDZ4TA" "$f?channel_id=UC_x5XG1OV2P6uZZ5FSM9Ttw"; do
+              echo "PROBE $(date -u +%T) $(curl -sS -m 20 -A Mozilla/5.0 -o out -w '%{http_code} %{size_download}' "$u") entries=$(grep -c '<entry>' out) ${u#*\?}"
+            done
+            echo "PROBE no-UA $(curl -sS -m 20 -o out -w '%{http_code}' "$f?channel_id=UCfe_8ER2ycQQli_hyeDZ4TA")"; sleep 45
+          done
