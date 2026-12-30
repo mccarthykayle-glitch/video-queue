@@ -1,6 +1,5 @@
 """The engagement queue. Commands: post (send the next challenge to copy), comments (YouTube starter comments and a list of new viewer comments), request (save an issue as a file in requests/), check (read the channel and post nothing)."""
 import json, os, sys, urllib.error, urllib.parse, urllib.request
-import xml.etree.ElementTree as ET
 import queue_tool as q
 
 API = "https://www.googleapis.com/youtube/v3/"
@@ -26,9 +25,8 @@ def post():
 
 def feed():
     """The channel's newest public videos that belong to 15-Minute Fix."""
-    req = urllib.request.Request(f"https://www.youtube.com/feeds/videos.xml?channel_id={q.CHANNEL}", headers={"User-Agent": "Mozilla/5.0"})
     found = []
-    for e in ET.fromstring(urllib.request.urlopen(req, timeout=30).read()).findall("a:entry", NS):
+    for e in q.channel_feed().findall("a:entry", NS):
         if q.MARK.lower() not in e.findtext("m:group/m:description", "", NS).lower(): continue
         link = e.find("a:link", NS)
         found.append({"id": e.findtext("y:videoId", "", NS), "title": e.findtext("a:title", "", NS).strip(), "short": "/shorts/" in (link.get("href", "") if link is not None else "")})
