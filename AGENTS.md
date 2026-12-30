@@ -19,11 +19,12 @@ If a request is unclear, ask Kayle. Do not guess at anything that will be public
 | Job | File |
 |---|---|
 | New Short | one new file in `queue/` |
+| New long tutorial | one new file in `tutorials/queue/`, by the rules in `ask-claude-tutorial.txt` |
 | Topic for the daily script writer | one line in `topics.txt` |
 | New Skool or LinkedIn challenge | add to the end of `posts` in `engagement.json` |
 | Your own comment for one video | `comments.videos` in `engagement.json`, as `"video id": "text"` |
 
-Workflows write `done/`, `feed.xml`, `state.json` and `engagement_state.json`. Do not edit those.
+Workflows write `done/`, `tutorials/done/`, `feed.xml`, `state.json` and `engagement_state.json`. Do not edit those.
 
 ## A good challenge
 
@@ -43,6 +44,6 @@ Workflows write `done/`, `feed.xml`, `state.json` and `engagement_state.json`. D
 ## Checks
 
 ```sh
-python3 -m unittest -q test_engagement
+python3 -m unittest -q test_engagement test_tutorial
 python3 -B queue_tool.py verify queue/NEW-FILE.json   # only for a new video script
 ```

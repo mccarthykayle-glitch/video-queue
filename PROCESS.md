@@ -35,7 +35,7 @@ Times are South African. GitHub can be late when it is busy.
 | Requests to Jarvis | workflow 10 and `requests/` | On. You start the agent |
 | Payment records | The owner's private repository | On |
 | Health check | workflow 0 | On. Every morning at 06:07 |
-| Long tutorials | A Claude scheduled task, not this repository | Runs only while your Claude plan includes it |
+| Long tutorials | workflows 12 and 13, then Zapier | On from 3 January 2027. Claude's own "Daily YouTube tutorial" task makes a second one a day if your Claude plan continues, so turn that task off |
 
 ## Switch on YouTube comments (once)
 
@@ -85,6 +85,7 @@ Sync or upload again after big changes, because the Project keeps a copy.
 | "YouTube's channel feed is not answering" | YouTube refused for about 15 minutes. This is not a fault in the code. In the health check you can ignore it. For another job, wait an hour or two, then open the workflow and press **Run workflow** (not Re-run, which uses an old copy) |
 | Comments job is red, "invalid_grant" | The Google permission has ended. Make a new refresh token (YOUTUBE.md, step 2) |
 | Comments job is red, "commentsDisabled" | Turn on comments for that video in YouTube Studio |
+| Two uploads missing on one day | Zapier allows five YouTube uploads in 24 hours. It tries again every three hours |
 | No new script | The free Copilot credits may be used up. It tries again each day |
 | You want a pause | **Actions**, open the workflow, press **...**, then **Disable workflow** |
 
@@ -98,6 +99,7 @@ GitHub Actions is free for a public repository. The daily script uses your Copil
 |---|---|
 | `queue_tool.py` | `make` builds the day's video, `skool` sends the Skool post, `write` and `accept` handle Copilot's script, `add` queues your own, `verify` checks scripts, `upload` posts from GitHub (off) |
 | `make_video.py` | Turns one script into a video with a voice, captions and pictures |
+| `tutorial.py` | The same steps for one long tutorial a day: `make`, `write`, `accept`, `add`, `verify`, and `preview` to make a video without posting |
 | `engagement.py` | `post` sends a challenge, `comments` handles YouTube comments, `request` saves a Jarvis request, `check` only reads the channel |
 | `paypal.py` | Reads the public PayPal.Me link in `paypal.txt` |
 | `test_*.py` | Tests that run in the health check |

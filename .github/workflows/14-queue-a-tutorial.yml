@@ -15,5 +15,5 @@ jobs:
       ISSUE_BODY: "${{ github.event.issue.body }}"
     steps:
       - uses: actions/checkout@v4
-      - uses: ./.github/actions/voice
+      - uses: ./.github/actions/video-tools
       - run: python3 tutorial.py add
