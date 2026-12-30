@@ -1,0 +1,20 @@
+name: 9. YouTube comments
+# Off by default. It does nothing until the repository variable YOUTUBE_COMMENTS is "on". See PROCESS.md first.
+on:
+  schedule: [{ cron: "11 17 * * *" }]   # 19:11 in South Africa
+  workflow_dispatch:
+permissions: { contents: write, issues: write }
+concurrency: youtube-comments
+jobs:
+  comments:
+    if: vars.YOUTUBE_COMMENTS == 'on'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m unittest -q test_engagement && python3 engagement.py comments
+        env:
+          GH_TOKEN: "${{ github.token }}"
+          YT_CLIENT_ID: "${{ secrets.YT_CLIENT_ID }}"
+          YT_CLIENT_SECRET: "${{ secrets.YT_CLIENT_SECRET }}"
+          YT_REFRESH_TOKEN: "${{ secrets.YT_REFRESH_TOKEN }}"

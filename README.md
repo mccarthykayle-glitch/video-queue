@@ -2,11 +2,13 @@
 
 Makes and sends one YouTube Short a day for [15-Minute Fix](https://fifteen-minute-fix.lovable.app). No paid tools. The daily script uses your Copilot plan's monthly AI credits.
 
+**New here? Read [PROCESS.md](PROCESS.md):** the whole process, start to finish. AI agents read [AGENTS.md](AGENTS.md).
+
 **Website:** [mccarthykayle-glitch.github.io/video-queue](https://mccarthykayle-glitch.github.io/video-queue/) (the page is `index.html`; it lists new videos by itself)
 
 **Watch:** [Kayle McCarthy on YouTube](https://www.youtube.com/@kaylemccarthy9648)
 
-**Submit a request** (these forms only work for the owner of this repository): [Request a payment](https://github.com/mccarthykayle-glitch/video-queue/issues/new?template=request-a-payment.yml) or [Queue a video](https://github.com/mccarthykayle-glitch/video-queue/issues/new?template=queue-a-video.yml)
+**Submit a request** (these forms only work for the owner of this repository): [Request a payment](https://github.com/mccarthykayle-glitch/video-queue/issues/new?template=request-a-payment.yml), [Queue a video](https://github.com/mccarthykayle-glitch/video-queue/issues/new?template=queue-a-video.yml) or [Send Jarvis a request](https://github.com/mccarthykayle-glitch/video-queue/issues/new?template=ask-jarvis.yml)
 
 | When (South Africa) | What happens |
 |---|---|
@@ -15,6 +17,8 @@ Makes and sends one YouTube Short a day for [15-Minute Fix](https://fifteen-minu
 | Within about 15 minutes | A Zapier Zap sees the feed and posts the video on YouTube. |
 | About 07:47, and whenever you add or answer a payment | GitHub updates `PAYMENTS.md`, commits it and emails you what is due. |
 | About 18:23 | GitHub checks the channel and sends the matching Skool post as an issue, which GitHub emails to the owner. |
+| About 08:33 on Monday, Wednesday and Friday | GitHub sends you an IT challenge from `engagement.json` to copy into Skool or LinkedIn. |
+| About 19:11, once you switch it on | GitHub adds a question under each new video and lists viewer comments for you to answer. |
 
 GitHub can start these jobs late when it is busy.
 
