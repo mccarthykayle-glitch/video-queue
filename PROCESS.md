@@ -35,6 +35,7 @@ Times are South African. GitHub can be late when it is busy.
 | Requests to Jarvis | workflow 10 and `requests/` | On. You start the agent |
 | Payment records | The owner's private repository | On |
 | Health check | workflow 0 | On. Every morning at 06:07 |
+| Safety check | workflow 17 | On. Every morning at 06:23, and on every pull request |
 | Long tutorials | workflows 12 and 13, then Zapier | On from 3 January 2027. Claude's own "Daily YouTube tutorial" task makes a second one a day if your Claude plan continues, so turn that task off |
 
 ## Switch on YouTube comments (once)

@@ -40,4 +40,4 @@ The queue posts every day from 1 January 2027.
 
 `early/` holds Shorts already scheduled on YouTube for 3 to 16 January 2027. They only need their Skool posts. The queue makes no video on those days.
 
-© 2026-2027 Kayle McCarthy. All rights reserved. This code is public to view, not open source: see [LICENSE](LICENSE).
+© 2026-2027 Kayle McCarthy. All rights reserved. This code is public to view, not open source: see [LICENSE](LICENSE). Other people's software is listed in [THIRD-PARTY.md](THIRD-PARTY.md). Read [PUBLISHING.md](PUBLISHING.md) before you publish anything.
