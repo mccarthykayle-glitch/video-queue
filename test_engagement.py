@@ -1,4 +1,4 @@
-import io, os, subprocess, tempfile, unittest, urllib.error
+import contextlib, io, os, subprocess, tempfile, unittest, urllib.error
 from unittest import mock
 from http.client import IncompleteRead
 import engagement as e, queue_tool as q
@@ -85,6 +85,27 @@ class Engagement(unittest.TestCase):
         self.assertIn("503", said); self.assertIn("run this again later", said); self.assertEqual(tries, 8)
         waited = sum(c[0][0] for c in sleep.call_args_list)
         self.assertGreaterEqual(waited, 14 * 60); self.assertLess(waited + tries * 30, 20 * 60)   # the jobs that read the feed stop after 25 minutes
+
+    def check(self, answer):
+        """Run the real check on a pretend answer. Gives back what it prints and why it stopped, if it did."""
+        with mock.patch.object(q.time, "sleep"), mock.patch.object(q.urllib.request, "urlopen", side_effect=lambda *a, **k: self.answer(answer)), contextlib.redirect_stdout(io.StringIO()) as out:
+            try: e.check()
+            except SystemExit as x: return out.getvalue(), str(x)
+        return out.getvalue(), ""
+
+    def answer(self, x):
+        if isinstance(x, Exception): raise x
+        return io.BytesIO(x.encode())
+
+    def test_check_lists_only_my_videos(self):
+        entry = lambda id, path, by: f'<entry><y:videoId>{id}</y:videoId><title>About {id}</title><link href="https://www.youtube.com/{path}{id}"/><m:group><m:description>{by}</m:description></m:group></entry>'
+        head = "<feed " + " ".join(f'xmlns{":" + k if k != "a" else ""}="{v}"' for k, v in e.NS.items()) + ">"
+        self.assertEqual(self.check(head + entry("A1", "shorts/", q.MARK) + entry("B2", "watch?v=", q.MARK) + entry("C3", "watch?v=", "other") + "</feed>"), ("Short    A1 About A1\nTutorial B2 About B2\n", ""))
+        self.assertIn("holds no 15-Minute Fix videos", self.check(head + "</feed>")[1])
+
+    def test_check_warns_when_youtube_is_down(self):
+        out, stopped = self.check(urllib.error.HTTPError("u", 503, "busy", {}, io.BytesIO()))
+        self.assertEqual(stopped, ""); self.assertIn("::warning title=YouTube was not checked::", out); self.assertIn("503", out)
 
     def test_request_is_saved_and_answered_once(self):
         env = {"ISSUE_NUMBER": "12", "ISSUE_TITLE": "Jarvis: more printers", "ISSUE_BODY": "Add `$(x)` please"}

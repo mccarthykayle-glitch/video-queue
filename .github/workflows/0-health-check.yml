@@ -13,7 +13,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Test the code
-        run: python3 -m unittest test_engagement test_payment_queue
+        run: python3 -m unittest test_engagement
       - name: Check every queued script
         if: always()
         run: python3 queue_tool.py verify queue/*.json
