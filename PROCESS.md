@@ -33,7 +33,7 @@ Times are South African. GitHub can be late when it is busy.
 | IT challenges | workflow 8 and `engagement.json` | On. You paste them |
 | YouTube comments | workflow 9 | **Off until you do the setup below** |
 | Requests to Jarvis | workflow 10 and `requests/` | On. You start the agent |
-| Payment records | workflow 7 | On |
+| Payment records | The owner's private repository | On |
 | Health check | workflow 0 | On. Every morning at 06:07 |
 | Long tutorials | A Claude scheduled task, not this repository | Runs only while your Claude plan includes it |
 
@@ -99,7 +99,7 @@ GitHub Actions is free for a public repository. The daily script uses your Copil
 | `queue_tool.py` | `make` builds the day's video, `skool` sends the Skool post, `write` and `accept` handle Copilot's script, `add` queues your own, `verify` checks scripts, `upload` posts from GitHub (off) |
 | `make_video.py` | Turns one script into a video with a voice, captions and pictures |
 | `engagement.py` | `post` sends a challenge, `comments` handles YouTube comments, `request` saves a Jarvis request, `check` only reads the channel |
-| `payment_queue.py` | Keeps the payment records |
+| `paypal.py` | Reads the public PayPal.Me link in `paypal.txt` |
 | `test_*.py` | Tests that run in the health check |
 
 Each file in `.github/workflows/` says when one of these commands runs. Files that record what has been done, such as `state.json`, stop anything from being sent twice.

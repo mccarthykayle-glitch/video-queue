@@ -2,7 +2,7 @@
 import datetime as dt, glob, html, json, os, re, shutil, subprocess, sys, time, urllib.error, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 from email.utils import format_datetime
-from payment_queue import paypal
+from paypal import paypal, sponsor
 
 REPO = os.environ.get("GITHUB_REPOSITORY", "")
 OWNER = os.environ.get("GITHUB_REPOSITORY_OWNER") or REPO.split("/")[0]
@@ -65,6 +65,7 @@ def write_feed(items):
     open("feed.xml", "w", encoding="utf-8").write(f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>15-Minute Fix video queue</title><link>https://github.com/{REPO}</link><description>New videos, ready for YouTube</description>\n' + "\n".join(items) + "\n</channel></rss>\n")
 
 def make():
+    sponsor()
     due = [p for p in sorted(glob.glob("queue/*.json")) if day(p) <= today]
     if due and not any(load(p).get("made") == today for p in glob.glob("done/*.json")):   # one a day
         path = due[0]; slug = os.path.basename(path)[:-5]; spec = load(path)
@@ -76,7 +77,7 @@ def make():
         if os.environ.get("YOUTUBE_VIA") != "github": add_to_feed(spec, slug, os.path.getsize(f"{slug}.mp4"))   # Zapier posts from the feed
         spec["made"] = today; os.remove(path); save(f"done/{slug}.json", spec)
         commit(f"Make {slug}"); print("made", slug)
-    else: print("nothing is due")
+    else: commit("Update the Sponsor button"); print("nothing is due")
     left = len(glob.glob("queue/*.json"))
     if left < 5 and not json.loads(gh("issue", "list", "-R", REPO, "--state", "open", "--search", "in:title Queue is running low", "--json", "number")):
         issue(f"Queue is running low: {left} left", f"@{OWNER} only {left} videos are left in the queue.\n\n1. Copy the request below into Claude (the free plan works) and fill in the topic and date.\n2. Paste the script here: https://github.com/{REPO}/issues/new?template=queue-a-video.yml\n\n```text\n{open('ask-claude.txt').read()}\n```")
