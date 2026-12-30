@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Kayle Matthew McCarthy
+# SPDX-License-Identifier: MIT
 name: 17. Safety check
 # Looks for passwords, keys, private details and software with no licence listed. It changes nothing.
 on:
