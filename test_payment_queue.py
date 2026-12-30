@@ -42,7 +42,7 @@ class Queue(unittest.TestCase):
 
     def test_paid_cancel_reopen(self):
         a, b = self.h.add(form()), self.h.add(form()); self.go()
-        self.h.say(a, "Paid."); self.h.say(b, "cancel"); self.go()
+        self.h.say(a, "Paid.\r\n\r\nSent from my phone"); self.h.say(b, "cancel"); self.go()
         self.assertEqual((self.p(a)["status"], self.p(b)["status"]), ("paid", "cancelled"))
         self.h.all[a].update(state="open", state_reason="reopened"); self.go()
         self.assertEqual(self.p(a)["status"], "waiting"); self.assertEqual(self.go(), [])

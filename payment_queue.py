@@ -119,7 +119,7 @@ def reminder(p, today):
     return text + "\n\nWhen the money is in your account, reply `paid` here. To drop it, reply `cancel`."
 
 def command(text):
-    m = re.match(r"\s*(paid|cancel(?:led)?)\b[.!]?\s*$", text or "", re.I)
+    m = re.match(r"\s*(paid|cancel(?:led)?)[.!]?[ \t\r]*(?:\n|$)", text or "", re.I)   # the first line, so an email signature is fine
     return m and ("completed" if m.group(1).lower() == "paid" else "not_planned")
 
 def sync(data, hub, today):
