@@ -8,11 +8,11 @@
    "repeat": "once",
    "after": null,
    "day": 31,
-   "status": "waiting",
+   "status": "cancelled",
    "reminded": "2026-12-30",
    "body": "38084f759436",
-   "command": 8206640257,
-   "closed": null
+   "command": 8206658123,
+   "closed": "2026-12-30"
   }
  },
  "rejected": {}
