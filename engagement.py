@@ -1,4 +1,4 @@
-"""The engagement queue. Commands: post (send the next challenge to copy), comments (YouTube starter comments and a list of new viewer comments), request (save an issue as a file in requests/)."""
+"""The engagement queue. Commands: post (send the next challenge to copy), comments (YouTube starter comments and a list of new viewer comments), request (save an issue as a file in requests/), check (read the channel and post nothing)."""
 import json, os, sys, urllib.error, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 import queue_tool as q
@@ -90,4 +90,10 @@ def request():
     if first:
         q.gh("issue", "comment", str(number), "-R", q.REPO, "--body", f"Saved as `requests/{name}`. It waits there until you start the agent:\n\n1. Open https://codespaces.new/{q.REPO}\n2. In Copilot Chat choose **Agent** and send: `Read AGENTS.md, then do the oldest request in requests/`\n3. Read the pull request and merge it if you are happy.")
 
-if __name__ == "__main__": {"post": post, "comments": comments, "request": request}[sys.argv[1]]()
+def check():
+    """Used by the health check. It reads the public channel and changes nothing."""
+    videos = feed()
+    if not videos: sys.exit("The channel feed answered, but it holds no 15-Minute Fix videos.")
+    for v in videos: print("Short   " if v["short"] else "Tutorial", v["id"], v["title"])
+
+if __name__ == "__main__": {"check": check, "post": post, "comments": comments, "request": request}[sys.argv[1]]()

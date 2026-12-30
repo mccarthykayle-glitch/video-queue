@@ -198,9 +198,10 @@ def commit(message):
     git = lambda *a: subprocess.run(["git", *a], check=True)
     git("add", "-A", "payments.json", "PAYMENTS.md", ".github")
     if subprocess.run(["git", "diff", "--cached", "--quiet"]).returncode == 0: return print("nothing changed")
-    git("-c", f"user.name={BOT}", "-c", f"user.email=41898282+{BOT}@users.noreply.github.com", "commit", "-qm", message)
+    me = ("-c", f"user.name={BOT}", "-c", f"user.email=41898282+{BOT}@users.noreply.github.com")
+    git(*me, "commit", "-qm", message)
     for wait in (2, 5, 10, 0):   # the video jobs may be pushing at the same moment
-        git("pull", "-q", "--rebase")
+        git(*me, "pull", "-q", "--rebase")
         if subprocess.run(["git", "push", "-q"]).returncode == 0: return print("committed:", message)
         time.sleep(wait)
     raise SystemExit("could not push; the next run will try again")
