@@ -1,9 +1,10 @@
-"""The daily queue. Commands: make (next due video), skool (send today's Skool post), add (queue a script from an issue)."""
+"""The daily queue. Commands: make (next due video), skool (send today's Skool post), add (queue a script from an issue), verify (check script files)."""
 import datetime as dt, glob, html, json, os, re, subprocess, sys, urllib.request
 import xml.etree.ElementTree as ET
 from email.utils import format_datetime
 
-REPO, OWNER = os.environ["GITHUB_REPOSITORY"], os.environ["GITHUB_REPOSITORY_OWNER"]
+REPO = os.environ.get("GITHUB_REPOSITORY", "")
+OWNER = os.environ.get("GITHUB_REPOSITORY_OWNER") or REPO.split("/")[0]
 CHANNEL = "UCfe_8ER2ycQQli_hyeDZ4TA"
 MARK = "Kayle McCarthy, 15-Minute Fix"
 SAST = dt.timezone(dt.timedelta(hours=2))
@@ -119,4 +120,30 @@ def add():
     save(f"queue/{slug}.json", spec); commit(f"Queue {slug}")
     reply(f"Queued for {d}. It will be made and posted that afternoon.", True)
 
-if __name__ == "__main__": {"make": make, "skool": skool, "add": add}[sys.argv[1]]()
+def verify():
+    """Check script files before they are merged: format, date, title and whether the text fits on screen."""
+    paths, failed = sys.argv[2:], False
+    for path in paths:
+        try: spec = load(path); bad = check(spec)
+        except (OSError, json.JSONDecodeError) as e: print(f"{path}: not a readable JSON file: {e}"); failed = True; continue
+        others = [p for f in ("queue", "early", "done") for p in glob.glob(f"{f}/*.json") if os.path.abspath(p) != os.path.abspath(path)]
+        if not re.fullmatch(r"queue/\d{4}-\d\d-\d\d-[a-z0-9-]+\.json", path): bad.append("the name must look like queue/2027-02-01-short-topic.json, in small letters")
+        else:
+            try:
+                if dt.date.fromisoformat(day(path)) < now.date(): bad.append("the date has passed")
+            except ValueError: bad.append("the date does not exist")
+            if day(path) in {day(p) for p in others}: bad.append("another video already has this date")
+        if not bad:
+            yt = spec["youtube"]
+            if len(yt["title"]) > 60: bad.append("the YouTube title is over 60 characters")
+            if yt["title"].lower() in {load(p)["youtube"]["title"].lower() for p in others}: bad.append("another video already has this title")
+            words = len(re.sub(r"\{[^|}]*\|([^}]*)\}", r"\1", " ".join(b["say"] for s in spec["scenes"] for b in s["beats"])).split())
+            if not 50 <= words <= 150: bad.append(f"it has {words} spoken words; aim for 80 to 110")
+        if not bad and os.path.exists("kokoro-v1.0.onnx"):      # only where the voice is installed, as on GitHub
+            os.makedirs("tmp", exist_ok=True)
+            r = subprocess.run([sys.executable, "make_video.py", path, "tmp/check.mp4", "--frames"], capture_output=True, text=True)
+            if r.returncode: bad.append(r.stderr.strip().split("\n")[-1][:300] or "it could not be drawn")
+        print(f"{path}: " + ("; ".join(bad) if bad else "OK")); failed |= bool(bad)
+    sys.exit(failed)
+
+if __name__ == "__main__": {"make": make, "skool": skool, "add": add, "verify": verify}[sys.argv[1]]()

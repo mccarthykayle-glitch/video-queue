@@ -1,0 +1,34 @@
+name: 4. Check a script
+on:
+  pull_request:
+    paths: ["queue/*.json", "queue_tool.py", "make_video.py", ".github/workflows/4-check-a-script.yml"]
+permissions: { contents: read }
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - id: voice
+        uses: actions/cache@v4
+        with:
+          path: |
+            kokoro-v1.0.onnx
+            voices-v1.0.bin
+          key: kokoro-v1.0
+      - name: Install free tools
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+          pip install -q kokoro-onnx soundfile pillow
+          F=/usr/share/fonts/truetype/google-fonts/ofl/dmsans; sudo mkdir -p $F
+          sudo curl -fsSL -o "$F/DMSans[opsz,wght].ttf" "https://raw.githubusercontent.com/google/fonts/main/ofl/dmsans/DMSans%5Bopsz%2Cwght%5D.ttf"
+          for f in kokoro-v1.0.onnx voices-v1.0.bin; do
+            [ -s $f ] || curl -fsSLO https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/$f; done
+      - name: Check each new or changed script
+        env: { BASE: "${{ github.event.pull_request.base.sha }}" }
+        run: |
+          mapfile -t files < <(git diff --name-only --diff-filter=AMR "$BASE...HEAD" -- 'queue/*.json')
+          [ ${#files[@]} -eq 0 ] && echo "No scripts changed" || python3 queue_tool.py verify "${files[@]}"

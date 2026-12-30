@@ -33,7 +33,7 @@ This repository makes one YouTube Short a day for 15-Minute Fix, which teaches b
 Put the new file's path at the end. It prints `OK`, or what to fix.
 
 ```sh
-GITHUB_REPOSITORY=local/check GITHUB_REPOSITORY_OWNER=local python3 -B -c "import sys, queue_tool as q; print(q.check(q.load(sys.argv[1])) or 'OK')" queue/YYYY-MM-DD-short-topic.json
+python3 -B queue_tool.py verify queue/YYYY-MM-DD-short-topic.json
 ```
 
-This does not check facts, dates, word count or whether the text fits on screen.
+GitHub runs the same check on the pull request and also tests that the text fits on screen. If that check is red, fix the file and push again. No check can tell whether the facts are right, so the owner must read them.
