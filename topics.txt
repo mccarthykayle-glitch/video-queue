@@ -1,0 +1,40 @@
+Laptop won't charge: what to check first
+No sound from your computer: check the output device
+Second monitor not detected: cable, input, then display settings
+Laptop getting hot: vents, soft surfaces and busy apps
+Browser running slowly: tabs and extensions
+A website looks broken: try a private window
+What a browser cache is
+Airplane mode turned on by accident
+Mobile hotspot: a quick way to test your home internet
+Mouse pointer jumping or not moving
+Wireless keyboard stopped working: batteries, switch, then receiver
+Printer says offline
+Paper jam: how to clear it gently
+Scanning a document with your phone
+Copy, cut and paste shortcuts
+What a file extension tells you
+File won't open: which app does it need?
+Zip files: extract before you edit
+Finding a file you saved but can't see
+Safely removing a USB drive
+Backing up: the 3-2-1 idea
+What a strong password looks like
+Why a password manager helps
+Fake virus pop-ups in the browser
+Public Wi-Fi: what to avoid
+Software updates: why they matter
+What to write down before you ring support
+Repeating the problem: how to describe the steps
+One change at a time: how to troubleshoot
+What changed? The best first question
+Is it one person or everyone? Finding the size of a problem
+Router lights: what to look at first
+Wired or wireless: testing with a cable
+Video call lagging: what to close first
+Calendar invite showing the wrong time zone
+Email stuck in the outbox
+Email went to junk: how to get it back
+Screen too dim or too bright
+Text too small to read: scaling and zoom
+Remote support: what to close before you share your screen

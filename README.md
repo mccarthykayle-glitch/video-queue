@@ -1,9 +1,10 @@
 # Video queue
 
-Makes and sends one YouTube Short a day for [15-Minute Fix](https://fifteen-minute-fix.lovable.app). No paid tools and no AI credits.
+Makes and sends one YouTube Short a day for [15-Minute Fix](https://fifteen-minute-fix.lovable.app). No paid tools. The daily script uses your Copilot plan's monthly AI credits.
 
 | When (South Africa) | What happens |
 |---|---|
+| About 06:41 | GitHub Copilot writes one new script from `topics.txt`, it is checked and committed to the end of `queue/`, and GitHub emails you the words. |
 | About 15:17 | GitHub makes the next due video in `queue/`, publishes it under Releases and adds it to `feed.xml`. |
 | Within about 15 minutes | A Zapier Zap sees the feed and posts the video on YouTube. |
 | About 18:23 | GitHub checks the channel and sends the matching Skool post as an issue, which GitHub emails to the owner. |
@@ -12,6 +13,8 @@ GitHub can start these jobs late when it is busy.
 
 **Add a video:** copy `ask-claude.txt` into Claude, then paste the script into **Issues > New issue > Queue a video**.
 **Add a video with GitHub Copilot:** open [this codespace](https://codespaces.new/mccarthykayle-glitch/video-queue), paste `ask-copilot.txt` into Copilot Chat in Agent mode, then read the pull request and merge it when its check is green. Delete the codespace afterwards to save your free hours.
+**Choose what Copilot writes about:** edit `topics.txt`. It takes the top line each day. When the list is empty it picks its own topic.
+**Pause the daily script:** Actions > 5. Write tomorrow's script > ... > Disable workflow.
 **Stop a video:** delete its file in `queue/` before its date.
 **Skool** has no free way to post automatically, so that step is copy and paste.
 

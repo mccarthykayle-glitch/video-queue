@@ -1,0 +1,67 @@
+name: 5. Write tomorrow's script
+# Every day GitHub Copilot writes one script and it is committed to the end of queue/.
+# To pause it: Actions > this workflow > ... > Disable workflow.
+on:
+  schedule: [{ cron: "41 4 * * *" }]   # 06:41 in South Africa
+  workflow_dispatch:
+permissions: {}
+concurrency: queue
+jobs:
+  write:
+    # Copilot runs here. This job can read the repository but cannot commit to it.
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    permissions: { contents: read, copilot-requests: write }
+    outputs: { made: "${{ steps.look.outputs.made }}" }
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - run: npm install -g @github/copilot
+      - run: python3 queue_tool.py write
+        env: { GITHUB_TOKEN: "${{ github.token }}" }
+      - id: look
+        run: "[ ! -f new-script.json ] || echo made=yes >> $GITHUB_OUTPUT"
+      - if: steps.look.outputs.made
+        uses: actions/upload-artifact@v4
+        with: { name: script, path: new-script.json, retention-days: 3 }
+  save:
+    needs: write
+    if: needs.write.outputs.made
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions: { contents: write, issues: write }
+    env: { GH_TOKEN: "${{ github.token }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { name: script, path: incoming }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - id: voice
+        uses: actions/cache@v4
+        with:
+          path: |
+            kokoro-v1.0.onnx
+            voices-v1.0.bin
+          key: kokoro-v1.0
+      - name: Install free tools
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+          pip install -q kokoro-onnx soundfile pillow
+          F=/usr/share/fonts/truetype/google-fonts/ofl/dmsans; sudo mkdir -p $F
+          sudo curl -fsSL -o "$F/DMSans[opsz,wght].ttf" "https://raw.githubusercontent.com/google/fonts/main/ofl/dmsans/DMSans%5Bopsz%2Cwght%5D.ttf"
+          for f in kokoro-v1.0.onnx voices-v1.0.bin; do
+            [ -s $f ] || curl -fsSLO https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/$f; done
+      - run: python3 queue_tool.py accept
+  report:
+    needs: [write, save]
+    if: failure()
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions: { contents: read, issues: write }
+    env: { GH_TOKEN: "${{ github.token }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 queue_tool.py failed

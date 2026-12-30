@@ -1,5 +1,5 @@
 """The daily queue. Commands: make (next due video), skool (send today's Skool post), add (queue a script from an issue), verify (check script files)."""
-import datetime as dt, glob, html, json, os, re, subprocess, sys, urllib.request
+import datetime as dt, glob, html, json, os, re, shutil, subprocess, sys, urllib.request
 import xml.etree.ElementTree as ET
 from email.utils import format_datetime
 
@@ -146,4 +146,59 @@ def verify():
         print(f"{path}: " + ("; ".join(bad) if bad else "OK")); failed |= bool(bad)
     sys.exit(failed)
 
-if __name__ == "__main__": {"make": make, "skool": skool, "add": add, "verify": verify}[sys.argv[1]]()
+def words(spec): return len(re.sub(r"\{[^|}]*\|([^}]*)\}", r"\1", " ".join(b["say"] for s in spec["scenes"] for b in s["beats"])).split())
+def topics(): return [t.strip() for t in open("topics.txt", encoding="utf-8") if t.strip()]
+def titles(): return [load(p)["youtube"]["title"] for f in ("early", "done", "queue") for p in sorted(glob.glob(f"{f}/*.json"))]
+
+def write():
+    """Ask Copilot for one new script. It can only write a file: no commands, no commits."""
+    if len(glob.glob("queue/*.json")) >= 45: return print("The queue is full, so no script is needed today.")
+    left, out = topics(), "new-script.json"
+    topic = left[0] if left else "choose one common beginner IT support problem that is not in the list of titles below"
+    ask = (f"Create one file, {out}, holding one YouTube Short script as JSON. Follow the writing rules and the file shape in .github/copilot-instructions.md. "
+           "Ignore its steps about names, dates, branches, checks and pull requests: a workflow does those. Do not change any other file.\n\n"
+           f"Topic: {topic}\n\nYou cannot look anything up, so use only basic, long-established facts that you are sure of. Leave out version numbers, prices, dates, statistics and exact menu names that may have changed. "
+           "Nothing that opens a device or risks losing data.\n\nTitles already used, so do not repeat them:\n- " + "\n- ".join(titles()))
+    problem = ""
+    for _ in range(2):
+        if os.path.exists(out): os.remove(out)
+        r = subprocess.run(["copilot", "-p", ask + problem, "--allow-tool=write", "--no-ask-user"], timeout=600)
+        try: spec = load(out)
+        except (OSError, json.JSONDecodeError) as e: bad = [f"no readable JSON file was written: {e}"]
+        else:
+            bad = check(spec)
+            if not bad and len(spec["youtube"]["title"]) > 60: bad.append("the YouTube title is over 60 characters")
+            if not bad and not 60 <= words(spec) <= 140: bad.append(f"it has {words(spec)} spoken words; aim for 80 to 110")
+        if not bad: return print("written")
+        print("not usable:", "; ".join(bad)); problem = "\n\nYour last try was not usable: " + "; ".join(bad)
+        if r.returncode: break
+    sys.exit("Copilot did not write a usable script")
+
+def accept():
+    """Put Copilot's script at the end of the queue, check it, commit it and tell the owner."""
+    raw = load("incoming/new-script.json")
+    if bad := check(raw): sys.exit("; ".join(bad))
+    spec = {k: raw[k] for k in ("format", "youtube", "skool", "scenes")} | {"footer": "15-Minute Fix", "by": "copilot"}
+    used = [dt.date.fromisoformat(day(p)) for f in ("queue", "early", "done") for p in glob.glob(f"{f}/*.json")]
+    d = max([now.date()] + used) + dt.timedelta(days=1)
+    slug = f"{d}-" + (re.sub(r"[^a-z0-9]+", "-", spec["youtube"]["title"].lower()).strip("-")[:40].strip("-") or "video")
+    path = f"queue/{slug}.json"; save(path, spec)
+    run(sys.executable, "queue_tool.py", "verify", path)
+    rest = topics()[1:]
+    open("topics.txt", "w", encoding="utf-8").write("".join(t + "\n" for t in rest))
+    shutil.rmtree("incoming"); commit(f"Queue {slug}")
+    said = "\n".join("- " + re.sub(r"\{([^|}]*)\|[^}]*\}", r"\1", b["say"]) for s in spec["scenes"] for b in s["beats"])
+    tell("Read these before they post", "Copilot writes one script a day. Nobody has checked the facts, so read each one here. Leave this issue open.",
+         f"@{OWNER} **{spec['youtube']['title']}** posts on {d}.\n\n{said}\n\n**Wrong or not good?** [Open the file](https://github.com/{REPO}/blob/main/{path}) and delete it before {d}.")
+
+def tell(title, body, comment):
+    """Add a comment to one standing issue, so that updates stay together. GitHub emails it to the owner."""
+    found = [i["number"] for i in json.loads(gh("issue", "list", "-R", REPO, "--state", "open", "--limit", "100", "--json", "number,title")) if i["title"] == title]
+    if not found: found = [gh("issue", "create", "-R", REPO, "--title", title, "--body", body, "--assignee", OWNER).rsplit("/", 1)[1]]
+    gh("issue", "comment", str(found[0]), "-R", REPO, "--body", comment)
+
+def failed():
+    tell("The daily Copilot writer needs a look", "It tries again tomorrow by itself. Videos already in the queue are not affected.",
+         f"@{OWNER} no script was added on {today}. The usual reason is that this month's free Copilot credits are used up; they come back on the 1st. Details: https://github.com/{REPO}/actions/runs/{os.environ['GITHUB_RUN_ID']}")
+
+if __name__ == "__main__": {"make": make, "skool": skool, "add": add, "verify": verify, "write": write, "accept": accept, "failed": failed}[sys.argv[1]]()
