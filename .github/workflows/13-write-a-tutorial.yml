@@ -1,0 +1,51 @@
+name: 13. Write the next tutorial
+# GitHub Copilot writes one long script a day until ten are waiting. It is committed to tutorials/queue/ and emailed to the owner to read.
+# To pause it: Actions > this workflow > ... > Disable workflow.
+on:
+  schedule: [{ cron: "21 5 * * *" }]   # 07:21 in South Africa
+  workflow_dispatch:
+permissions: {}
+concurrency: tutorials-writer
+jobs:
+  write:
+    # Copilot runs here. This job can read the repository but cannot commit to it.
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    permissions: { contents: read, copilot-requests: write }
+    outputs: { made: "${{ steps.look.outputs.made }}" }
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - run: npm install -g @github/copilot
+      - run: python3 tutorial.py write
+        env: { GITHUB_TOKEN: "${{ github.token }}" }
+      - id: look
+        run: "[ ! -f new-tutorial.json ] || echo made=yes >> $GITHUB_OUTPUT"
+      - if: steps.look.outputs.made
+        uses: actions/upload-artifact@v4
+        with: { name: tutorial, path: new-tutorial.json, retention-days: 3 }
+  save:
+    needs: write
+    if: needs.write.outputs.made
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    permissions: { contents: write, issues: write }
+    env: { GH_TOKEN: "${{ github.token }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { name: tutorial, path: incoming }
+      - uses: ./.github/actions/voice
+      - run: python3 tutorial.py accept
+  report:
+    needs: [write, save]
+    if: failure()
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions: { contents: read, issues: write }
+    env: { GH_TOKEN: "${{ github.token }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tutorial.py failed

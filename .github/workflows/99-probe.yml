@@ -1,0 +1,17 @@
+name: Temporary tutorial probe
+on: { push: { branches: ["claude/daily-tutorials"], paths: [".github/workflows/99-probe.yml"] } }
+permissions: {}
+jobs:
+  write:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    permissions: { contents: read, copilot-requests: write }
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - run: npm install -g @github/copilot
+      - run: python3 tutorial.py write
+        env: { GITHUB_TOKEN: "${{ github.token }}" }
+      - run: cat new-tutorial.json

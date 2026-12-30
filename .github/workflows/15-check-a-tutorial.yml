@@ -1,0 +1,24 @@
+name: 15. Check a tutorial
+# On a pull request, makes the whole video of each new or changed tutorial, so that it can be watched before merging. Nothing is posted.
+on:
+  pull_request:
+    paths: ["tutorials/queue/*.json", "tutorial.py", "make_video.py", ".github/actions/voice/action.yml", ".github/workflows/15-check-a-tutorial.yml"]
+permissions: { contents: read }
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - uses: ./.github/actions/voice
+      - env: { BASE: "${{ github.event.pull_request.base.sha }}" }
+        run: |
+          mapfile -t files < <(git diff --name-only --diff-filter=AMR "$BASE...HEAD" -- 'tutorials/queue/*.json')
+          [ ${#files[@]} -eq 0 ] && echo "No tutorials changed" && exit 0
+          python3 tutorial.py verify "${files[@]}"
+          mkdir videos
+          for f in "${files[@]}"; do python3 tutorial.py preview "$f" "videos/$(basename "$f" .json).mp4"; done
+          ls -l videos
+      - uses: actions/upload-artifact@v4
+        with: { name: tutorial-videos, path: videos, if-no-files-found: ignore, retention-days: 14 }

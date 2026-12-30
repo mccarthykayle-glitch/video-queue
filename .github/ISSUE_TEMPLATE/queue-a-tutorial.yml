@@ -1,0 +1,8 @@
+name: Queue a tutorial
+description: Type a topic for the daily writer, or paste a whole tutorial script from Claude. The form is public.
+title: "New tutorial"
+body:
+  - type: textarea
+    id: script
+    attributes: { label: Topic or script, description: "One line is a topic: Copilot writes it next. Or copy ask-claude-tutorial.txt into Claude and paste its whole code block here." }
+    validations: { required: true }

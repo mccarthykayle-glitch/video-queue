@@ -1,0 +1,415 @@
+{
+ "youtube": {
+  "title": "Is this email a scam? A calm way to check it",
+  "description": "A message says your account will close today. Is it real? This lesson gives you a short routine for checking a suspicious email, and shows what to do if you have already clicked.\n\n{chapters}\n\nPractise with a timed drill: https://fifteen-minute-fix.lovable.app\n\n#Phishing #CyberSecurity #ITSupport\n\n© 2027 Kayle McCarthy, 15-Minute Fix. Please don't re-upload."
+ },
+ "skool": {
+  "title": "Real or fake?",
+  "post": "An email from “IT Support” says your mailbox is full and you must sign in within the hour to keep it. You do use that mail service. List two things you would check, and one thing you would not do."
+ },
+ "scenes": [
+  {
+   "chapter": "The problem",
+   "title": "“Your account closes today”",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "An email arrives. Your account will be closed today, it says, unless you sign in now."
+    },
+    {
+     "say": "It has the right logo. It sounds official. And there is a big, helpful button.",
+     "show": "Right logo. Big button. Short deadline"
+    },
+    {
+     "say": "This might be real. It might also be phishing. That is a message that pretends to be somebody you trust, so that you hand over a password, money, or access.",
+     "show": "Phishing: pretending to be someone you trust"
+    },
+    {
+     "say": "Many people try to decide with a feeling. Today you will learn a routine instead, because a feeling is exactly what the message is trying to control.",
+     "show": "Use a routine, not a feeling"
+    }
+   ]
+  },
+  {
+   "chapter": "The problem",
+   "title": "What you will be able to do",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "After this lesson, you will be able to do three things."
+    },
+    {
+     "say": "Check a suspicious message without touching anything dangerous in it.",
+     "show": "Check a message safely"
+    },
+    {
+     "say": "Confirm whether it is real, using a route that the sender does not control.",
+     "show": "Confirm it another way"
+    },
+    {
+     "say": "And act quickly and calmly if you, or somebody you support, has already clicked.",
+     "show": "Know what to do after a click"
+    },
+    {
+     "say": "We will not open any real scam messages. The examples are made up, and you do not need to go looking for one."
+    }
+   ]
+  },
+  {
+   "chapter": "How it works",
+   "title": "It aims at people, not computers",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Phishing works because it targets a person, not a machine."
+    },
+    {
+     "say": "The message needs you to do something. Open a file. Follow a link. Send a code. Pay an invoice.",
+     "show": "It needs you to act"
+    },
+    {
+     "say": "So it adds pressure. Something bad will happen. Or something good, such as a refund, but only if you are quick.",
+     "show": "Pressure: fear, hurry or a reward"
+    },
+    {
+     "say": "If you do nothing for five minutes, most of that power is gone.",
+     "show": "Five calm minutes take its power away"
+    },
+    {
+     "say": "That is the first habit to learn. The more a message rushes you, the slower you go.",
+     "show": "The more it rushes you, the slower you go"
+    }
+   ]
+  },
+  {
+   "chapter": "Check 1: The request",
+   "title": "What does it want from you?",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Check one is the request. Do not start with the logo or the spelling. Ask what this message wants."
+    },
+    {
+     "say": "Does it want a password, a one time code, or bank details? Be very careful. Real organisations do not normally ask for those by email.",
+     "show": "Password, code or bank details? Stop"
+    },
+    {
+     "say": "Does it want you to install something, or change a security setting, or turn on macros in a document? Stop there too.",
+     "show": "Install, enable or switch off? Stop"
+    },
+    {
+     "say": "Does it want money sent to a new account? That is worth a phone call, every single time.",
+     "show": "New bank account? Phone them"
+    },
+    {
+     "say": "If a message only tells you something, and asks for nothing, the risk is usually lower. It is still worth the other checks."
+    }
+   ]
+  },
+  {
+   "chapter": "Check 1: The request",
+   "title": "Were you expecting it?",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "The next question is part of the same check. Were you expecting this?"
+    },
+    {
+     "say": "A parcel message when you have ordered nothing. An invoice for something you did not buy. A shared document from a person who never shares documents.",
+     "show": "Unexpected parcel, invoice or document"
+    },
+    {
+     "say": "Unexpected does not prove that it is fake. It means you need to confirm it before you act.",
+     "show": "Unexpected means confirm it first"
+    },
+    {
+     "say": "And the other way round, expected does not prove that it is real. Lots of people are waiting for a parcel on any day. A scam only has to be lucky.",
+     "show": "Expected does not prove it is real"
+    }
+   ]
+  },
+  {
+   "chapter": "Check 2: The sender",
+   "title": "Read the address, not the name",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Check two is the sender. The name you see is only a label, and anybody can type a label."
+    },
+    {
+     "say": "Look at the full email address. On a computer, you can usually see it beside the name, or when you point at the name. On a phone, you may need to tap the name.",
+     "show": "Show the full address"
+    },
+    {
+     "say": "Look at the end of it, after the at sign. Does it belong to that organisation?",
+     "show": "Look after the @ sign"
+    },
+    {
+     "say": "Watch for small swaps. A number one in place of a letter L. An extra word. A different ending.",
+     "show": "Small swaps: 1 for l, extra words"
+    },
+    {
+     "say": "Now the limit of this check. A good address is not proof. Addresses can be faked, and real accounts get stolen. A bad address is a strong warning. A good one only means carry on checking.",
+     "show": "A good address is not proof"
+    }
+   ]
+  },
+  {
+   "chapter": "Check 3: The link",
+   "title": "Look without clicking",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Check three is the link. The words on a button can say anything. What matters is where it goes."
+    },
+    {
+     "say": "On a computer, rest your mouse pointer on the link, and do not click. Most mail programs then show you the real address.",
+     "show": "Point at it. Don't click"
+    },
+    {
+     "say": "On a phone, this is awkward, and it is easy to open the link by accident. So leave it, and check later on a computer.",
+     "show": "On a phone? Leave it for later"
+    },
+    {
+     "say": "If the address does not match the organisation, you have your answer.",
+     "show": "Wrong address? Treat it as a scam"
+    }
+   ]
+  },
+  {
+   "chapter": "Check 3: The link",
+   "title": "How to read a web address",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Reading a web address is a skill, so let's practise it."
+    },
+    {
+     "say": "Find the first single slash after the name. Then read backwards from there.",
+     "show": "Find the first single slash, read backwards"
+    },
+    {
+     "say": "Look at this made-up one. It begins with your bank's name. But the part just before the slash is example dot net. That is who owns the page.",
+     "show": "yourbank.example.net/login"
+    },
+    {
+     "say": "The owner is on the right. Everything to the left of it can be made up by that owner.",
+     "show": "The owner is example.net, not your bank"
+    },
+    {
+     "say": "A padlock does not settle it. It means the connection is private. It does not tell you that the people at the other end are honest.",
+     "show": "A padlock does not mean honest"
+    }
+   ]
+  },
+  {
+   "chapter": "Check 3: The link",
+   "title": "Attachments and square codes",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "The same thinking applies to other ways in."
+    },
+    {
+     "say": "Do not open an attachment that you did not expect, even when it seems to come from a friend. Ask them first, in a different way.",
+     "show": "Unexpected attachment? Ask first"
+    },
+    {
+     "say": "Be careful with a document that asks for your email password before it will open.",
+     "show": "A document that wants your password? Stop"
+    },
+    {
+     "say": "A {QR|Q R} code is only a link that you cannot read. If an email asks you to scan one to sign in, treat it like any other suspicious link.",
+     "show": "A QR code is a link you can't read"
+    }
+   ]
+  },
+  {
+   "chapter": "Confirm it",
+   "title": "Use your own route",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "The three checks can tell you that a message is bad. They cannot promise that it is good. For that, you confirm it."
+    },
+    {
+     "say": "Close the message. Go to the website the way you always do. Use your own bookmark, type the address, or open the official app.",
+     "show": "Use your own bookmark or the app"
+    },
+    {
+     "say": "If there is a real problem with your account, you will normally find it there as well.",
+     "show": "A real problem will show there too"
+    },
+    {
+     "say": "To phone somebody, use the number on your bank card, on an old bill, or in your own contacts. Never use a number from the message itself.",
+     "show": "Never use the number in the message"
+    },
+    {
+     "say": "If a colleague or your manager asks for something odd, call them. A real person will not mind a one minute check.",
+     "show": "Odd request from a colleague? Call them"
+    }
+   ]
+  },
+  {
+   "chapter": "Report it",
+   "title": "Delete is not the first step",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "So you think that it is phishing. What now?"
+    },
+    {
+     "say": "Do not reply, not even to say something rude. It tells them that a real person reads this address.",
+     "show": "Don't reply"
+    },
+    {
+     "say": "Report it with the button in your mail program. It is often called Report, or Report phishing. That helps your mail service to catch the next one.",
+     "show": "Use Report phishing"
+    },
+    {
+     "say": "At work, tell your IT or security team straight away, in the way that they have asked for. Other people probably received the same message.",
+     "show": "At work, tell IT straight away"
+    },
+    {
+     "say": "Only after that, delete it."
+    }
+   ]
+  },
+  {
+   "chapter": "Already clicked?",
+   "title": "Stay calm, and be quick",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Sometimes the message wins. It happens to careful people, and to IT people too."
+    },
+    {
+     "say": "If you are on a work device, contact your IT team first, and right now. Do not wait to see what happens, and do not hide it. Speed helps them.",
+     "show": "Work device? Call IT now"
+    },
+    {
+     "say": "If you typed a password, change it. Use a device that you trust, and go to the real website by your own route.",
+     "show": "Typed a password? Change it"
+    },
+    {
+     "say": "If you use that password anywhere else, change it there too. Attackers try the same one in other places.",
+     "show": "Change it everywhere you reused it"
+    },
+    {
+     "say": "If you gave card or bank details, phone your bank on the number from your card.",
+     "show": "Bank details? Phone the bank"
+    }
+   ]
+  },
+  {
+   "chapter": "Already clicked?",
+   "title": "Then close the door",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "When the urgent part is done, make the account harder to enter."
+    },
+    {
+     "say": "Turn on multi factor sign-in. That means a second step, such as a prompt in an app, after your password.",
+     "show": "Turn on multi-factor sign-in"
+    },
+    {
+     "say": "If you get a prompt that you did not ask for, refuse it. It can mean that somebody has your password. Then change that password.",
+     "show": "Unexpected prompt? Refuse it"
+    },
+    {
+     "say": "If you opened a file, or installed something, run a scan with your security software, and ask for help if you are not sure.",
+     "show": "Opened a file? Run a scan"
+    },
+    {
+     "say": "If you support other people, never blame the person who clicked. If they are afraid of you, they will not tell you next time.",
+     "show": "Never blame the person who clicked"
+    }
+   ]
+  },
+  {
+   "chapter": "Practice",
+   "title": "Case one: the full mailbox",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Time to practise. Here is the first message."
+    },
+    {
+     "say": "It says, your mailbox is full. Sign in within one hour, or you will lose your email. The sender's name is IT Support.",
+     "show": "“Mailbox full. Sign in within one hour”"
+    },
+    {
+     "say": "The address after the at sign is one that you have never seen. What are the warning signs, and what do you do?",
+     "show": "What do you notice? What do you do?",
+     "pause": 3.5
+    },
+    {
+     "say": "There is a deadline, a request to sign in, and a sender that does not match. Do not click. Ask your real IT team in the usual way, and report it.",
+     "show": "Deadline, sign-in, wrong sender: report it"
+    }
+   ]
+  },
+  {
+   "chapter": "Practice",
+   "title": "Case two: the new bank account",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "The second one is much better made."
+    },
+    {
+     "say": "An email comes from a supplier that you really use. The address is correct. The spelling is perfect. It says, we have changed our bank account. Please pay the next invoice here.",
+     "show": "Real supplier, correct address, new account"
+    },
+    {
+     "say": "Is it safe to pay? Think about which checks it passes.",
+     "show": "Is it safe to pay?",
+     "pause": 3.5
+    },
+    {
+     "say": "It is not safe yet. The sender's account could have been stolen. The request is the warning, not the spelling.",
+     "show": "Not yet. The request is the warning"
+    },
+    {
+     "say": "Phone the supplier, on a number that you already had. If it is real, you have lost two minutes.",
+     "show": "Phone them on a number you already had"
+    }
+   ]
+  },
+  {
+   "chapter": "Recap",
+   "title": "Request. Sender. Link. Confirm.",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Here is the whole routine once more."
+    },
+    {
+     "say": "Request. What does it want, and were you expecting it?",
+     "show": "Request: what does it want?"
+    },
+    {
+     "say": "Sender. Read the address, not the name.",
+     "show": "Sender: read the address"
+    },
+    {
+     "say": "Link. Look at where it goes, without clicking.",
+     "show": "Link: look, don't click"
+    },
+    {
+     "say": "Then confirm it by your own route, and report it if it is bad.",
+     "show": "Confirm by your own route, then report"
+    },
+    {
+     "say": "To practise staying calm under pressure, try a timed drill in Fifteen Minute Fix. The link is in the description."
+    },
+    {
+     "say": "Which of those checks do you forget most often? Tell me in the comments. Thanks for watching."
+    }
+   ]
+  }
+ ],
+ "format": "wide",
+ "footer": "15-Minute Fix"
+}
