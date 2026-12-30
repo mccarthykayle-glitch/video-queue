@@ -2,6 +2,7 @@
 import datetime as dt, glob, html, json, os, re, shutil, subprocess, sys, urllib.error, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 from email.utils import format_datetime
+from payment_queue import paypal
 
 REPO = os.environ.get("GITHUB_REPOSITORY", "")
 OWNER = os.environ.get("GITHUB_REPOSITORY_OWNER") or REPO.split("/")[0]
@@ -40,10 +41,18 @@ def check(spec):
     except (KeyError, TypeError, AttributeError) as e:
         return [f"a part is missing or in the wrong place: {e}"]
 
+def describe(yt):
+    """The YouTube description, with the PayPal link from paypal.txt when there is one."""
+    link = paypal()
+    if not link or link in yt["description"]: return yt["description"]
+    head, mark, tail = yt["description"].rpartition("\n\n©")
+    line = f"Support 15-Minute Fix: {link}"
+    return f"{head}\n\n{line}{mark}{tail}" if mark else f"{yt['description']}\n\n{line}"
+
 def add_to_feed(spec, slug, size):
     link = f"https://github.com/{REPO}/releases/download/{slug}/{slug}.mp4"
     e = html.escape; yt = spec["youtube"]
-    item = f"<item><title>{e(yt['title'])}</title><description>{e(yt['description'])}</description><link>https://github.com/{REPO}/releases/tag/{slug}</link><guid isPermaLink=\"false\">{slug}</guid><pubDate>{format_datetime(now)}</pubDate><enclosure url=\"{link}\" length=\"{size}\" type=\"video/mp4\"/></item>"
+    item = f"<item><title>{e(yt['title'])}</title><description>{e(describe(yt))}</description><link>https://github.com/{REPO}/releases/tag/{slug}</link><guid isPermaLink=\"false\">{slug}</guid><pubDate>{format_datetime(now)}</pubDate><enclosure url=\"{link}\" length=\"{size}\" type=\"video/mp4\"/></item>"
     old = re.findall(r"<item>.*?</item>", open("feed.xml", encoding="utf-8").read(), re.S) if os.path.exists("feed.xml") else []
     write_feed([item] + old[:14])
 
@@ -215,7 +224,7 @@ def upload():
         gh("release", "download", slug, "-R", REPO, "-p", f"{slug}.mp4", "--clobber"); video = open(f"{slug}.mp4", "rb").read()
         form = {"client_id": os.environ["YT_CLIENT_ID"], "client_secret": os.environ["YT_CLIENT_SECRET"], "refresh_token": os.environ["YT_REFRESH_TOKEN"], "grant_type": "refresh_token"}
         auth = {"Authorization": "Bearer " + json.load(http("https://oauth2.googleapis.com/token", urllib.parse.urlencode(form).encode()))["access_token"]}
-        meta = {"snippet": {"title": yt["title"], "description": yt["description"], "categoryId": "27"}, "status": {"privacyStatus": "public", "selfDeclaredMadeForKids": False}}
+        meta = {"snippet": {"title": yt["title"], "description": describe(yt), "categoryId": "27"}, "status": {"privacyStatus": "public", "selfDeclaredMadeForKids": False}}
         start = http("https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status", json.dumps(meta).encode(),
                      auth | {"Content-Type": "application/json", "X-Upload-Content-Type": "video/mp4", "X-Upload-Content-Length": str(len(video))})
         done = json.load(http(start.headers["Location"], video, auth | {"Content-Type": "video/mp4"}, "PUT"))

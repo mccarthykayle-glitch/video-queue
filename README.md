@@ -7,6 +7,7 @@ Makes and sends one YouTube Short a day for [15-Minute Fix](https://fifteen-minu
 | About 06:41 | GitHub Copilot writes one new script from `topics.txt`, it is checked and committed to the end of `queue/`, and GitHub emails you the words. |
 | About 15:17 | GitHub makes the next due video in `queue/`, publishes it under Releases and adds it to `feed.xml`. |
 | Within about 15 minutes | A Zapier Zap sees the feed and posts the video on YouTube. |
+| About 07:47, and whenever you add or answer a payment | GitHub updates `PAYMENTS.md`, commits it and emails you what is due. |
 | About 18:23 | GitHub checks the channel and sends the matching Skool post as an issue, which GitHub emails to the owner. |
 
 GitHub can start these jobs late when it is busy.
@@ -17,6 +18,8 @@ GitHub can start these jobs late when it is busy.
 **Pause the daily script:** Actions > 5. Write tomorrow's script > ... > Disable workflow.
 **Post without Zapier:** the code is here but switched off. Read `YOUTUBE.md` before turning it on.
 **Stop a video:** delete its file in `queue/` before its date.
+**Request a payment:** use **Issues > New issue > Request a payment**. Reply `paid` on it when the money arrives, or `cancel` to drop it. [PAYMENTS.md](PAYMENTS.md) shows the totals. This page is public, so use codes, never names. It keeps records only: it cannot see your PayPal account or move money.
+**Change your PayPal link:** put your PayPal.Me link in `paypal.txt`. It then goes into payment messages, new video descriptions and the Sponsor button.
 **Skool** has no free way to post automatically, so that step is copy and paste.
 
 `early/` holds Shorts already scheduled on YouTube for 3 to 16 January 2027. They only need their Skool posts.
