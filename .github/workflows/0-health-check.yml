@@ -9,7 +9,7 @@ permissions: { contents: read }
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 25   # YouTube's feed alone can take 20 on a bad day
     steps:
       - uses: actions/checkout@v4
       - name: Test the code

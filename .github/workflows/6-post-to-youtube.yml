@@ -9,7 +9,7 @@ jobs:
   post:
     if: vars.YOUTUBE_VIA == 'github' && (github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success')
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 35   # YouTube's feed alone can take 20 on a bad day
     steps:
       - uses: actions/checkout@v4
         with: { ref: main }

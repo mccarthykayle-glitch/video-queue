@@ -82,7 +82,7 @@ Sync or upload again after big changes, because the Project keeps a copy.
 | No video today | **Actions > 1. Make today's video**: open the red run and read the last lines |
 | Video made but not on YouTube | Look in Zapier. The video file is under **Releases**, so you can post it by phone |
 | "could not save the change to GitHub" | Other jobs were saving at the same time. Press **Re-run failed jobs** |
-| "YouTube's channel feed is not answering" | YouTube is busy. Nothing is lost. Run it again later |
+| "YouTube's channel feed is not answering" | YouTube refused for about 15 minutes. The code is fine and nothing is lost. Wait an hour or two, then press **Re-run failed jobs** |
 | Comments job is red, "invalid_grant" | The Google permission has ended. Make a new refresh token (YOUTUBE.md, step 2) |
 | Comments job is red, "commentsDisabled" | Turn on comments for that video in YouTube Studio |
 | No new script | The free Copilot credits may be used up. It tries again each day |

@@ -9,7 +9,7 @@ jobs:
   comments:
     if: vars.YOUTUBE_COMMENTS == 'on'
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 25   # YouTube's feed alone can take 20 on a bad day
     steps:
       - uses: actions/checkout@v4
       - run: python3 -m unittest -q test_engagement && python3 engagement.py comments
