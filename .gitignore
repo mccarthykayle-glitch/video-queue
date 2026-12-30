@@ -1,0 +1,10 @@
+__pycache__/
+*.mp4
+*.srt
+*-chapters.txt
+*.work/
+voice/
+tmp/
+notes.md
+*.onnx
+*.bin

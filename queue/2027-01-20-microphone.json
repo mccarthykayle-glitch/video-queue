@@ -1,0 +1,57 @@
+{
+ "format": "short",
+ "footer": "15-Minute Fix",
+ "youtube": {
+  "title": "“You're on mute”... but you're not? Mic checks",
+  "description": "Nobody can hear you in the call. Check these places in order.\n\nPractise with a timed drill: https://fifteen-minute-fix.lovable.app\n\n#ITSupport #RemoteWork #Windows\n\n© 2027 Kayle McCarthy, 15-Minute Fix. Please don't re-upload."
+ },
+ "skool": {
+  "title": "Fix it while the call is live",
+  "post": "You are supporting someone who is already in a meeting and can't be heard. You can only type to them. Write three short messages, in order."
+ },
+ "scenes": [
+  {
+   "chapter": "Live call",
+   "title": "Nobody can hear you",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Your call has started, and nobody can hear you. Here's the order to check."
+    }
+   ]
+  },
+  {
+   "chapter": "Order",
+   "title": "Headset, app, Windows",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "First, the mute button on the headset itself.",
+     "show": "1. Mute switch on the headset"
+    },
+    {
+     "say": "Second, the call app. Is it using the right microphone?",
+     "show": "2. Right microphone in the app"
+    },
+    {
+     "say": "Third, Windows. Open Settings, Privacy and security, Microphone, and allow access.",
+     "show": "3. Settings > Privacy & security > Microphone"
+    }
+   ]
+  },
+  {
+   "chapter": "Habit",
+   "title": "Test before the meeting",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Most call apps have a test call. Use it five minutes early.",
+     "show": "Test call, 5 minutes early"
+    },
+    {
+     "say": "Has this happened to you in an interview?"
+    }
+   ]
+  }
+ ]
+}

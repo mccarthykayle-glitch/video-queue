@@ -1,0 +1,58 @@
+{
+ "format": "short",
+ "footer": "15-Minute Fix",
+ "youtube": {
+  "title": "Red cross on a network drive? Try this first",
+  "description": "A red cross does not always mean the drive is gone.\n\nPractise with a timed drill: https://fifteen-minute-fix.lovable.app\n\n#ITSupport #Windows #HelpDesk\n\n© 2027 Kayle McCarthy, 15-Minute Fix. Please don't re-upload."
+ },
+ "skool": {
+  "title": "Only you, or everyone?",
+  "post": "Three people report a red cross on the same shared drive, and a fourth says theirs works. What do you ask next, and why does it matter?"
+ },
+ "scenes": [
+  {
+   "chapter": "Not panic",
+   "title": "A red cross on the drive",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Your shared drive has a red cross. The files are probably still there.",
+     "show": "Red cross = not connected right now"
+    }
+   ]
+  },
+  {
+   "chapter": "First",
+   "title": "Open it anyway",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Double-click it. Windows often reconnects when you open it.",
+     "show": "1. Double-click the drive"
+    },
+    {
+     "say": "Working from home? Connect the {VPN|V P N} first.",
+     "show": "2. At home: connect the VPN"
+    }
+   ]
+  },
+  {
+   "chapter": "Then",
+   "title": "Is it only you?",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Ask a colleague if theirs works. If nobody can open it, tell {IT|I T}, because it's not your computer.",
+     "show": "3. Only you, or everyone?"
+    },
+    {
+     "say": "Don't delete the drive until you've written down its path.",
+     "show": "Write down the path first"
+    },
+    {
+     "say": "Do you know your drive's path?"
+    }
+   ]
+  }
+ ]
+}

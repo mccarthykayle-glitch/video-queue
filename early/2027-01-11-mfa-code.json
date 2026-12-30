@@ -1,0 +1,62 @@
+{
+ "format": "short",
+ "footer": "15-Minute Fix",
+ "youtube": {
+  "title": "Sign-in code not arriving? Don't keep tapping resend",
+  "description": "Asking again and again can make it worse. Try these calm checks instead.\n\nPractise with a timed drill: https://fifteen-minute-fix.lovable.app\n\n#CyberSecurity #ITSupport #MFA\n\n© 2027 Kayle McCarthy, 15-Minute Fix. Please don't re-upload."
+ },
+ "skool": {
+  "title": "Would you approve it?",
+  "post": "It's 21:40. Your phone asks you to approve a sign-in, but you aren't signing in to anything. What do you press, and what do you do next? Bonus: who would you tell at work?"
+ },
+ "scenes": [
+  {
+   "chapter": "Pause",
+   "title": "Stop pressing resend",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Your code hasn't arrived. Asking again and again can get you blocked for a while.",
+     "show": "Too many requests can block you"
+    }
+   ]
+  },
+  {
+   "chapter": "Check",
+   "title": "Four quick checks",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Does the phone have signal or internet?",
+     "show": "1. Signal or internet"
+    },
+    {
+     "say": "Is it the right phone number or app?",
+     "show": "2. Right number or app"
+    },
+    {
+     "say": "Are notifications switched on?",
+     "show": "3. Notifications on"
+    },
+    {
+     "say": "Is the phone's clock set automatically? App codes depend on the time.",
+     "show": "4. Clock set automatically"
+    }
+   ]
+  },
+  {
+   "chapter": "Stay safe",
+   "title": "The code is only for you",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Never read a code to someone who contacts you. And if a prompt appears that you didn't start, press Deny.",
+     "show": "Never share it\nDidn't ask for it? Deny"
+    },
+    {
+     "say": "Which check do you forget?"
+    }
+   ]
+  }
+ ]
+}

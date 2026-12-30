@@ -1,0 +1,58 @@
+{
+ "format": "short",
+ "footer": "15-Minute Fix",
+ "youtube": {
+  "title": "Email won't send? Your file is too big",
+  "description": "Send a link instead of the file, and check who can open it.\n\nPractise with a timed drill: https://fifteen-minute-fix.lovable.app\n\n#Email #ITSupport #TechTips\n\n© 2027 Kayle McCarthy, 15-Minute Fix. Please don't re-upload."
+ },
+ "skool": {
+  "title": "Share it safely",
+  "post": "You need to send a 200 MB video to one client. Describe how you would share it so that only the client can open it, and how you would check that."
+ },
+ "scenes": [
+  {
+   "chapter": "Stuck",
+   "title": "It's still in your Outbox",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Your email won't leave. Check the attachment, because every email service has a size limit.",
+     "show": "Too big = it bounces or gets stuck"
+    }
+   ]
+  },
+  {
+   "chapter": "Better",
+   "title": "Send a link, not a file",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Put the file in your cloud storage, and share a link.",
+     "show": "Cloud storage > Share > Copy link"
+    },
+    {
+     "say": "Choose who can open it. For private files, pick named people, not anyone with the link.",
+     "show": "Private? Choose named people"
+    }
+   ]
+  },
+  {
+   "chapter": "Test",
+   "title": "Check the link first",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Open the link in a private window. If you can see it there, so can anyone who has it.",
+     "show": "Private window = what strangers see"
+    },
+    {
+     "say": "At work, use the storage your company gives you.",
+     "show": "At work: company storage only"
+    },
+    {
+     "say": "What's the biggest file you've tried to email?"
+    }
+   ]
+  }
+ ]
+}

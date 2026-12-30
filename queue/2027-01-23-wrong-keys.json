@@ -1,0 +1,55 @@
+{
+ "format": "short",
+ "footer": "15-Minute Fix",
+ "youtube": {
+  "title": "Keyboard typing the wrong symbols? One shortcut",
+  "description": "If @ and \" have swapped, your keyboard is not broken.\n\nPractise with a timed drill: https://fifteen-minute-fix.lovable.app\n\n#Windows #ITSupport #TechTips\n\n© 2027 Kayle McCarthy, 15-Minute Fix. Please don't re-upload."
+ },
+ "skool": {
+  "title": "Password suddenly wrong?",
+  "post": "A user's password worked yesterday and fails today. How could the keyboard layout be the cause, and how would you check without asking for the password?"
+ },
+ "scenes": [
+  {
+   "chapter": "Strange",
+   "title": "The at sign gives you quotes",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "You press the at sign, and get quote marks. Your keyboard isn't broken.",
+     "show": "@ and \" swapped?"
+    }
+   ]
+  },
+  {
+   "chapter": "Cause",
+   "title": "The layout changed",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Windows is using another country's layout. {UK|U K} and {US|U S} keyboards swap those two keys.",
+     "show": "UK layout and US layout differ"
+    }
+   ]
+  },
+  {
+   "chapter": "Fix",
+   "title": "Windows + Space",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Hold the Windows key and tap Space to switch layouts.",
+     "show": "Hold Windows, tap Space"
+    },
+    {
+     "say": "Look near the clock to see which one is on.",
+     "show": "Check the letters near the clock"
+    },
+    {
+     "say": "It can also stop your password from working. Which layout do you use?",
+     "show": "Password failing? Check the layout"
+    }
+   ]
+  }
+ ]
+}

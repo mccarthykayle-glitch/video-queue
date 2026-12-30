@@ -1,0 +1,62 @@
+{
+ "format": "short",
+ "footer": "15-Minute Fix",
+ "youtube": {
+  "title": "Task Manager: the only 3 columns you need first",
+  "description": "Open it with one shortcut and find what is slowing a PC down.\n\nPractise with a timed drill: https://fifteen-minute-fix.lovable.app\n\n#Windows #ITSupport #LearnIT\n\n© 2027 Kayle McCarthy, 15-Minute Fix. Please don't re-upload."
+ },
+ "skool": {
+  "title": "What's at the top of yours?",
+  "post": "Open Task Manager with Ctrl + Shift + Esc and click the Memory column. Which app is at the top? Is that what you expected? Don't end anything, just look."
+ },
+ "scenes": [
+  {
+   "chapter": "Shortcut",
+   "title": "Ctrl + Shift + Esc",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Three keys open one of the most useful tools in Windows. Control, Shift, Escape.",
+     "show": "Opens Task Manager"
+    }
+   ]
+  },
+  {
+   "chapter": "Read it",
+   "title": "Three columns to read",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "{CPU|C P U}: how hard the computer is thinking.",
+     "show": "CPU: thinking"
+    },
+    {
+     "say": "Memory: how much it's holding open.",
+     "show": "Memory: holding open"
+    },
+    {
+     "say": "Disk: how busy it is reading and saving.",
+     "show": "Disk: reading and saving"
+    }
+   ]
+  },
+  {
+   "chapter": "Use it",
+   "title": "Click a column to sort",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Click the column name, and the busiest app moves to the top.",
+     "show": "Busiest app goes to the top"
+    },
+    {
+     "say": "Only end apps you recognise, and save your work first.",
+     "show": "Don't know it? Look it up first"
+    },
+    {
+     "say": "What's at the top of yours right now?"
+    }
+   ]
+  }
+ ]
+}

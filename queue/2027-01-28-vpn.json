@@ -1,0 +1,58 @@
+{
+ "format": "short",
+ "footer": "15-Minute Fix",
+ "youtube": {
+  "title": "VPN connected but work sites won't open?",
+  "description": "Connected does not always mean working. Try these safe checks.\n\nPractise with a timed drill: https://fifteen-minute-fix.lovable.app\n\n#VPN #ITSupport #RemoteWork\n\n© 2027 Kayle McCarthy, 15-Minute Fix. Please don't re-upload."
+ },
+ "skool": {
+  "title": "Write the VPN ticket",
+  "post": "The VPN shows connected but the staff site will not open. Write the ticket in four lines: what works, what fails, the exact message, and when it last worked. Make up the details."
+ },
+ "scenes": [
+  {
+   "chapter": "Confusing",
+   "title": "It says connected",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Your {VPN|V P N} says connected, but the company site won't open.",
+     "show": "Connected, but not working"
+    }
+   ]
+  },
+  {
+   "chapter": "Test",
+   "title": "Which part works?",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Do normal websites open? If not, fix your internet first.",
+     "show": "1. Do normal sites open?"
+    },
+    {
+     "say": "Then disconnect the {VPN|V P N}, wait ten seconds, and connect again.",
+     "show": "2. Disconnect, wait, reconnect"
+    }
+   ]
+  },
+  {
+   "chapter": "Report",
+   "title": "Tell IT these three things",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Still stuck? Say which site fails, the exact message, and when it last worked.",
+     "show": "Which site\nExact message\nWhen it last worked"
+    },
+    {
+     "say": "Don't change network settings on a work laptop yourself.",
+     "show": "Leave the network settings alone"
+    },
+    {
+     "say": "Which of the three do people forget?"
+    }
+   ]
+  }
+ ]
+}

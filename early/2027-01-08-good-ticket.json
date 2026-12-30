@@ -1,0 +1,62 @@
+{
+ "format": "short",
+ "footer": "15-Minute Fix",
+ "youtube": {
+  "title": "Bad IT ticket vs good IT ticket",
+  "description": "“It's not working” slows everyone down. Use this simple four-line ticket instead.\n\nPractise with a timed drill: https://fifteen-minute-fix.lovable.app\n\n#ITSupport #HelpDesk #ITCareers\n\n© 2027 Kayle McCarthy, 15-Minute Fix. Please don't re-upload."
+ },
+ "skool": {
+  "title": "Fix this ticket",
+  "post": "Here is a real-sounding bad ticket: “Email is broken again, urgent!!” Rewrite it using four lines: what I was doing, what it said, since when and who, and what I tried. Make up sensible details."
+ },
+ "scenes": [
+  {
+   "chapter": "Before",
+   "title": "“Computer broken. Please help.”",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "This ticket tells support almost nothing. So the first reply will be a list of questions.",
+     "show": "Which computer? Broken how? Since when?"
+    }
+   ]
+  },
+  {
+   "chapter": "After",
+   "title": "Four lines that help",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Say what you were doing.",
+     "show": "I was: printing an invoice"
+    },
+    {
+     "say": "Say what happened, with the exact message.",
+     "show": "It said: Printer offline"
+    },
+    {
+     "say": "Say when it started, and who else has it.",
+     "show": "Since: 09:15, only me"
+    },
+    {
+     "say": "And say what you already tried.",
+     "show": "I tried: restarting the printer"
+    }
+   ]
+  },
+  {
+   "chapter": "Result",
+   "title": "Faster for everyone",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Same problem, same person, but now support can start working on it straight away.",
+     "show": "Doing. Message. When. Tried."
+    },
+    {
+     "say": "Which line do people forget most?"
+    }
+   ]
+  }
+ ]
+}

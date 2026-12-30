@@ -1,0 +1,58 @@
+{
+ "format": "short",
+ "footer": "15-Minute Fix",
+ "youtube": {
+  "title": "Wrong clock, broken websites? They're linked",
+  "description": "A wrong date can stop secure websites and sign-in codes from working. Here is the quick fix on Windows.\n\nPractise with a timed drill: https://fifteen-minute-fix.lovable.app\n\n#Windows #ITSupport #TechTips\n\n© 2027 Kayle McCarthy, 15-Minute Fix. Please don't re-upload."
+ },
+ "skool": {
+  "title": "The clock did it",
+  "post": "Why would a wrong year on a laptop cause security warnings on websites? Explain it in two sentences for someone who has never heard of a certificate."
+ },
+ "scenes": [
+  {
+   "chapter": "Odd fault",
+   "title": "Security warnings everywhere",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Every website shows a security warning. Before you blame the internet, look at the clock.",
+     "show": "Check the date, not just the time"
+    }
+   ]
+  },
+  {
+   "chapter": "Why",
+   "title": "Security has dates on it",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Secure sites use certificates with a start and an end date. If your computer thinks it's another year, they look invalid.",
+     "show": "Wrong year = certificates look invalid"
+    }
+   ]
+  },
+  {
+   "chapter": "Fix",
+   "title": "Set time automatically",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Open Settings, then Time and language, then Date and time.",
+     "show": "Settings > Time & language > Date & time"
+    },
+    {
+     "say": "Turn on Set time automatically, and check the time zone.",
+     "show": "Set time automatically: On\nTime zone: correct"
+    },
+    {
+     "say": "Does it keep going wrong after you switch off? Get the laptop checked.",
+     "show": "Keeps happening? Get it checked"
+    },
+    {
+     "say": "Has a wrong clock ever caught you out?"
+    }
+   ]
+  }
+ ]
+}

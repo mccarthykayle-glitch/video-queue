@@ -1,0 +1,58 @@
+{
+ "format": "short",
+ "footer": "15-Minute Fix",
+ "youtube": {
+  "title": "One website won't load? Test it in 3 steps",
+  "description": "If other sites work, your internet is fine. Find out whether it is the site, the browser or your network.\n\nPractise with a timed drill: https://fifteen-minute-fix.lovable.app\n\n#ITSupport #TechTips #Troubleshooting\n\n© 2027 Kayle McCarthy, 15-Minute Fix. Please don't re-upload."
+ },
+ "skool": {
+  "title": "Is it me or the site?",
+  "post": "A website opens on your phone using mobile data, but not on your laptop using Wi-Fi. Name two things that could be the cause, and the next test you would do."
+ },
+ "scenes": [
+  {
+   "chapter": "Good news",
+   "title": "Only one site is broken",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "One website won't open, but everything else does. So your internet works.",
+     "show": "Other sites open = internet is fine"
+    }
+   ]
+  },
+  {
+   "chapter": "Test",
+   "title": "Change one thing at a time",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Try the site in a private window. If it opens there, clear that site's saved data.",
+     "show": "1. Private window"
+    },
+    {
+     "say": "Try another browser.",
+     "show": "2. Another browser"
+    },
+    {
+     "say": "Then try your phone on mobile data. If it works there, your network may be the problem.",
+     "show": "3. Phone on mobile data"
+    }
+   ]
+  },
+  {
+   "chapter": "Answer",
+   "title": "Fails everywhere?",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "If it fails everywhere, the site itself is probably down. Wait, and try later.",
+     "show": "Fails everywhere = probably the site"
+    },
+    {
+     "say": "Which test would you do first?"
+    }
+   ]
+  }
+ ]
+}

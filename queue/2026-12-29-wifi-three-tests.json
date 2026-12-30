@@ -1,0 +1,88 @@
+{
+ "format": "short",
+ "footer": "15-Minute Fix",
+ "scenes": [
+  {
+   "chapter": "Wi-Fi fix",
+   "title": "Connected, but no internet?",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Wi-Fi says connected, but nothing loads? Three quick tests show you where it breaks."
+    }
+   ],
+   "stage": 0
+  },
+  {
+   "chapter": "Test 1",
+   "title": "Can you reach the router?",
+   "kind": "terminal",
+   "beats": [
+    {
+     "say": "First, open Command Prompt and ping your router. Its address is the default gateway.",
+     "show": "> ping 192.168.1.1"
+    },
+    {
+     "say": "No reply? The problem may be between you and the router.",
+     "show": "Reply from 192.168.1.1"
+    }
+   ],
+   "stage": 1
+  },
+  {
+   "chapter": "Test 2",
+   "title": "Can you reach the internet?",
+   "kind": "terminal",
+   "beats": [
+    {
+     "say": "Router replies? Now ping {1.1.1.1|one dot one dot one dot one}.",
+     "show": "> ping 1.1.1.1"
+    },
+    {
+     "say": "If only this one fails, look at the router or your provider.",
+     "show": "Request timed out."
+    }
+   ],
+   "stage": 2
+  },
+  {
+   "chapter": "Test 3",
+   "title": "Can you find websites by name?",
+   "kind": "terminal",
+   "beats": [
+    {
+     "say": "If that replies too, type {nslookup|N S lookup} {example.com|example dot com}.",
+     "show": "> nslookup example.com"
+    },
+    {
+     "say": "If it can't find the name, {DNS|D N S} is the likely fault.",
+     "show": "*** Request timed out"
+    }
+   ],
+   "stage": 3
+  },
+  {
+   "chapter": "Remember",
+   "title": "Router. Internet. Names.",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Router, internet, names. Test in that order, and you stop guessing.",
+     "show": "1. Router\n2. Internet\n3. Names"
+    },
+    {
+     "say": "Which one catches you out? Tell me in the comments."
+    }
+   ],
+   "stage": 4
+  }
+ ],
+ "youtube": {
+  "title": "Wi-Fi connected but no internet? 3 quick tests",
+  "description": "Three quick tests show where your connection breaks: the router, the internet or DNS. Try them in this order.\n\nPractise with a timed drill: https://fifteen-minute-fix.lovable.app\n\n#WiFi #ITSupport #Networking\n\n© 2026 Kayle McCarthy, 15-Minute Fix. Please don't re-upload."
+ },
+ "skool": {
+  "title": "Router, internet or DNS?",
+  "post": "A laptop shows Wi-Fi connected, but no website opens. The router replies to ping. 1.1.1.1 replies too. Which part is most likely at fault, and which command would you use to prove it?"
+ }
+}

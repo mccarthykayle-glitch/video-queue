@@ -1,0 +1,58 @@
+{
+ "format": "short",
+ "footer": "15-Minute Fix",
+ "youtube": {
+  "title": "Blue screen? Write this down before it's gone",
+  "description": "A crash screen gives you clues for a few seconds. Know which three to save.\n\nPractise with a timed drill: https://fifteen-minute-fix.lovable.app\n\n#Windows #ITSupport #Troubleshooting\n\n© 2027 Kayle McCarthy, 15-Minute Fix. Please don't re-upload."
+ },
+ "skool": {
+  "title": "Crash notes: what would you record?",
+  "post": "A colleague's PC crashed and restarted. They say it was a blue screen with some writing. Write the three questions you would ask them, in the order you would ask them."
+ },
+ "scenes": [
+  {
+   "chapter": "Don't panic",
+   "title": "The screen is trying to help",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Windows just crashed. Before that screen disappears, grab your phone and take a photo.",
+     "show": "Take a photo"
+    }
+   ]
+  },
+  {
+   "chapter": "Look for",
+   "title": "Three clues",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "First, the stop code. It's the best thing to search for.",
+     "show": "1. The stop code"
+    },
+    {
+     "say": "Second, a file name, if one is shown.",
+     "show": "2. Any file name shown"
+    },
+    {
+     "say": "Third, what changed just before: an update, a new device, or a new app.",
+     "show": "3. What changed just before"
+    }
+   ]
+  },
+  {
+   "chapter": "Then",
+   "title": "Once, or again and again?",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "If it happened once, note it and carry on. If it keeps happening, back up your files and get help.",
+     "show": "Once: note it\nRepeating: back up and get help"
+    },
+    {
+     "say": "What stop code have you seen?"
+    }
+   ]
+  }
+ ]
+}

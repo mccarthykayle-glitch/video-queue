@@ -1,0 +1,58 @@
+{
+ "format": "short",
+ "footer": "15-Minute Fix",
+ "youtube": {
+  "title": "Address starts with 169.254? Here's what it means",
+  "description": "When Windows cannot get an address from the network, it gives itself one. Learn to spot it and what to check first.\n\nPractise with a timed drill: https://fifteen-minute-fix.lovable.app\n\n#DHCP #Networking #ITSupport\n\n© 2027 Kayle McCarthy, 15-Minute Fix. Please don't re-upload."
+ },
+ "skool": {
+  "title": "Spot the clue: 169.254",
+  "post": "A user says the internet is down. ipconfig shows 169.254.10.7. Without touching anything, what does that number already tell you, and what is the first question you would ask the user?"
+ },
+ "scenes": [
+  {
+   "chapter": "Clue spotting",
+   "title": "One number gives it away",
+   "kind": "terminal",
+   "beats": [
+    {
+     "say": "You run {ipconfig|I P config}, and the address starts with {169.254|one six nine, dot, two five four}. That is a clue.",
+     "show": "> ipconfig"
+    },
+    {
+     "say": "It means Windows gave itself an address, because the network didn't hand one out.",
+     "show": "Autoconfiguration IPv4 Address:\n169.254.10.7"
+    }
+   ]
+  },
+  {
+   "chapter": "Why",
+   "title": "Meet DHCP",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Normally a service called {DHCP|D H C P}, often in your router, gives each device an address.",
+     "show": "DHCP hands out addresses"
+    }
+   ]
+  },
+  {
+   "chapter": "Check",
+   "title": "What to try, in order",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Check the cable or Wi-Fi first. Then see if other devices work.",
+     "show": "1. Cable or Wi-Fi\n2. Do other devices work?"
+    },
+    {
+     "say": "Then restart the router, if it's yours. At work, tell the {IT|I T} team.",
+     "show": "3. Restart your own router\nAt work: tell IT"
+    },
+    {
+     "say": "Seen this number before? Tell me where."
+    }
+   ]
+  }
+ ]
+}

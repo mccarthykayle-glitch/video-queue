@@ -1,0 +1,57 @@
+{
+ "format": "short",
+ "footer": "15-Minute Fix",
+ "youtube": {
+  "title": "Wi-Fi slow in one room? Move this",
+  "description": "Before you buy anything, look at where the router is standing.\n\nPractise with a timed drill: https://fifteen-minute-fix.lovable.app\n\n#WiFi #ITSupport #TechTips\n\n© 2027 Kayle McCarthy, 15-Minute Fix. Please don't re-upload."
+ },
+ "skool": {
+  "title": "Before and after",
+  "post": "Run a speed test next to your router, then in your worst room. Post both numbers. What is between the two places: walls, a fridge, a mirror?"
+ },
+ "scenes": [
+  {
+   "chapter": "Free fix",
+   "title": "Look at your router",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Slow Wi-Fi in one room? Before you buy anything, look at where the router is."
+    }
+   ]
+  },
+  {
+   "chapter": "Move it",
+   "title": "High, open, central",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Behind the {TV|T V}, in a cupboard, or on the floor are bad places.",
+     "show": "Not behind the TV or in a cupboard"
+    },
+    {
+     "say": "Put it higher up, in the open, nearer the middle of the home.",
+     "show": "High, open, near the middle"
+    }
+   ]
+  },
+  {
+   "chapter": "Compare",
+   "title": "Test, move, test again",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Run a speed test in the slow room. Move the router. Test again.",
+     "show": "Test > move > test again"
+    },
+    {
+     "say": "If only a cable is fast, the signal is the problem, not your provider.",
+     "show": "Cable fast, Wi-Fi slow = signal"
+    },
+    {
+     "say": "Where is your router hiding?"
+    }
+   ]
+  }
+ ]
+}

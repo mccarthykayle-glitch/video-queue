@@ -1,0 +1,58 @@
+{
+ "format": "short",
+ "footer": "15-Minute Fix",
+ "youtube": {
+  "title": "Ping explained in under a minute",
+  "description": "Ping asks a simple question: are you there? Learn how to read the answer.\n\nPractise with a timed drill: https://fifteen-minute-fix.lovable.app\n\n#Networking #ITSupport #LearnIT\n\n© 2027 Kayle McCarthy, 15-Minute Fix. Please don't re-upload."
+ },
+ "skool": {
+  "title": "What is your ping?",
+  "post": "Run ping 1.1.1.1 and post the average time. Then answer this: a server does not reply to ping, but its website opens. What does that tell you?"
+ },
+ "scenes": [
+  {
+   "chapter": "Idea",
+   "title": "“Are you there?”",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Ping sends a small message and waits for an answer. That's all it does.",
+     "show": "A small question, and an answer"
+    }
+   ]
+  },
+  {
+   "chapter": "Try it",
+   "title": "Read the reply",
+   "kind": "terminal",
+   "beats": [
+    {
+     "say": "In Command Prompt, type ping {1.1.1.1|one dot one dot one dot one}.",
+     "show": "> ping 1.1.1.1"
+    },
+    {
+     "say": "Time shows how long the answer took. Lower is quicker.",
+     "show": "Reply from 1.1.1.1: time=18ms"
+    },
+    {
+     "say": "Lost packets are questions that got no answer.",
+     "show": "Lost = 0 (0% loss)"
+    }
+   ]
+  },
+  {
+   "chapter": "Careful",
+   "title": "No reply isn't proof",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Some computers are set to ignore ping. So no reply doesn't always mean it's down.",
+     "show": "No reply can mean blocked, not broken"
+    },
+    {
+     "say": "What time do you get?"
+    }
+   ]
+  }
+ ]
+}

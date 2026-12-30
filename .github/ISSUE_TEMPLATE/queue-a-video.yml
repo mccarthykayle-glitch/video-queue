@@ -1,0 +1,8 @@
+name: Queue a video
+description: Paste a script from Claude. It joins the end of the queue.
+title: "New video"
+body:
+  - type: textarea
+    id: script
+    attributes: { label: Script, description: "Paste Claude's whole code block here.", render: json }
+    validations: { required: true }

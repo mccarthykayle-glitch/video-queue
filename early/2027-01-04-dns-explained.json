@@ -1,0 +1,54 @@
+{
+ "format": "short",
+ "footer": "15-Minute Fix",
+ "youtube": {
+  "title": "What is DNS? Why names work but the internet fails",
+  "description": "Computers use numbers, people use names, and DNS connects the two. Learn one command that tests it.\n\nPractise with a timed drill: https://fifteen-minute-fix.lovable.app\n\n#DNS #ITSupport #Networking\n\n© 2027 Kayle McCarthy, 15-Minute Fix. Please don't re-upload."
+ },
+ "skool": {
+  "title": "Explain DNS in one sentence",
+  "post": "Pretend a friend asks why the internet is down when the Wi-Fi shows connected. Explain DNS to them in one sentence, with no jargon. Then run nslookup example.com and tell us whether it worked."
+ },
+ "scenes": [
+  {
+   "chapter": "DNS",
+   "title": "The internet's contact list",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "You don't remember your friends' phone numbers. Your phone looks them up. {DNS|D N S} does that for websites.",
+     "show": "Name in, number out"
+    }
+   ]
+  },
+  {
+   "chapter": "Test it",
+   "title": "Ask DNS a question",
+   "kind": "terminal",
+   "beats": [
+    {
+     "say": "In Command Prompt, type {nslookup|N S lookup} {example.com|example dot com}.",
+     "show": "> nslookup example.com"
+    },
+    {
+     "say": "If you get addresses back, the lookup worked.",
+     "show": "Name:      example.com\nAddresses: (one or more)"
+    }
+   ]
+  },
+  {
+   "chapter": "When it breaks",
+   "title": "Connected, but no sites open",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "If lookups fail while the connection itself works, websites stop opening by name.",
+     "show": "Connection fine + lookup fails = suspect DNS"
+    },
+    {
+     "say": "Could you explain {DNS|D N S} to a friend in one sentence? Try it in the comments."
+    }
+   ]
+  }
+ ]
+}

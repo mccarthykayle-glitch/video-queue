@@ -1,0 +1,57 @@
+{
+ "format": "short",
+ "footer": "15-Minute Fix",
+ "youtube": {
+  "title": "What is an IP address? Find yours with one command",
+  "description": "An IP address is how your computer gets its replies on a network. See how to find yours on Windows with one command.\n\nPractise with a timed drill: https://fifteen-minute-fix.lovable.app\n\n#ITSupport #Networking #LearnIT\n\n© 2027 Kayle McCarthy, 15-Minute Fix. Please don't re-upload."
+ },
+ "skool": {
+  "title": "What does your IP address start with?",
+  "post": "Open Command Prompt, type ipconfig and find the IPv4 Address line. Share only the first two numbers, for example 192.168. Did anyone get something different from 192.168? What do you think that means?"
+ },
+ "scenes": [
+  {
+   "chapter": "Networking basics",
+   "title": "What is an IP address?",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Every reply from the internet needs to know where to go. That is what an {IP|I P} address is for."
+    },
+    {
+     "say": "Think of it as your computer's address on the network.",
+     "show": "Your computer's address on the network"
+    }
+   ]
+  },
+  {
+   "chapter": "Try it",
+   "title": "Find yours",
+   "kind": "terminal",
+   "beats": [
+    {
+     "say": "Open Command Prompt, type {ipconfig|I P config}, and press Enter.",
+     "show": "> ipconfig"
+    },
+    {
+     "say": "Look for {IPv4|I P version 4} Address. On home Wi-Fi it often starts with {192.168|one nine two, dot, one six eight}.",
+     "show": "IPv4 Address . . : 192.168.1.24"
+    }
+   ]
+  },
+  {
+   "chapter": "Good to know",
+   "title": "Two addresses, not one",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "That one is private, for your home network. Websites normally see your router's public address instead.",
+     "show": "Private: inside your network\nPublic: what websites see"
+    },
+    {
+     "say": "What does yours start with? Share only the first two numbers."
+    }
+   ]
+  }
+ ]
+}

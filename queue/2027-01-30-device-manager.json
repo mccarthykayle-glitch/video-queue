@@ -1,0 +1,58 @@
+{
+ "format": "short",
+ "footer": "15-Minute Fix",
+ "youtube": {
+  "title": "Device Manager: what the yellow sign means",
+  "description": "It marks the device that has a problem. Learn what to do next, safely.\n\nPractise with a timed drill: https://fifteen-minute-fix.lovable.app\n\n#Windows #ITSupport #LearnIT\n\n© 2027 Kayle McCarthy, 15-Minute Fix. Please don't re-upload."
+ },
+ "skool": {
+  "title": "Any yellow signs?",
+  "post": "Open Device Manager and look, but don't change anything. Do you see a yellow sign? If you do, what does Device status say? If not, tell us how many network adapters you have."
+ },
+ "scenes": [
+  {
+   "chapter": "Find it",
+   "title": "Right-click Start",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Something you plugged in doesn't work? Right-click Start, and choose Device Manager.",
+     "show": "Right-click Start > Device Manager"
+    }
+   ]
+  },
+  {
+   "chapter": "Read it",
+   "title": "The yellow sign",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "A yellow warning sign means Windows has a problem with that device.",
+     "show": "Yellow sign = a problem here"
+    },
+    {
+     "say": "Double-click it and read the device status. There's often a code you can look up.",
+     "show": "Double-click > Device status"
+    }
+   ]
+  },
+  {
+   "chapter": "Safe fix",
+   "title": "Drivers from the right place",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Get drivers from Windows Update or the maker's own website. Avoid driver updater apps from adverts.",
+     "show": "Windows Update or the maker's site"
+    },
+    {
+     "say": "On a work computer, let {IT|I T} do this part.",
+     "show": "Work PC? Ask IT"
+    },
+    {
+     "say": "Do you have any yellow signs? Go and look."
+    }
+   ]
+  }
+ ]
+}

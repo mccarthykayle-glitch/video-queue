@@ -1,0 +1,14 @@
+name: 2. Send the Skool post
+on:
+  schedule: [{ cron: "23 16 * * *" }]   # 18:23 in South Africa
+  workflow_dispatch:
+permissions: { contents: write, issues: write }
+concurrency: queue
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env: { GH_TOKEN: "${{ github.token }}", DISCORD_WEBHOOK: "${{ secrets.DISCORD_WEBHOOK }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 queue_tool.py skool

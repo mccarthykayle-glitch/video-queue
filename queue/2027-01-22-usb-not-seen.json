@@ -1,0 +1,62 @@
+{
+ "format": "short",
+ "footer": "15-Minute Fix",
+ "youtube": {
+  "title": "USB stick not showing? Don't format it yet",
+  "description": "Windows may offer to format it. If you need the files, press Cancel.\n\nPractise with a timed drill: https://fifteen-minute-fix.lovable.app\n\n#Windows #ITSupport #DataSafety\n\n© 2027 Kayle McCarthy, 15-Minute Fix. Please don't re-upload."
+ },
+ "skool": {
+  "title": "Would you press Format?",
+  "post": "A user says Windows wants to format their USB stick, and their only copy of a report is on it. What do you tell them to do in the next ten seconds, and what do you test next?"
+ },
+ "scenes": [
+  {
+   "chapter": "Careful",
+   "title": "Need the files? Press Cancel",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "If Windows asks to format the stick, and you need what's on it, press Cancel. Formatting removes your files.",
+     "show": "Format = your files are removed"
+    }
+   ]
+  },
+  {
+   "chapter": "Test",
+   "title": "Change the port, then the PC",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Try another port, straight into the computer, not through a hub.",
+     "show": "1. Another port, no hub"
+    },
+    {
+     "say": "Then try another computer.",
+     "show": "2. Another computer"
+    }
+   ]
+  },
+  {
+   "chapter": "Result",
+   "title": "What it tells you",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Works on the other one? Then the stick is fine, and your first computer needs checking.",
+     "show": "Works there: check the first PC"
+    },
+    {
+     "say": "Fails on both? The stick may be failing. Get help before trying repairs.",
+     "show": "Fails on both: stick may be failing"
+    },
+    {
+     "say": "Found a stick on the floor? Never plug it in.",
+     "show": "Unknown stick? Don't plug it in"
+    },
+    {
+     "say": "Would you have pressed Format?"
+    }
+   ]
+  }
+ ]
+}

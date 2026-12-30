@@ -1,0 +1,57 @@
+{
+ "format": "short",
+ "footer": "15-Minute Fix",
+ "youtube": {
+  "title": "Take a screenshot that IT support can use",
+  "description": "A useful screenshot shows the whole message and hides what is private.\n\nPractise with a timed drill: https://fifteen-minute-fix.lovable.app\n\n#ITSupport #Windows #HelpDesk\n\n© 2027 Kayle McCarthy, 15-Minute Fix. Please don't re-upload."
+ },
+ "skool": {
+  "title": "Screenshot check",
+  "post": "Take a screenshot of any harmless window with Windows + Shift + S. Before sharing one at work, what three things would you check are not in the picture?"
+ },
+ "scenes": [
+  {
+   "chapter": "Common mistake",
+   "title": "A blurry photo of half a message",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Support can't fix what they can't read. Here's a better way."
+    }
+   ]
+  },
+  {
+   "chapter": "Take it",
+   "title": "Windows + Shift + S",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Press Windows, Shift, and S. Then drag across the whole message.",
+     "show": "Drag across the whole message"
+    },
+    {
+     "say": "Paste it into your ticket or email with Control and V.",
+     "show": "Paste with Ctrl + V"
+    }
+   ]
+  },
+  {
+   "chapter": "Check it",
+   "title": "Before you send",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Can you read the full error, and which app it's from?",
+     "show": "Full error and app name showing"
+    },
+    {
+     "say": "Is anything private showing? Passwords, bank details, customer names? Take it again without them.",
+     "show": "Nothing private showing"
+    },
+    {
+     "say": "Do you send screenshots or photos? Be honest."
+    }
+   ]
+  }
+ ]
+}

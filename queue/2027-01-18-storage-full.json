@@ -1,0 +1,57 @@
+{
+ "format": "short",
+ "footer": "15-Minute Fix",
+ "youtube": {
+  "title": "PC storage full? See what's using it first",
+  "description": "Before you delete anything, let Windows show you where the space went.\n\nPractise with a timed drill: https://fifteen-minute-fix.lovable.app\n\n#Windows #ITSupport #TechTips\n\n© 2027 Kayle McCarthy, 15-Minute Fix. Please don't re-upload."
+ },
+ "skool": {
+  "title": "What is filling your disk?",
+  "post": "Open Settings > System > Storage on a Windows PC. Which category uses the most space? Don't delete anything yet. What would you check before you do?"
+ },
+ "scenes": [
+  {
+   "chapter": "Wait",
+   "title": "Don't delete random files",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Your disk is full, and you want to start deleting. Look first."
+    }
+   ]
+  },
+  {
+   "chapter": "Look",
+   "title": "Let Windows show you",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Open Settings, then System, then Storage.",
+     "show": "Settings > System > Storage"
+    },
+    {
+     "say": "The longest bar is where your space went.",
+     "show": "Longest bar = most space"
+    }
+   ]
+  },
+  {
+   "chapter": "Clean",
+   "title": "Start with the safe things",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Temporary files are a good start. But read the list, because Downloads may be on it.",
+     "show": "Temporary files: check Downloads first"
+    },
+    {
+     "say": "Then remove apps you don't use, and move big videos to another drive.",
+     "show": "Unused apps\nBig videos to another drive"
+    },
+    {
+     "say": "What was using most of yours?"
+    }
+   ]
+  }
+ ]
+}

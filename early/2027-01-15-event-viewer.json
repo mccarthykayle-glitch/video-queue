@@ -1,0 +1,62 @@
+{
+ "format": "short",
+ "footer": "15-Minute Fix",
+ "youtube": {
+  "title": "Event Viewer is full of errors. That's normal",
+  "description": "Beginners see red marks and panic. Learn how to look at the right minute instead.\n\nPractise with a timed drill: https://fifteen-minute-fix.lovable.app\n\n#Windows #ITSupport #Troubleshooting\n\n© 2027 Kayle McCarthy, 15-Minute Fix. Please don't re-upload."
+ },
+ "skool": {
+  "title": "Why start with the time?",
+  "post": "Event Viewer shows 200 errors. The user's app crashed at 14:05. Explain how that one fact saves you work, and which two details you would write down."
+ },
+ "scenes": [
+  {
+   "chapter": "Surprise",
+   "title": "So many red errors!",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Open Event Viewer on a healthy computer, and you'll still see errors. That's normal.",
+     "show": "Errors alone don't mean trouble"
+    }
+   ]
+  },
+  {
+   "chapter": "Method",
+   "title": "Start with the clock",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "First ask: what time did the problem happen?",
+     "show": "1. What time did it happen?"
+    },
+    {
+     "say": "Open Windows Logs, then System.",
+     "show": "2. Windows Logs > System"
+    },
+    {
+     "say": "Now look only around that minute.",
+     "show": "3. Look around that minute"
+    }
+   ]
+  },
+  {
+   "chapter": "Record",
+   "title": "Save the clue",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Write down the source and the event {ID|I D}. Those two are what you search for.",
+     "show": "Source + Event ID"
+    },
+    {
+     "say": "And be careful. If a caller uses these errors to scare you, it's a scam.",
+     "show": "A caller scaring you with errors? Scam."
+    },
+    {
+     "say": "Have you ever opened it?"
+    }
+   ]
+  }
+ ]
+}

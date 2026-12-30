@@ -1,0 +1,54 @@
+{
+ "format": "short",
+ "footer": "15-Minute Fix",
+ "youtube": {
+  "title": "Bluetooth headphones won't pair? Check this first",
+  "description": "Often they are already connected to something else.\n\nPractise with a timed drill: https://fifteen-minute-fix.lovable.app\n\n#Bluetooth #ITSupport #TechTips\n\n© 2027 Kayle McCarthy, 15-Minute Fix. Please don't re-upload."
+ },
+ "skool": {
+  "title": "On, or ready to pair?",
+  "post": "Explain to a user the difference between headphones being switched on and being in pairing mode. Keep it to two sentences, with no technical words."
+ },
+ "scenes": [
+  {
+   "chapter": "Suspect",
+   "title": "They're talking to your phone",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Headphones won't pair with your laptop? They may still be connected to your phone.",
+     "show": "Turn Bluetooth off on the phone"
+    }
+   ]
+  },
+  {
+   "chapter": "Pair",
+   "title": "Pairing mode matters",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Switched on is not the same as ready to pair. Most need a button held until a light flashes.",
+     "show": "Hold the button until it flashes"
+    },
+    {
+     "say": "On Windows, open Settings, Bluetooth and devices, then Add device.",
+     "show": "Settings > Bluetooth & devices > Add device"
+    }
+   ]
+  },
+  {
+   "chapter": "Stuck",
+   "title": "Remove, then add again",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Still stuck? Remove the old pairing, charge them, and pair again.",
+     "show": "Remove device, charge, pair again"
+    },
+    {
+     "say": "What do yours connect to by mistake?"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "format": "short",
+ "footer": "15-Minute Fix",
+ "youtube": {
+  "title": "Screen sideways or huge? Two settings fix it",
+  "description": "A turned or zoomed display looks serious, but it is usually one setting. Here is where to find it.\n\nPractise with a timed drill: https://fifteen-minute-fix.lovable.app\n\n#Windows #ITSupport #TechTips\n\n© 2027 Kayle McCarthy, 15-Minute Fix. Please don't re-upload."
+ },
+ "skool": {
+  "title": "Guide them by phone",
+  "post": "A user's screen is upside down and they are on the phone with you. Write the exact words you would use to guide them to Display orientation, one step per line."
+ },
+ "scenes": [
+  {
+   "chapter": "Looks scary",
+   "title": "Is your screen upside down?",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Nothing is broken. A setting has probably changed.",
+     "show": "Right-click the desktop > Display settings"
+    }
+   ]
+  },
+  {
+   "chapter": "Turned",
+   "title": "Sideways or upside down",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Find Display orientation, and choose Landscape.",
+     "show": "Display orientation: Landscape"
+    }
+   ]
+  },
+  {
+   "chapter": "Too big",
+   "title": "Everything is huge",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Find Scale, and pick the one marked Recommended.",
+     "show": "Scale: Recommended"
+    },
+    {
+     "say": "Then check that the resolution is the recommended one too.",
+     "show": "Resolution: Recommended"
+    }
+   ]
+  },
+  {
+   "chapter": "Tip",
+   "title": "If the mouse feels backwards",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "On a turned screen the mouse feels backwards. Go slowly, or press Windows and {I|eye} to open Settings.",
+     "show": "Windows + I opens Settings"
+    },
+    {
+     "say": "Has someone ever done this to you as a joke?"
+    }
+   ]
+  }
+ ]
+}

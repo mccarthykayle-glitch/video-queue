@@ -1,0 +1,54 @@
+{
+ "format": "short",
+ "footer": "15-Minute Fix",
+ "youtube": {
+  "title": "Black webcam screen? Look for the tiny slider",
+  "description": "The most common cause may be a cover you can move with one finger.\n\nPractise with a timed drill: https://fifteen-minute-fix.lovable.app\n\n#ITSupport #RemoteWork #Windows\n\n© 2027 Kayle McCarthy, 15-Minute Fix. Please don't re-upload."
+ },
+ "skool": {
+  "title": "Camera checklist",
+  "post": "Write a three-line checklist that someone could stick next to their screen for a camera that shows black. Easiest check first."
+ },
+ "scenes": [
+  {
+   "chapter": "Look closer",
+   "title": "Is there a cover?",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Black camera picture? Look at the camera itself. Many laptops have a tiny cover, or a key that blocks it.",
+     "show": "Check for a slider or a camera key"
+    }
+   ]
+  },
+  {
+   "chapter": "One at a time",
+   "title": "Another app may have it",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Close other apps that use the camera. Sometimes one app keeps it busy.",
+     "show": "Close other camera apps"
+    }
+   ]
+  },
+  {
+   "chapter": "Allow it",
+   "title": "Check permission",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "In Windows, open Settings, Privacy and security, Camera. Turn on camera access.",
+     "show": "Settings > Privacy & security > Camera"
+    },
+    {
+     "say": "If that switch is grey on a work laptop, ask {IT|I T}.",
+     "show": "Switch is grey? Ask IT"
+    },
+    {
+     "say": "Do you cover your camera?"
+    }
+   ]
+  }
+ ]
+}

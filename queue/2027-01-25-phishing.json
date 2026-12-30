@@ -1,0 +1,58 @@
+{
+ "format": "short",
+ "footer": "15-Minute Fix",
+ "youtube": {
+  "title": "Phishing email? Look for these 3 signs",
+  "description": "It looks real, and it wants you to hurry. That is the first clue.\n\nPractise with a timed drill: https://fifteen-minute-fix.lovable.app\n\n#CyberSecurity #Phishing #ITSupport\n\n© 2027 Kayle McCarthy, 15-Minute Fix. Please don't re-upload."
+ },
+ "skool": {
+  "title": "Spot the clues",
+  "post": "Write a short fake “parcel delivery” message with exactly three warning signs in it, using a made-up company and no real links. Can the next person find all three?"
+ },
+ "scenes": [
+  {
+   "chapter": "Pressure",
+   "title": "“Act now or lose your account”",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "If an email rushes you, slow down. Hurry is the oldest trick.",
+     "show": "Sign 1: it rushes you"
+    }
+   ]
+  },
+  {
+   "chapter": "Check",
+   "title": "Sender and link",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Look at the full sender address, not just the name.",
+     "show": "Sign 2: odd sender address"
+    },
+    {
+     "say": "On a computer, rest your mouse on the link. Does it really go to that company?",
+     "show": "Sign 3: link goes somewhere else"
+    }
+   ]
+  },
+  {
+   "chapter": "Do this",
+   "title": "Go there yourself",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Don't use the link. Type the website address yourself, or call a number you already have.",
+     "show": "Go to the site yourself"
+    },
+    {
+     "say": "Already clicked? Tell {IT|I T} straight away. Fast reporting helps everyone.",
+     "show": "Clicked? Report it now"
+    },
+    {
+     "say": "What's the best fake you've seen?"
+    }
+   ]
+  }
+ ]
+}

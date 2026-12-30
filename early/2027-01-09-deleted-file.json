@@ -1,0 +1,64 @@
+{
+ "format": "short",
+ "footer": "15-Minute Fix",
+ "youtube": {
+  "title": "Deleted a file by accident? Look here first",
+  "description": "Stop, then check these places in order before you install anything.\n\nPractise with a timed drill: https://fifteen-minute-fix.lovable.app\n\n#Windows #OneDrive #TechTips\n\n© 2027 Kayle McCarthy, 15-Minute Fix. Please don't re-upload."
+ },
+ "skool": {
+  "title": "Where would you look first?",
+  "post": "A user deleted a folder from a work computer yesterday and has already emptied the Recycle Bin. List the next two places you would check, and one thing you would tell the user not to do."
+ },
+ "scenes": [
+  {
+   "chapter": "Stop first",
+   "title": "Deleted the wrong file?",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Don't install recovery tools yet. Check these three places first."
+    }
+   ]
+  },
+  {
+   "chapter": "Place 1",
+   "title": "Undo and Recycle Bin",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Just deleted it? In File Explorer, press Control and Z.",
+     "show": "Ctrl + Z"
+    },
+    {
+     "say": "Otherwise open the Recycle Bin, right-click the file, and choose Restore.",
+     "show": "Recycle Bin > Restore"
+    }
+   ]
+  },
+  {
+   "chapter": "Place 2",
+   "title": "OneDrive on the web",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "If it was in OneDrive, check the recycle bin on the website too. Personal accounts keep files for up to thirty days.",
+     "show": "OneDrive.com > Recycle bin\nPersonal: up to 30 days"
+    }
+   ]
+  },
+  {
+   "chapter": "Place 3",
+   "title": "Ask about backups",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Work file? Ask {IT|I T} quickly. There may be a backup, but not forever.",
+     "show": "At work: ask IT soon"
+    },
+    {
+     "say": "Where did you find your last lost file?"
+    }
+   ]
+  }
+ ]
+}

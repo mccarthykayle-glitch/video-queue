@@ -1,0 +1,61 @@
+{
+ "format": "short",
+ "footer": "15-Minute Fix",
+ "youtube": {
+  "title": "Account keeps locking? Check your old phone",
+  "description": "Sometimes the person typing is not the problem. A saved old password can lock an account again and again.\n\nPractise with a timed drill: https://fifteen-minute-fix.lovable.app\n\n#HelpDesk #ITSupport #ITCareers\n\n© 2027 Kayle McCarthy, 15-Minute Fix. Please don't re-upload."
+ },
+ "skool": {
+  "title": "Role play: the account that keeps locking",
+  "post": "You are on the help desk. A caller says their account has locked three times today. Write your first three questions. Remember that the first one should protect the account."
+ },
+ "scenes": [
+  {
+   "chapter": "The case",
+   "title": "Unlocked at 9. Locked again at 10.",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "The user swears they typed the right password. They could be telling the truth."
+    }
+   ]
+  },
+  {
+   "chapter": "The suspect",
+   "title": "Something else is signing in",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "After a password change, an old phone or tablet may still be trying the old one.",
+     "show": "Old phone, old password, again and again"
+    }
+   ]
+  },
+  {
+   "chapter": "The checks",
+   "title": "What support should ask",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "First, confirm who you're talking to.",
+     "show": "1. Confirm who is calling"
+    },
+    {
+     "say": "Then ask: did you change your password lately?",
+     "show": "2. Password changed lately?"
+    },
+    {
+     "say": "Then: where else is this account signed in?",
+     "show": "3. Phone, tablet, second PC?"
+    },
+    {
+     "say": "Update the password there, then unlock the account.",
+     "show": "4. Update it there, then unlock"
+    },
+    {
+     "say": "What would you check first?"
+    }
+   ]
+  }
+ ]
+}

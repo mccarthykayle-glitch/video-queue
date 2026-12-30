@@ -1,0 +1,122 @@
+"""The daily queue. Commands: make (next due video), skool (send today's Skool post), add (queue a script from an issue)."""
+import datetime as dt, glob, html, json, os, re, subprocess, sys, urllib.request
+import xml.etree.ElementTree as ET
+from email.utils import format_datetime
+
+REPO, OWNER = os.environ["GITHUB_REPOSITORY"], os.environ["GITHUB_REPOSITORY_OWNER"]
+CHANNEL = "UCfe_8ER2ycQQli_hyeDZ4TA"
+MARK = "Kayle McCarthy, 15-Minute Fix"
+SAST = dt.timezone(dt.timedelta(hours=2))
+now = dt.datetime.now(SAST)
+today = now.date().isoformat()
+
+def run(*a, **k): return subprocess.run(a, check=True, text=True, **k)
+def gh(*a): return run("gh", *a, capture_output=True).stdout.strip()
+def load(p): return json.load(open(p, encoding="utf-8"))
+def save(p, d): open(p, "w", encoding="utf-8").write(json.dumps(d, indent=1, ensure_ascii=False) + "\n")
+def day(p): return os.path.basename(p)[:10]
+def issue(title, body): print(gh("issue", "create", "-R", REPO, "--title", title, "--body", body, "--assignee", OWNER))
+
+def commit(message):
+    run("git", "add", "-A")
+    if subprocess.run(["git", "diff", "--cached", "--quiet"]).returncode == 0: return
+    run("git", "-c", "user.name=github-actions[bot]", "-c", "user.email=41898282+github-actions[bot]@users.noreply.github.com", "commit", "-qm", message)
+    run("git", "pull", "-q", "--rebase"); run("git", "push", "-q")
+
+def check(spec):
+    """Reasons that a script cannot be queued. Empty means it is fine."""
+    try:
+        yt, sk, scenes = spec["youtube"], spec["skool"], spec["scenes"]
+        text = [yt["title"], yt["description"], sk["title"], sk["post"]] + [b["say"] for s in scenes for b in s["beats"]] + [s["title"] for s in scenes]
+        if not all(isinstance(t, str) and t.strip() for t in text): return ["some text is empty"]
+        bad = []
+        if spec.get("format") != "short": bad.append('"format" must be "short"')
+        if len(yt["title"]) > 95: bad.append("the YouTube title is too long")
+        if re.search("[<>]", yt["title"] + yt["description"]): bad.append("remove < and > from the YouTube title and description")
+        if MARK not in yt["description"]: bad.append(f'the description must include "{MARK}"')
+        if any(b.get("audio") for s in scenes for b in s["beats"]): bad.append("recordings are not supported here")
+        return bad
+    except (KeyError, TypeError, AttributeError) as e:
+        return [f"a part is missing or in the wrong place: {e}"]
+
+def add_to_feed(spec, slug, size):
+    link = f"https://github.com/{REPO}/releases/download/{slug}/{slug}.mp4"
+    e = html.escape; yt = spec["youtube"]
+    item = f"<item><title>{e(yt['title'])}</title><description>{e(yt['description'])}</description><link>https://github.com/{REPO}/releases/tag/{slug}</link><guid isPermaLink=\"false\">{slug}</guid><pubDate>{format_datetime(now)}</pubDate><enclosure url=\"{link}\" length=\"{size}\" type=\"video/mp4\"/></item>"
+    old = re.findall(r"<item>.*?</item>", open("feed.xml", encoding="utf-8").read(), re.S) if os.path.exists("feed.xml") else []
+    write_feed([item] + old[:14])
+
+def write_feed(items):
+    open("feed.xml", "w", encoding="utf-8").write(f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>15-Minute Fix video queue</title><link>https://github.com/{REPO}</link><description>New videos, ready for YouTube</description>\n' + "\n".join(items) + "\n</channel></rss>\n")
+
+def make():
+    due = [p for p in sorted(glob.glob("queue/*.json")) if day(p) <= today]
+    if due and not any(load(p).get("made") == today for p in glob.glob("done/*.json")):   # one a day
+        path = due[0]; slug = os.path.basename(path)[:-5]; spec = load(path)
+        run(sys.executable, "make_video.py", path, f"{slug}.mp4")
+        sk = spec["skool"]
+        open("notes.md", "w").write(f"{spec['youtube']['description']}\n\n**Skool: {sk['title']}**\n\n{sk['post']}\n")
+        subprocess.run(["gh", "release", "delete", slug, "-R", REPO, "--yes", "--cleanup-tag"], capture_output=True)
+        gh("release", "create", slug, f"{slug}.mp4", f"{slug}.srt", "-R", REPO, "--title", spec["youtube"]["title"], "--notes-file", "notes.md")
+        add_to_feed(spec, slug, os.path.getsize(f"{slug}.mp4"))
+        spec["made"] = today; os.remove(path); save(f"done/{slug}.json", spec)
+        commit(f"Make {slug}"); print("made", slug)
+    else: print("nothing is due")
+    left = len(glob.glob("queue/*.json"))
+    if left < 5 and not json.loads(gh("issue", "list", "-R", REPO, "--state", "open", "--search", "in:title Queue is running low", "--json", "number")):
+        issue(f"Queue is running low: {left} left", f"@{OWNER} only {left} videos are left in the queue.\n\n1. Copy the request below into Claude (the free plan works) and fill in the topic and date.\n2. Paste the script here: https://github.com/{REPO}/issues/new?template=queue-a-video.yml\n\n```text\n{open('ask-claude.txt').read()}\n```")
+
+def on_channel():
+    req = urllib.request.Request(f"https://www.youtube.com/feeds/videos.xml?channel_id={CHANNEL}", headers={"User-Agent": "Mozilla/5.0"})
+    root = ET.fromstring(urllib.request.urlopen(req, timeout=30).read())
+    n = {"a": "http://www.w3.org/2005/Atom", "y": "http://www.youtube.com/xml/schemas/2015"}
+    return {e.findtext("a:title", "", n).strip(): e.findtext("y:videoId", "", n) for e in root.findall("a:entry", n)}
+
+def skool():
+    state, live = load("state.json"), on_channel(); print(len(live), "videos on the channel feed")
+    for path in sorted(glob.glob("early/*.json") + glob.glob("done/*.json")):
+        slug = os.path.basename(path)[:-5]; spec = load(path); made = spec.get("made", day(path))
+        if slug in state["posted"] or made > today: continue
+        title, sk = spec["youtube"]["title"], spec["skool"]; vid = live.get(title.strip())
+        if vid:
+            post = f"{sk['post']}\n\nWatch the Short: https://youtu.be/{vid}\nPractise: https://fifteen-minute-fix.lovable.app"
+            issue(f"Skool post: {sk['title']}", f"@{OWNER} your Short is live: https://youtu.be/{vid}\n\n**Title to copy**\n```text\n{sk['title']}\n```\n**Post to copy**\n```text\n{post}\n```\nPaste it in your group at https://www.skool.com, then close this.")
+            state["posted"][slug] = vid; discord(sk["title"], post)
+        elif made < today and slug not in state["warned"]:
+            issue(f"Not on YouTube yet: {title}", f"@{OWNER} this Short should be public by now, but it is not on your channel. Look in YouTube Studio first. If it is not there, upload it yourself. Videos made here are under https://github.com/{REPO}/releases")
+            state["warned"].append(slug)
+    save("state.json", state); commit("Record Skool posts sent")
+
+def discord(title, post):
+    """Optional: a free Discord group can get the post automatically. Off unless the DISCORD_WEBHOOK secret exists."""
+    hook = os.environ.get("DISCORD_WEBHOOK")
+    if not hook: return
+    data = json.dumps({"content": f"**{title}**\n{post}"[:1990], "allowed_mentions": {"parse": []}}).encode()
+    try: urllib.request.urlopen(urllib.request.Request(hook, data, {"Content-Type": "application/json", "User-Agent": "video-queue"}), timeout=30)
+    except OSError: print("Discord did not accept the post")
+
+def add():
+    number, body = os.environ["ISSUE_NUMBER"], os.environ["ISSUE_BODY"]
+    def reply(text, close):
+        gh("issue", "comment", number, "-R", REPO, "--body", text)
+        if close: gh("issue", "close", number, "-R", REPO)
+    m = re.search(r"\{.*\}", body, re.S)
+    try: spec = json.loads(m.group(0)) if m else None
+    except json.JSONDecodeError as e: return reply(f"Not queued: the script is not complete JSON (line {e.lineno}). Ask Claude for the whole code block again, then edit this issue.", False)
+    if not spec: return reply("Not queued: I found no script. Edit this issue and paste Claude's whole code block.", False)
+    bad = check(spec)
+    if bad: return reply("Not queued: " + "; ".join(bad) + ". Fix it and edit this issue.", False)
+    used = {day(p) for p in glob.glob("queue/*.json") + glob.glob("early/*.json")} | {day(p) for p in glob.glob("done/*.json")}
+    titles = {load(p)["youtube"]["title"] for p in glob.glob("*/*.json")}
+    if spec["youtube"]["title"] in titles: return reply("Not queued: a video with this title already exists.", False)
+    d = max([now.date()] + [dt.date.fromisoformat(u) for u in used])
+    d += dt.timedelta(days=1)
+    spec = {k: spec[k] for k in ("format", "youtube", "skool", "scenes")} | {"footer": "15-Minute Fix"}
+    slug = f"{d}-" + (re.sub(r"[^a-z0-9]+", "-", spec["youtube"]["title"].lower()).strip("-")[:40].strip("-") or "video")
+    os.makedirs("tmp", exist_ok=True); save("tmp/s.json", spec)
+    r = subprocess.run([sys.executable, "make_video.py", "tmp/s.json", "tmp/s.mp4", "--frames"], capture_output=True, text=True)
+    if r.returncode: return reply("Not queued: " + (r.stderr.strip().split("\n")[-1][:300] or "it could not be drawn") + ". Ask Claude for shorter text on screen, then edit this issue.", False)
+    save(f"queue/{slug}.json", spec); commit(f"Queue {slug}")
+    reply(f"Queued for {d}. It will be made and posted that afternoon.", True)
+
+if __name__ == "__main__": {"make": make, "skool": skool, "add": add}[sys.argv[1]]()

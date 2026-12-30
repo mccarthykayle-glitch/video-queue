@@ -1,0 +1,53 @@
+{
+ "format": "short",
+ "footer": "15-Minute Fix",
+ "youtube": {
+  "title": "Restart or shut down? They are not the same",
+  "description": "On Windows, Shut down often keeps part of the system saved for a faster start. Here is why support asks you to restart instead.\n\nPractise with a timed drill: https://fifteen-minute-fix.lovable.app\n\n#Windows #ITSupport #TechTips\n\n© 2027 Kayle McCarthy, 15-Minute Fix. Please don't re-upload."
+ },
+ "skool": {
+  "title": "Did you know restart and shut down differ?",
+  "post": "Yes or no: did you know Shut down can keep part of Windows saved when Fast Startup is on? Next, write the one sentence you would use to explain this kindly to a user who says they already turned it off and on."
+ },
+ "scenes": [
+  {
+   "chapter": "Myth",
+   "title": "“I already turned it off and on”",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "You shut down, switched on again, and the problem is still there. Here's one reason why."
+    }
+   ]
+  },
+  {
+   "chapter": "Shut down",
+   "title": "Shut down saves some of Windows",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "With Fast Startup on, Windows saves its core to disk and loads it again next time.",
+     "show": "Fast Startup: the core is saved and reloaded"
+    }
+   ]
+  },
+  {
+   "chapter": "Restart",
+   "title": "Restart starts it fresh",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Restart doesn't do that. It closes Windows fully and starts it again from the beginning.",
+     "show": "Restart: closed fully, started fresh"
+    },
+    {
+     "say": "So when support says restart, choose Restart, not Shut down. Save your work first.",
+     "show": "Save your work, then Start > Power > Restart"
+    },
+    {
+     "say": "Did you know they were different? Yes or no?"
+    }
+   ]
+  }
+ ]
+}
