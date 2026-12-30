@@ -1,0 +1,64 @@
+{
+ "format": "short",
+ "footer": "15-Minute Fix",
+ "youtube": {
+  "title": "Clear your browser cache",
+  "description": "A browser cache can hold old page parts and make a site look wrong. Clear only cached images and files, and leave passwords alone.\n\nPractise with a timed drill: https://fifteen-minute-fix.lovable.app\n\n#ITSupport #Browser #Troubleshooting\n\n© 2027 Kayle McCarthy, 15-Minute Fix. Please don't re-upload."
+ },
+ "skool": {
+  "title": "Which browser data should you clear?",
+  "post": "A website looks outdated in your browser. Which cache option can you clear, and why should you avoid checking every data type?"
+ },
+ "scenes": [
+  {
+   "chapter": "Check the symptom",
+   "title": "Try a cache clear",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Does a website look wrong or keep old information?",
+     "show": "Website shows old content"
+    },
+    {
+     "say": "A browser cache stores temporary page parts. Clearing it can make the browser load a current copy.",
+     "show": "Cache = temporary copies"
+    }
+   ]
+  },
+  {
+   "chapter": "Clear only cache",
+   "title": "Use browsing data",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "On Chrome or another desktop browser, open the clear browsing data menu. The usual shortcut is Control, Shift and Delete.",
+     "show": "Control + Shift + Delete"
+    },
+    {
+     "say": "Choose Cached images and files. Pick a time range, usually All time, then clear.",
+     "show": "Clear cached images and files"
+    }
+   ]
+  },
+  {
+   "chapter": "Stay selective",
+   "title": "Keep other data",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Leave saved passwords and form data unchecked unless you need to remove them too.",
+     "show": "Do not clear passwords"
+    },
+    {
+     "say": "On a work computer, follow your IT team's browser rules. The takeaway is simple: clear cached files only.",
+     "show": "Work PC? Ask IT"
+    },
+    {
+     "say": "Could a stale cache explain the website problem you are seeing?",
+     "show": "Try the cache clear"
+    }
+   ]
+  }
+ ],
+ "by": "copilot"
+}
