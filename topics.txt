@@ -1,4 +1,3 @@
-File won't open: which app does it need?
 Browser running slowly: tabs and extensions
 A website looks broken: try a private window
 Email stuck in the outbox

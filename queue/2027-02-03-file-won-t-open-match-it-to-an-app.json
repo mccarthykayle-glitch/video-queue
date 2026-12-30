@@ -1,0 +1,64 @@
+{
+ "format": "short",
+ "youtube": {
+  "title": "File won't open? Match it to an app",
+  "description": "A file's letters after the dot usually show the app it needs. Match the type with a trusted app already installed, and ask IT before changing work devices.\n\nPractise with a timed drill: https://fifteen-minute-fix.lovable.app\n\n#ITSupport #FileTypes #BeginnerIT\n\n(c) 2026 Kayle McCarthy, 15-Minute Fix. Please don't re-upload."
+ },
+ "skool": {
+  "title": "Which app needs this file?",
+  "post": "A document has the extension .pdf. Which type of app should open it, and why can that matter for a work computer?"
+ },
+ "scenes": [
+  {
+   "chapter": "Start here",
+   "title": "Look at the file type",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "That file will not open? Do not try every app.",
+     "show": "Do not try every app"
+    },
+    {
+     "say": "Look at the letters after the final dot in the file name.",
+     "show": "Read the extension"
+    }
+   ]
+  },
+  {
+   "chapter": "Match it",
+   "title": "Use the usual app",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Those letters usually identify the file type. A PDF needs a PDF reader. A Word document needs a document app.",
+     "show": "Match extension to app"
+    },
+    {
+     "say": "An image needs an image viewer. An uncommon extension may need specialist software.",
+     "show": "Use a trusted app"
+    }
+   ]
+  },
+  {
+   "chapter": "Stay safe",
+   "title": "Check before you change",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Keep the original file, and do not change or install anything on a work computer.",
+     "show": "Keep the original file"
+    },
+    {
+     "say": "Ask the IT team before installing software or changing file settings. The takeaway is simple: type first, app second.",
+     "show": "Work PC? Ask IT"
+    },
+    {
+     "say": "Can you name the file's extension and the app that normally opens it?",
+     "show": "Name it, then match it"
+    }
+   ]
+  }
+ ],
+ "footer": "15-Minute Fix",
+ "by": "copilot"
+}
