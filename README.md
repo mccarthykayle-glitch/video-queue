@@ -11,6 +11,7 @@ Makes and sends one YouTube Short a day for [15-Minute Fix](https://fifteen-minu
 GitHub can start these jobs late when it is busy.
 
 **Add a video:** copy `ask-claude.txt` into Claude, then paste the script into **Issues > New issue > Queue a video**.
+**Add a video with GitHub Copilot:** open [this codespace](https://codespaces.new/mccarthykayle-glitch/video-queue), paste `ask-copilot.txt` into Copilot Chat in Agent mode, then read the pull request and merge it when its check is green. Delete the codespace afterwards to save your free hours.
 **Stop a video:** delete its file in `queue/` before its date.
 **Skool** has no free way to post automatically, so that step is copy and paste.
 

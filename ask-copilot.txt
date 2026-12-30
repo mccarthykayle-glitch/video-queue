@@ -1,0 +1,11 @@
+Write one YouTube Short script for this repository and commit it as a new file in queue/.
+
+Topic: [type your topic here]
+
+Follow .github/copilot-instructions.md. Then:
+1. Look at the titles in queue/, early/ and done/. If the topic is already covered, stop and tell me.
+2. Open one file in queue/ and copy its layout.
+3. Name the new file queue/YYYY-MM-DD-short-topic.json. Use the day after the latest date in queue/, early/ and done/, or tomorrow if that is later.
+4. Run the check from the instructions and fix the file until it prints OK.
+5. Make a new branch, commit only that file with the message "Queue YYYY-MM-DD-short-topic", and open a pull request into main. Do not merge it.
+6. In the pull request, show me the spoken words and the links you used to check the facts.

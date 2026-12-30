@@ -1,0 +1,61 @@
+{
+ "format": "short",
+ "footer": "15-Minute Fix",
+ "youtube": {
+  "title": "App frozen? Do this before you switch off",
+  "description": "A frozen app does not mean a frozen computer. Try these steps before you hold the power button.\n\nPractise with a timed drill: https://fifteen-minute-fix.lovable.app\n\n#Windows #ITSupport #TechTips\n\n© 2027 Kayle McCarthy, 15-Minute Fix. Please don't re-upload."
+ },
+ "skool": {
+  "title": "App or computer?",
+  "post": "A user says their computer is frozen. The mouse still moves, and the clock still changes. What is really frozen, and what would you ask them to do first?"
+ },
+ "scenes": [
+  {
+   "chapter": "Wait",
+   "title": "Not responding",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Your app says not responding. Don't hold the power button yet."
+    },
+    {
+     "say": "Give it a minute or two. It may be busy, not broken.",
+     "show": "Wait a minute or two"
+    }
+   ]
+  },
+  {
+   "chapter": "Test",
+   "title": "Is it only the app?",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Does the mouse move? Can you open something else? Then only the app is stuck.",
+     "show": "Mouse moves = only the app is stuck"
+    }
+   ]
+  },
+  {
+   "chapter": "Close it",
+   "title": "Use Task Manager",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Press Control, Shift, Escape. Choose the app, then End task.",
+     "show": "Ctrl + Shift + Esc\nChoose the app > End task"
+    },
+    {
+     "say": "You'll lose work you haven't saved in that app, so wait first.",
+     "show": "Unsaved work in it is lost"
+    },
+    {
+     "say": "Same app freezing every day? Update it, or tell {IT|I T} at work.",
+     "show": "Every day? Update it or tell IT"
+    },
+    {
+     "say": "Which app freezes most for you?"
+    }
+   ]
+  }
+ ]
+}
