@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Kayle Matthew McCarthy
+# SPDX-License-Identifier: MIT
 """The made-up values are joined at run time, so this file does not trip its own check."""
 import unittest
 from safety_check import SECRET_FILES, luhn, problems, unlisted

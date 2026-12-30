@@ -11,6 +11,10 @@ This notice does not limit rights that the law gives you, or the rights that
 GitHub's Terms of Service give GitHub and its users, such as viewing and
 forking a public repository on GitHub.
 
+One part is free for anyone to use: safety_check.py, test_safety_check.py and
+.github/workflows/17-safety-check.yml are under the MIT License in
+LICENSE-MIT.txt. Everything else stays under the notice above.
+
 Tools, fonts and voice models that the jobs download keep their own licences
 and are not covered by this notice.
 

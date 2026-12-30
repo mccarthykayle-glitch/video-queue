@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Kayle Matthew McCarthy
+# SPDX-License-Identifier: MIT
 """Looks for passwords, keys, private details and unlisted software before anything is published.
 
 python3 safety_check.py            checks every file in the repository
@@ -5,7 +7,7 @@ python3 safety_check.py --history  checks everything ever committed
 
 It cannot prove that work is original or that no patent applies. PUBLISHING.md covers those.
 """
-import re, subprocess, sys
+import os, re, subprocess, sys
 
 ALLOWED_EMAILS = re.compile(r"(?:^|\.|@)(?:example\.(?:com|org)|users\.noreply\.github\.com|anthropic\.com|github\.com|[a-z.-]*example)$", re.I)
 SECRET_FILES = re.compile(r"(?:^|/)(?:\.env(?:\.(?!example$)[^/]+)?|id_(?:rsa|dsa|ecdsa|ed25519)|[^/]+\.(?:pem|key|p12|pfx|jks|keystore)|client_secret[^/]*\.json|credentials\.json)$", re.I)
@@ -67,7 +69,8 @@ def main(history):
             if b"\0" in raw: continue
             for n, line in enumerate(raw.decode("utf-8", "replace").splitlines(), 1):
                 bad += [f"{path} line {n}: {p}" for p in problems(line)]
-        missing = unlisted(open("requirements.txt").read(), open("THIRD-PARTY.md", encoding="utf-8").read())
+        read = lambda path: open(path, encoding="utf-8").read() if os.path.exists(path) else ""
+        missing = unlisted(read("requirements.txt"), read("THIRD-PARTY.md"))
         bad += [f"requirements.txt: {name} is not listed in THIRD-PARTY.md with its licence" for name in missing]
     bad += [f"{path}: a file that usually holds a secret" for path in files if SECRET_FILES.search(path)]
     for b in sorted(set(bad)): print(f"STOP  {b}")
