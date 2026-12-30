@@ -84,5 +84,6 @@
  "skool": {
   "title": "Router, internet or DNS?",
   "post": "A laptop shows Wi-Fi connected, but no website opens. The router replies to ping. 1.1.1.1 replies too. Which part is most likely at fault, and which command would you use to prove it?"
- }
+ },
+ "made": "2026-12-30"
 }
