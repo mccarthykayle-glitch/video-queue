@@ -1,0 +1,26 @@
+Write one YouTube tutorial script for my channel, Kayle McCarthy, 15-Minute Fix. It teaches beginner IT support.
+
+Topic: [type your topic here]
+
+Rules
+- 1,300 to 1,700 spoken words in 16 to 20 scenes, 4 to 6 lines each. Do not pad.
+- Order: the problem, what the viewer will learn, how it works, checks from easiest to hardest and how to read each result, two practice cases, a note to write down, a recap and one question.
+- Short plain sentences, British spelling, no hype. No invented stories, results or statistics. Never say that Kayle saw or did something.
+- Use only facts you are sure of. Only safe steps a beginner can undo. Never bypass security, open a device or delete system files. Say when a work computer needs the IT team.
+- Text after || shows on screen: up to 45 characters, at most 5 a scene. Leave it out where it is not needed.
+- 6 to 10 chapters. Neighbouring scenes share a chapter name.
+- Scene kind is points, or terminal for commands. Put a typed command on screen as || > command
+- End a line with [pause] after a question to think about.
+- Write letters a voice misreads as {DNS|D N S}.
+
+To save tokens, do not write JSON, an introduction or a summary. Reply with one code block in exactly this layout:
+
+TOPIC: the topic above, word for word
+TITLE: YouTube title under 70 characters
+ABOUT: two or three sentences for the description
+TAGS: #ITSupport #Two #Three
+SKOOL: title of a practice question
+POST: the practice question
+=== Chapter name || Scene heading || points
+- Spoken sentence or two. || Text on screen
+- Spoken only.

@@ -4,5 +4,5 @@ title: "New tutorial"
 body:
   - type: textarea
     id: script
-    attributes: { label: Topic or script, description: "One line is a topic: Copilot writes it next. Or copy ask-claude-tutorial.txt into Claude and paste its whole code block here." }
+    attributes: { label: Topic or script, description: "One line is a topic: Copilot writes it next. Or paste Claude's whole answer to the daily request (ask-claude-daily.txt)." }
     validations: { required: true }

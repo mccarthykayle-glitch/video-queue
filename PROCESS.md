@@ -99,7 +99,7 @@ GitHub Actions is free for a public repository. The daily script uses your Copil
 |---|---|
 | `queue_tool.py` | `make` builds the day's video, `skool` sends the Skool post, `write` and `accept` handle Copilot's script, `add` queues your own, `verify` checks scripts, `upload` posts from GitHub (off) |
 | `make_video.py` | Turns one script into a video with a voice, captions and pictures |
-| `tutorial.py` | The same steps for one long tutorial a day: `make`, `write`, `accept`, `add`, `verify`, and `preview` to make a video without posting |
+| `tutorial.py` | The same steps for one long tutorial a day: `make`, `write`, `accept`, `add`, `daily`, `verify`, and `preview` to make a video without posting |
 | `engagement.py` | `post` sends a challenge, `comments` handles YouTube comments, `request` saves a Jarvis request, `check` only reads the channel |
 | `paypal.py` | Reads the public PayPal.Me link in `paypal.txt` |
 | `test_*.py` | Tests that run in the health check |

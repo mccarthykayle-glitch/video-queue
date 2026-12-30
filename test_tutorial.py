@@ -38,6 +38,22 @@ class Tutorial(unittest.TestCase):
 
     def test_broken_script_is_refused(self): self.assertIn("Not queued", self.add('{"scenes": [')) ; self.assertEqual(t.files(t.QUEUE), [])
 
+    def plain(self, title="A plain lesson"):
+        scenes = "\n".join(f"=== Part {n // 3} || Scene {n} || {'terminal' if n == 1 else 'points'}\n- {'word ' * 30}{{DNS|D N S}}. || > ipconfig\n- {'word ' * 30}? [pause]" for n in range(18))
+        return f"```\nTOPIC: Second topic\nTITLE: {title}\nABOUT: About it.\nTAGS: #One #Two\nSKOOL: Q\nPOST: P\n{scenes}\n```"
+
+    def test_a_plain_answer_is_queued_and_its_topic_is_done(self):
+        self.assertIn("Queued for", self.add("Here it is:\n" + self.plain() + "\nI hope this helps!")); path, = t.files(t.QUEUE); spec = q.load(path); one = spec["scenes"][1]
+        self.assertEqual((one["kind"], one["beats"][0]["show"], one["beats"][1]["pause"]), ("terminal", "> ipconfig", 3)); self.assertEqual(t.topics(), ["First topic"])
+
+    def test_a_plain_answer_with_faults_is_refused(self):
+        for text in (self.plain().replace("ABOUT: About it.\n", ""), self.plain().replace("=== Part 5", "Now the end:\n=== Part 5", 1), "TITLE: Cut off"):
+            self.gh.reset_mock(); self.assertIn("Not queued", self.add(text))
+        self.assertEqual(t.files(t.QUEUE), [])
+
+    def test_daily_sends_a_topic_that_copilot_is_not_about_to_write(self):
+        open("ask-claude-daily.txt", "w").write("Topic: [type your topic here]\n"); t.daily(); self.assertIn("Topic: Second topic", self.tell.call_args[0][2])
+
     def test_chapters(self):
         open("c.txt", "w").write("0:00 Start\n0:04 Too soon\n1:30 Middle"); spec = script(); t.with_chapters(spec, "c.txt")
         self.assertIn("0:00 Start\n1:30 Middle\n\n©", spec["youtube"]["description"])
