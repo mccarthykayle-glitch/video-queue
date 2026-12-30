@@ -22,11 +22,11 @@
    "repeat": "once",
    "after": null,
    "day": 15,
-   "status": "waiting",
+   "status": "cancelled",
    "reminded": null,
    "body": "14b9fc64b054",
-   "command": 0,
-   "closed": null
+   "command": 8207625433,
+   "closed": "2026-12-30"
   }
  },
  "rejected": {}
