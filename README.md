@@ -2,6 +2,8 @@
 
 Makes and sends one YouTube Short a day for [15-Minute Fix](https://fifteen-minute-fix.lovable.app). No paid tools. The daily script uses your Copilot plan's monthly AI credits.
 
+**Website:** [mccarthykayle-glitch.github.io/video-queue](https://mccarthykayle-glitch.github.io/video-queue/) (the page is `index.html`; it lists new videos by itself)
+
 **Watch:** [Kayle McCarthy on YouTube](https://www.youtube.com/@kaylemccarthy9648)
 
 **Submit a request** (these forms only work for the owner of this repository): [Request a payment](https://github.com/mccarthykayle-glitch/video-queue/issues/new?template=request-a-payment.yml) or [Queue a video](https://github.com/mccarthykayle-glitch/video-queue/issues/new?template=queue-a-video.yml)
