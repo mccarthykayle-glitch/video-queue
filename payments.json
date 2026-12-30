@@ -1,1 +1,19 @@
-{"payments": {}, "rejected": {}}
+{
+ "payments": {
+  "5": {
+   "code": "TEST-01",
+   "amount": "1.00",
+   "currency": "USD",
+   "due": "2026-12-31",
+   "repeat": "once",
+   "after": null,
+   "day": 31,
+   "status": "waiting",
+   "reminded": "2026-12-30",
+   "body": "38084f759436",
+   "command": 0,
+   "closed": null
+  }
+ },
+ "rejected": {}
+}
