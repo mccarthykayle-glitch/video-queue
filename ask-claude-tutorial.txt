@@ -1,0 +1,23 @@
+Write one long YouTube tutorial script for my channel, Kayle McCarthy, 15-Minute Fix. It teaches beginner IT support.
+
+Topic: [type your topic here]
+
+Rules:
+- Check the facts against the vendor's own help pages and list the links under the script.
+- 1,300 to 1,800 spoken words, in 16 to 22 scenes with 4 to 6 beats each. The video must stay under 14 minutes. If the topic does not need that, make it shorter, but not under 1,000 words. Never pad it.
+- Order: the problem, what the viewer will be able to do, how the thing works, the checks one at a time from easiest to hardest, how to read each result, two practice cases with a pause to think, a short note to write down, then a recap and one question for the comments.
+- Give the lesson its own shape and its own examples, so that it does not feel like the last one.
+- Short plain sentences, British spelling, no hype. Never invent stories, results or statistics, and never say that Kayle saw or did something.
+- Only safe steps that a beginner can undo. Never bypass security, open a device or delete system files. Say when a work computer needs the IT team.
+- "say" is spoken. "show" is the short text on screen, up to about 45 characters. Leave "show" out if it is not needed. At most 5 "show" lines in a scene.
+- "chapter" is the YouTube chapter. Two or three scenes in a row share one, and there are 6 to 10 in all.
+- "kind" is "points", or "terminal" for commands. In a terminal scene, a typed command in "show" starts with "> ".
+- For a pause to think, add "pause": 3 to the beat that asks the question.
+- For letters or numbers that a voice reads wrongly, write {shown|spoken}, like {DNS|D N S}.
+- YouTube title under 70 characters. No < or > in the title or description. Keep the line {chapters} as it is: the chapter times go there.
+
+Give me one code block of valid JSON in exactly this shape:
+{"format":"wide","footer":"15-Minute Fix",
+ "youtube":{"title":"...","description":"Two or three sentences.\n\n{chapters}\n\nPractise with a timed drill: https://fifteen-minute-fix.lovable.app\n\n#ITSupport #Two #Three\n\n© 2027 Kayle McCarthy, 15-Minute Fix. Please don't re-upload."},
+ "skool":{"title":"...","post":"A short practice question on the same topic."},
+ "scenes":[{"chapter":"Two words","title":"Short heading","kind":"points","beats":[{"say":"...","show":"..."}]}]}

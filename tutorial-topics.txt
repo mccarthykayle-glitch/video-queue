@@ -1,0 +1,24 @@
+Bluetooth headphones will not pair: a calm order of checks
+Laptop will not charge: safe checks from the wall to the battery icon
+Second monitor not detected: cable, input, then settings
+Microphone and camera not working in a video call
+USB stick not recognised: what to try before you format anything
+App keeps crashing on Windows: from restart to reinstall
+Email will not send: outbox, attachments and connection
+What happens when you open a website: IP addresses and DNS for beginners
+What is DHCP and why your computer needs an address
+Mapped drive has a red cross: is it you, the network or the server?
+VPN connected but work sites will not open
+Remote Desktop will not connect: first checks
+Blue screen: what to write down before restarting
+How to write an IT support ticket that gets a fast answer
+File deleted by accident: where to look first
+Browser full of pop-ups: safe first steps
+Wi-Fi slow in one room: test it before you buy anything
+Multi-factor codes not arriving: checks and safe habits
+Task Manager explained for beginners
+Device Manager explained for beginners
+Event Viewer: a gentle first look
+Backups for beginners: the 3-2-1 idea
+Passwords and password managers for beginners
+Your first week on an IT help desk: how to handle a call

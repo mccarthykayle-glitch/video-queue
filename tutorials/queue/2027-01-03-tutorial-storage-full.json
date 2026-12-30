@@ -1,0 +1,438 @@
+{
+ "youtube": {
+  "title": "PC storage full? Find the space safely, step by step",
+  "description": "Windows says the disk is full, and you are about to delete things in a hurry. Slow down. This lesson shows how to find what is using the space, what is safe to remove, and what to leave alone.\n\n{chapters}\n\nPractise with a timed drill: https://fifteen-minute-fix.lovable.app\n\n#Windows #ITSupport #TechTips\n\n© 2027 Kayle McCarthy, 15-Minute Fix. Please don't re-upload."
+ },
+ "skool": {
+  "title": "Safe to delete, or not?",
+  "post": "A user's PC has almost no space left. You find: a full Recycle Bin, a big Downloads folder, and a Windows.old folder from an upgrade last week. Which one do you clear first, which one do you ask about, and which one do you leave for now? Say why."
+ },
+ "scenes": [
+  {
+   "chapter": "The problem",
+   "title": "Your disk is full. Don't panic-delete",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Windows tells you that you are running out of space. An update refuses to install, or a file will not save."
+    },
+    {
+     "say": "The tempting fix is to open a folder and delete whatever looks big. That is how people lose photos, invoices and coursework.",
+     "show": "Deleting in a hurry loses files"
+    },
+    {
+     "say": "A better way takes a few more minutes. Measure first. Remove the safe things next. Touch personal files last.",
+     "show": "Measure, clear the safe things, then your own files"
+    },
+    {
+     "say": "I will use Windows eleven here. Windows ten is similar, but some names on screen are different."
+    }
+   ]
+  },
+  {
+   "chapter": "The problem",
+   "title": "What you will be able to do",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "By the end of this lesson, you will be able to do three things."
+    },
+    {
+     "say": "Find out what is really using the space, instead of guessing.",
+     "show": "See what uses the space"
+    },
+    {
+     "say": "Tell the difference between files that Windows can replace, and files that nobody can replace.",
+     "show": "Know replaceable from irreplaceable"
+    },
+    {
+     "say": "And set the computer up so the problem does not come back next month.",
+     "show": "Stop it coming back"
+    },
+    {
+     "say": "One rule before we start. On a work computer, ask your IT team before you remove anything. Some files are kept there for a reason.",
+     "show": "Work computer? Ask IT first"
+    }
+   ]
+  },
+  {
+   "chapter": "Measure first",
+   "title": "How full is it, really?",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Start with a number. Open File Explorer, and select This PC."
+    },
+    {
+     "say": "Under Devices and drives, you will see each drive, with a bar that shows how full it is.",
+     "show": "File Explorer > This PC"
+    },
+    {
+     "say": "Look at the C drive first. On most computers, that is where Windows lives.",
+     "show": "Check the C: drive"
+    },
+    {
+     "say": "Write down how much is free. You will want to compare it later, and it is the first thing a support person will ask you.",
+     "show": "Write down the free space"
+    },
+    {
+     "say": "If you have a second drive with plenty of room, remember that too. It gives you somewhere to move things."
+    }
+   ]
+  },
+  {
+   "chapter": "Measure first",
+   "title": "See what is using it",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Now find out where the space went. Open Settings, choose System, and then Storage."
+    },
+    {
+     "say": "Give it a moment. Windows measures the drive and sorts everything into groups, such as installed apps, documents, and temporary files.",
+     "show": "Settings > System > Storage"
+    },
+    {
+     "say": "Read the list from the top. The biggest groups matter. The small ones do not.",
+     "show": "Start with the biggest group"
+    },
+    {
+     "say": "Say you need twenty gigabytes. Clearing a group that holds two hundred megabytes will not help you, however tidy it feels.",
+     "show": "Small groups will not save you"
+    },
+    {
+     "say": "Select a group to see what is inside it. Looking does not delete anything."
+    }
+   ]
+  },
+  {
+   "chapter": "Two kinds of files",
+   "title": "Replaceable or irreplaceable?",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Before you remove a single thing, learn this one question. Could I get this back?"
+    },
+    {
+     "say": "Temporary files, yes. Programs make them while they work, and make new ones when they need to.",
+     "show": "Temporary files: replaceable"
+    },
+    {
+     "say": "An app you can install again, usually yes. But check that you have the account details or the licence first.",
+     "show": "Apps: replaceable, if you have the licence"
+    },
+    {
+     "say": "Your photos, your documents, your saved work? Only if you have another copy somewhere else.",
+     "show": "Your own files: only with a second copy"
+    },
+    {
+     "say": "So we work in that order. Replaceable things first. Your own files last, and only after a copy exists.",
+     "show": "Replaceable first, your own files last"
+    }
+   ]
+  },
+  {
+   "chapter": "Clear the safe things",
+   "title": "Cleanup recommendations",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Stay on the Storage page, and open Cleanup recommendations."
+    },
+    {
+     "say": "Windows gives you a few lists. Temporary files. Large or unused files. Files synced to the cloud. And unused apps.",
+     "show": "Storage > Cleanup recommendations"
+    },
+    {
+     "say": "Begin with temporary files. Tick what you want to remove, and then press the clean up button for that list.",
+     "show": "Start with temporary files"
+    },
+    {
+     "say": "Do not tick everything out of habit. Read each line first. The other lists can include your own files.",
+     "show": "Read each line before you tick it"
+    },
+    {
+     "say": "Nothing goes until you press the button, so take your time."
+    }
+   ]
+  },
+  {
+   "chapter": "Clear the safe things",
+   "title": "Two lines to read twice",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Two lines deserve extra care."
+    },
+    {
+     "say": "The first is Downloads. It may be listed near the temporary files, but it holds things that you chose to save.",
+     "show": "Downloads: these are your files"
+    },
+    {
+     "say": "People keep payslips, tickets and installers in there. Open the folder and look before you clear it."
+    },
+    {
+     "say": "The second is the previous version of Windows. You may see it after a big upgrade, and it can be very large.",
+     "show": "Previous Windows version: your way back"
+    },
+    {
+     "say": "If you remove it, you cannot go back to the old version. That cannot be undone. So if the upgrade is new, and you are not sure about it yet, leave it alone.",
+     "show": "Removing it cannot be undone"
+    }
+   ]
+  },
+  {
+   "chapter": "Clear the safe things",
+   "title": "Empty the Recycle Bin last",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Here is something that catches a lot of beginners. They delete ten gigabytes, and the free space does not change."
+    },
+    {
+     "say": "When you delete a file from your computer, it normally goes to the Recycle Bin. It is still on the disk, and it still takes up room.",
+     "show": "Deleted files still use space in the bin"
+    },
+    {
+     "say": "The space comes back when you empty the bin.",
+     "show": "Empty the bin to get the space back"
+    },
+    {
+     "say": "But look inside before you do. The bin is your safety net, and emptying it removes the easy way back.",
+     "show": "Look inside before you empty it"
+    },
+    {
+     "say": "Now check the number again in This PC. If you have enough room, you can stop here."
+    }
+   ]
+  },
+  {
+   "chapter": "Your own files",
+   "title": "Find the big ones",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Still short of space? Then it is time to look at your own files."
+    },
+    {
+     "say": "The usual places are Videos, Pictures, Music and Downloads. Video is often the biggest, by a long way.",
+     "show": "Videos, Pictures, Music, Downloads"
+    },
+    {
+     "say": "Open a folder in File Explorer. Choose View, then Details. Right click an empty area, choose Sort by, and then Size.",
+     "show": "View > Details, then Sort by > Size"
+    },
+    {
+     "say": "Now the largest files are together, and you can make a few good decisions instead of a hundred small ones."
+    },
+    {
+     "say": "If you do not recognise a file, do not delete it. Look it up, or ask.",
+     "show": "Don't know what it is? Leave it"
+    }
+   ]
+  },
+  {
+   "chapter": "Your own files",
+   "title": "Move it, then check the copy",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "If a file matters, move it instead of deleting it. A USB drive or an external drive works well."
+    },
+    {
+     "say": "Do it in three steps. Copy the files across. Open two or three of them from the other drive. Only then, delete the originals.",
+     "show": "Copy, open the copy, then delete"
+    },
+    {
+     "say": "The middle step is the one people skip. It is the one that tells you the copy really works.",
+     "show": "Never skip the middle step"
+    },
+    {
+     "say": "And remember, if the only copy is now on one small drive, that is not a backup. Losing the drive means losing the files.",
+     "show": "One copy is not a backup"
+    }
+   ]
+  },
+  {
+   "chapter": "Cloud files",
+   "title": "The delete that surprises people",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "If you use OneDrive, there is another way to make space. There is also a trap."
+    },
+    {
+     "say": "A file can be online only. You can see it in File Explorer with a blue cloud, but it takes up no space on your computer.",
+     "show": "Blue cloud: online only"
+    },
+    {
+     "say": "To do that to a file, right click it, and choose Free up space. The file stays in OneDrive, and it downloads again when you open it.",
+     "show": "Right-click > Free up space"
+    },
+    {
+     "say": "Here is the trap. Free up space is not the same as Delete. If you delete a file in the OneDrive folder, it is removed from OneDrive on your other devices too.",
+     "show": "Delete removes it everywhere"
+    },
+    {
+     "say": "If that happens by mistake, look in the recycle bin on the OneDrive website. Deleted files stay there for a limited time, so look soon.",
+     "show": "Deleted by mistake? Check OneDrive's own bin"
+    }
+   ]
+  },
+  {
+   "chapter": "Apps",
+   "title": "Remove what you no longer use",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Games and creative apps can be huge. If you have not opened one for a year, it may be time to let it go."
+    },
+    {
+     "say": "In Settings, choose Apps, and then Installed apps. You can sort the list by size.",
+     "show": "Settings > Apps > Installed apps"
+    },
+    {
+     "say": "Uninstall from here. Do not go into the Program Files folder and delete things by hand. That leaves broken pieces behind.",
+     "show": "Uninstall. Never delete program folders"
+    },
+    {
+     "say": "If you do not know what an app does, leave it. Some of them support your printer, your sound or your graphics.",
+     "show": "Unknown app? Leave it"
+    }
+   ]
+  },
+  {
+   "chapter": "Stop it coming back",
+   "title": "Let Windows tidy up",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "You have your space back. Now let's keep it."
+    },
+    {
+     "say": "On the Storage page, there is a setting called Storage Sense. When it is on, Windows can clear temporary files for you, and old items in the Recycle Bin.",
+     "show": "Storage page > Storage Sense"
+    },
+    {
+     "say": "Open it, and read the choices before you switch it on. You decide how often it runs, and how long things stay in the bin.",
+     "show": "Choose how often it runs"
+    },
+    {
+     "say": "There is a choice for the Downloads folder too. If you keep important things in Downloads, set that one to Never.",
+     "show": "Keep files in Downloads? Choose Never"
+    },
+    {
+     "say": "Better still, move the important things out of Downloads. It is a doorway, not a cupboard."
+    }
+   ]
+  },
+  {
+   "chapter": "Practice",
+   "title": "Case one: the update",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Let's practise. Here is the first case."
+    },
+    {
+     "say": "A friend cannot install a Windows update, because there is not enough space. The Storage page shows a large group of temporary files, and a full Recycle Bin.",
+     "show": "Update fails. Big temporary files. Full bin"
+    },
+    {
+     "say": "They want to delete their holiday videos. What do you say? Pause here, and think about it.",
+     "show": "What would you clear first?",
+     "pause": 3.5
+    },
+    {
+     "say": "Leave the videos alone. Clear the temporary files first. Look through the bin, empty it, and try the update again.",
+     "show": "Temporary files, then the bin"
+    },
+    {
+     "say": "The replaceable things may be enough. If they are not, copy the videos to another drive, and check the copy."
+    }
+   ]
+  },
+  {
+   "chapter": "Practice",
+   "title": "Case two: the missing folder",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "The second case is harder."
+    },
+    {
+     "say": "Somebody deleted a big folder from OneDrive on their laptop, to save space. Now it is missing from their phone as well.",
+     "show": "Deleted on the laptop, gone on the phone"
+    },
+    {
+     "say": "What happened, and where do you look first?",
+     "show": "What happened? Where do you look?",
+     "pause": 3.5
+    },
+    {
+     "say": "They used Delete, when they wanted Free up space. Look in the recycle bin on the OneDrive website, and restore the folder from there.",
+     "show": "Restore it from OneDrive's recycle bin"
+    },
+    {
+     "say": "Once it is back, right click the folder and choose Free up space. That gives them what they wanted in the first place.",
+     "show": "Then use Free up space"
+    }
+   ]
+  },
+  {
+   "chapter": "Write it down",
+   "title": "Four lines for the ticket",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "If you do this for other people, leave a short note. Four lines are enough."
+    },
+    {
+     "say": "How much was free before. What you removed. What you moved, and where. And how much is free now.",
+     "show": "Before, removed, moved, after"
+    },
+    {
+     "say": "For example. Three gigabytes free. Cleared temporary files and the bin. Moved videos to the external drive, and opened two to check. Forty gigabytes free.",
+     "show": "Example: 3 GB free, now 40 GB free"
+    },
+    {
+     "say": "If somebody asks where a file went next week, you will have the answer."
+    }
+   ]
+  },
+  {
+   "chapter": "Recap",
+   "title": "Measure. Clear. Move. Prevent.",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Let's bring it together."
+    },
+    {
+     "say": "Measure first, in This PC and on the Storage page.",
+     "show": "Measure first"
+    },
+    {
+     "say": "Clear what can be replaced. Temporary files, and then the Recycle Bin, after a look inside.",
+     "show": "Clear what can be replaced"
+    },
+    {
+     "say": "Move your own files, and open the copy before you delete anything.",
+     "show": "Move your own files, and check the copy"
+    },
+    {
+     "say": "Then switch on Storage Sense, with settings that you have read.",
+     "show": "Prevent it with Storage Sense"
+    },
+    {
+     "say": "To practise under a little pressure, try a timed drill in Fifteen Minute Fix. The link is in the description."
+    },
+    {
+     "say": "Here is my question for you. What was the biggest thing on your disk? Tell me in the comments. Thanks for watching."
+    }
+   ]
+  }
+ ],
+ "format": "wide",
+ "footer": "15-Minute Fix"
+}

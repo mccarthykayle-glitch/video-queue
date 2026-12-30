@@ -63,10 +63,10 @@ const get = async path => {
   const posted = Object.entries(state?.posted ?? {})
     .filter(([, id]) => /^[\w-]{11}$/.test(id))
     .sort(([a], [b]) => b.localeCompare(a)).slice(0, 12);
-  const scripts = await Promise.all(posted.map(async ([slug]) => await get(`done/${slug}.json`) ?? await get(`early/${slug}.json`)));
+  const scripts = await Promise.all(posted.map(async ([slug]) => (slug.includes("-tutorial-") ? null : await get(`done/${slug}.json`)) ?? await get(`${slug.includes("-tutorial-") ? "tutorials/done" : "early"}/${slug}.json`)));
   posted.forEach(([slug, id], i) => {
     const li = document.createElement("li"), a = document.createElement("a"), img = document.createElement("img"), name = document.createElement("span");
-    a.href = "https://www.youtube.com/shorts/" + id;
+    a.href = (slug.includes("-tutorial-") ? "https://youtu.be/" : "https://www.youtube.com/shorts/") + id;
     img.src = `https://i.ytimg.com/vi/${id}/hqdefault.jpg`; img.alt = ""; img.loading = "lazy";
     name.textContent = scripts[i]?.youtube?.title ?? slug.slice(11).replaceAll("-", " ");
     a.append(img, name); li.append(a); list.append(li);

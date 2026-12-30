@@ -105,16 +105,17 @@ def on_channel():
 
 def skool():
     state, live = load("state.json"), on_channel(); print(len(live), "videos on the channel feed")
-    for path in sorted(glob.glob("early/*.json") + glob.glob("done/*.json")):
+    for path in sorted(glob.glob("early/*.json") + glob.glob("done/*.json")) + sorted(glob.glob("tutorials/done/*.json")):
+        kind = "tutorial" if path.startswith("tutorials/") else "Short"
         slug = os.path.basename(path)[:-5]; spec = load(path); made = spec.get("made", day(path))
         if slug in state["posted"] or made > today: continue
         title, sk = spec["youtube"]["title"], spec["skool"]; vid = live.get(title.strip())
         if vid:
-            post = f"{sk['post']}\n\nWatch the Short: https://youtu.be/{vid}\nPractise: https://fifteen-minute-fix.lovable.app"
-            issue(f"Skool post: {sk['title']}", f"@{OWNER} your Short is live: https://youtu.be/{vid}\n\n**Title to copy**\n```text\n{sk['title']}\n```\n**Post to copy**\n```text\n{post}\n```\nPaste it in your group at https://www.skool.com, then close this.")
+            post = f"{sk['post']}\n\nWatch the {kind}: https://youtu.be/{vid}\nPractise: https://fifteen-minute-fix.lovable.app"
+            issue(f"Skool post: {sk['title']}", f"@{OWNER} your {kind} is live: https://youtu.be/{vid}\n\n**Title to copy**\n```text\n{sk['title']}\n```\n**Post to copy**\n```text\n{post}\n```\nPaste it in your group at https://www.skool.com, then close this.")
             state["posted"][slug] = vid; discord(sk["title"], post)
         elif made < today and slug not in state["warned"]:
-            issue(f"Not on YouTube yet: {title}", f"@{OWNER} this Short should be public by now, but it is not on your channel. Look in YouTube Studio first. If it is not there, upload it yourself. Videos made here are under https://github.com/{REPO}/releases")
+            issue(f"Not on YouTube yet: {title}", f"@{OWNER} this {kind} should be public by now, but it is not on your channel. Look in YouTube Studio first. If it is not there, upload it yourself. Videos made here are under https://github.com/{REPO}/releases")
             state["warned"].append(slug)
     save("state.json", state); commit("Record Skool posts sent")
 

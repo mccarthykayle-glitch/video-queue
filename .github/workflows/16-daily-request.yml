@@ -1,0 +1,16 @@
+name: 16. Send the daily tutorial request
+# Sends the owner one topic and a request to paste into Claude. It posts no video and changes no file.
+# To stop it: Actions > this workflow > ... > Disable workflow.
+on:
+  schedule: [{ cron: "17 1 * * *" }]   # 03:17 in South Africa, so that a late start still arrives in the morning
+  workflow_dispatch:
+permissions: { contents: read, issues: write }
+concurrency: tutorials-daily
+jobs:
+  ask:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env: { GH_TOKEN: "${{ github.token }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tutorial.py daily

@@ -13,10 +13,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Test the code
-        run: python3 -m unittest test_engagement
+        run: python3 -m unittest test_engagement test_tutorial
       - name: Check every queued script
         if: always()
         run: python3 queue_tool.py verify queue/*.json
+      - name: Check every queued tutorial
+        if: always()
+        run: python3 tutorial.py verify $(ls tutorials/queue/*.json 2>/dev/null || true)
       - name: Read the YouTube channel
         if: always()
         run: python3 engagement.py check
