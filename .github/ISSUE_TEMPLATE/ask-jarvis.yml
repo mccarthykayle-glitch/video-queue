@@ -1,0 +1,8 @@
+name: Send Jarvis a request
+description: Ask for new videos, challenges, comments or a code change. It is saved as a file in requests/.
+title: "Jarvis: "
+body:
+  - type: textarea
+    id: request
+    attributes: { label: "What do you want?", description: "This page is public. Never write passwords, keys, customer names or private details." }
+    validations: { required: true }

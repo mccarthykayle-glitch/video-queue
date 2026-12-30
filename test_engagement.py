@@ -1,0 +1,59 @@
+import io, json, os, tempfile, unittest, urllib.error
+from unittest import mock
+import engagement as e, queue_tool as q
+
+ROOT = os.path.dirname(os.path.abspath(__file__))
+def thread(id, who): return {"id": id, "snippet": {"videoId": "V", "topLevelComment": {"snippet": {"authorChannelId": {"value": who}}}}}
+
+class Engagement(unittest.TestCase):
+    def setUp(self):
+        book = q.load(os.path.join(ROOT, "engagement.json")); self.posts = book["posts"]
+        self.dir = tempfile.TemporaryDirectory(); self.addCleanup(self.dir.cleanup)
+        self.addCleanup(os.chdir, os.getcwd()); os.chdir(self.dir.name); q.save("engagement.json", book)
+        for name in ("tell", "commit"):
+            p = mock.patch.object(q, name); setattr(self, name, p.start()); self.addCleanup(p.stop)
+
+    def test_content(self):
+        self.assertEqual(len({p["title"] for p in self.posts}), len(self.posts))
+        for p in self.posts:
+            self.assertTrue(p["title"] and p["post"] and p["answer"]); self.assertNotIn("```", p["post"] + p["answer"])
+
+    def test_each_post_goes_once_and_then_stops(self):
+        for _ in range(len(self.posts) + 2): e.post()
+        sent = [c for c in self.tell.call_args_list if c[0][0] == "Engagement posts to copy"]
+        self.assertEqual(len(sent), len(self.posts)); self.assertEqual(e.state()["sent"], [p["title"] for p in self.posts])
+
+    def test_text_choice(self):
+        book = {"short": "S", "tutorial": "T", "videos": {"1": "own"}}
+        self.assertEqual([e.text_for(dict(id=i, title=t, short=s), book, {"known": "Q"}) for i, t, s in (("1", "known", True), ("2", "known", True), ("3", "x", True), ("4", "x", False))], ["own", "Q", "S", "T"])
+
+    def comments(self, existing, fail=False):
+        posted = []
+        def call(token, path, body=None, **k):
+            if body:
+                if fail: raise urllib.error.HTTPError("u", 403, "no", {}, io.BytesIO(b"commentsDisabled"))
+                posted.append(body); return {"id": "new"}
+            return {"items": existing if "videoId" in k else [thread("mine", q.CHANNEL), thread("viewer", "someone")]}
+        with mock.patch.object(e, "call", call), mock.patch.object(e, "sign_in", return_value="t"), mock.patch.object(e, "feed", return_value=[{"id": "V", "title": "x", "short": True}]):
+            try: e.comments(); e.comments()
+            except SystemExit as x: return posted, str(x)
+        return posted, ""
+
+    def test_comments_once_and_lists_viewers_once(self):
+        posted, error = self.comments([]); self.assertEqual((len(posted), error), (1, ""))
+        self.assertEqual(self.tell.call_count, 1); self.assertIn("lc=viewer", self.tell.call_args[0][2]); self.assertNotIn("lc=mine", self.tell.call_args[0][2])
+
+    def test_skips_a_video_that_already_has_my_comment(self):
+        self.assertEqual(self.comments([thread("old", q.CHANNEL)])[0], []); self.assertEqual(e.state()["commented"], {"V": "old"})
+
+    def test_refusal_is_reported_and_not_recorded(self):
+        self.assertIn("commentsDisabled", self.comments([], fail=True)[1]); self.assertEqual(e.state()["commented"], {})
+
+    def test_request_is_saved_and_answered_once(self):
+        env = {"ISSUE_NUMBER": "12", "ISSUE_TITLE": "Jarvis: more printers", "ISSUE_BODY": "Add `$(x)` please"}
+        with mock.patch.dict(os.environ, env), mock.patch.object(q, "gh") as gh:
+            e.request(); e.request(); self.assertEqual(gh.call_count, 1)
+        text = open("requests/0012.md", encoding="utf-8").read()
+        self.assertTrue(text.startswith("# more printers")); self.assertIn("Add `$(x)` please", text)
+
+if __name__ == "__main__": unittest.main()
