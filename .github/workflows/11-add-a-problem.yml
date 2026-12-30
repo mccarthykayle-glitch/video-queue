@@ -1,4 +1,4 @@
-name: 8. Add a problem
+name: 11. Add a problem
 # Turns each open "Problem:" issue from the owner into the next topic in topics.txt.
 on:
   issues: { types: [opened] }
