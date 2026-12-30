@@ -34,6 +34,7 @@ Times are South African. GitHub can be late when it is busy.
 | YouTube comments | workflow 9 | **Off until you do the setup below** |
 | Requests to Jarvis | workflow 10 and `requests/` | On. You start the agent |
 | Payment records | workflow 7 | On |
+| Health check | workflow 0 | On. Every morning at 06:07 |
 | Long tutorials | A Claude scheduled task, not this repository | Runs only while your Claude plan includes it |
 
 ## Switch on YouTube comments (once)
@@ -72,10 +73,15 @@ Sync or upload again after big changes, because the Project keeps a copy.
 
 ## If something goes wrong
 
+**Start here:** open **Actions > 0. Health check**. Green means that the code, the queued scripts and the channel feed all work. It runs every morning and you can press **Run workflow** at any time. It never posts anything.
+
+**"Exit code 1"** only means that some command stopped early. The reason is in the few lines above it. Open the red run, click the red step and copy those lines, not the list of files. Then press **Re-run failed jobs** once. If it fails again, send Jarvis a request with the copied lines, after removing anything private.
+
 | Problem | What to do |
 |---|---|
 | No video today | **Actions > 1. Make today's video**: open the red run and read the last lines |
 | Video made but not on YouTube | Look in Zapier. The video file is under **Releases**, so you can post it by phone |
+| "could not save the change to GitHub" | Other jobs were saving at the same time. Press **Re-run failed jobs** |
 | Comments job is red, "invalid_grant" | The Google permission has ended. Make a new refresh token (YOUTUBE.md, step 2) |
 | Comments job is red, "commentsDisabled" | Turn on comments for that video in YouTube Studio |
 | No new script | The free Copilot credits may be used up. It tries again each day |
@@ -84,3 +90,15 @@ Sync or upload again after big changes, because the Project keeps a copy.
 ## Cost
 
 GitHub Actions is free for a public repository. The daily script uses your Copilot plan's monthly credits, codespaces have a monthly free limit, and posting uses your Zapier plan's tasks.
+
+## The code
+
+| File | What it does |
+|---|---|
+| `queue_tool.py` | `make` builds the day's video, `skool` sends the Skool post, `write` and `accept` handle Copilot's script, `add` queues your own, `verify` checks scripts, `upload` posts from GitHub (off) |
+| `make_video.py` | Turns one script into a video with a voice, captions and pictures |
+| `engagement.py` | `post` sends a challenge, `comments` handles YouTube comments, `request` saves a Jarvis request, `check` only reads the channel |
+| `payment_queue.py` | Keeps the payment records |
+| `test_*.py` | Tests that run in the health check |
+
+Each file in `.github/workflows/` says when one of these commands runs. Files that record what has been done, such as `state.json`, stop anything from being sent twice.

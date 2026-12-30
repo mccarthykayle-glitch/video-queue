@@ -1,7 +1,8 @@
-import io, json, os, tempfile, unittest, urllib.error
+import io, os, subprocess, tempfile, unittest, urllib.error
 from unittest import mock
 import engagement as e, queue_tool as q
 
+REAL_COMMIT = q.commit
 ROOT = os.path.dirname(os.path.abspath(__file__))
 def thread(id, who): return {"id": id, "snippet": {"videoId": "V", "topLevelComment": {"snippet": {"authorChannelId": {"value": who}}}}}
 
@@ -48,6 +49,19 @@ class Engagement(unittest.TestCase):
 
     def test_refusal_is_reported_and_not_recorded(self):
         self.assertIn("commentsDisabled", self.comments([], fail=True)[1]); self.assertEqual(e.state()["commented"], {})
+
+    def test_two_jobs_saving_at_once(self):
+        def sh(cmd): subprocess.run(["bash", "-ec", cmd], check=True, capture_output=True)
+        me = "git config user.name t; git config user.email t@t; "; nobody = "git config --unset user.name; git config --unset user.email; git config user.useConfigOnly true"
+        sh(f"git init -q --bare -b main r.git; git clone -q r.git a; cd a; {me} git checkout -qb main; echo 1 > one; git add -A; git commit -qm one; git push -qu origin main; cd ..; git clone -q r.git b; cd b; {me} cd ../a; {nobody}")
+        real, beaten = q.run, []
+        def run(*a, **k):
+            result = real(*a, **k)
+            if "pull" in a and not beaten: beaten.append(1); sh("cd ../b; echo 2 > two; git add -A; git commit -qm two; git push -q")
+            return result
+        os.chdir("a"); open("three", "w").close()
+        with mock.patch.object(q, "run", run), mock.patch.object(q.time, "sleep"): REAL_COMMIT("mine")
+        self.assertEqual(subprocess.run(["git", "log", "--format=%s", "origin/main"], capture_output=True, text=True).stdout.split(), ["mine", "two", "one"])
 
     def test_request_is_saved_and_answered_once(self):
         env = {"ISSUE_NUMBER": "12", "ISSUE_TITLE": "Jarvis: more printers", "ISSUE_BODY": "Add `$(x)` please"}

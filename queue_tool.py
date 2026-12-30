@@ -1,5 +1,5 @@
 """The daily queue. Commands: make (next due video), skool (send today's Skool post), add (queue a script from an issue), verify (check script files)."""
-import datetime as dt, glob, html, json, os, re, shutil, subprocess, sys, urllib.error, urllib.parse, urllib.request
+import datetime as dt, glob, html, json, os, re, shutil, subprocess, sys, time, urllib.error, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 from email.utils import format_datetime
 from payment_queue import paypal
@@ -22,8 +22,13 @@ def issue(title, body): print(gh("issue", "create", "-R", REPO, "--title", title
 def commit(message):
     run("git", "add", "-A")
     if subprocess.run(["git", "diff", "--cached", "--quiet"]).returncode == 0: return
-    run("git", "-c", "user.name=github-actions[bot]", "-c", "user.email=41898282+github-actions[bot]@users.noreply.github.com", "commit", "-qm", message)
-    run("git", "pull", "-q", "--rebase"); run("git", "push", "-q")
+    me = ("-c", "user.name=github-actions[bot]", "-c", "user.email=41898282+github-actions[bot]@users.noreply.github.com")
+    run("git", *me, "commit", "-qm", message)
+    for wait in (2, 5, 10, 20, 0):   # another job may be saving at the same moment
+        run("git", *me, "pull", "-q", "--rebase")   # the rebase makes a new commit, so it needs a name too
+        if subprocess.run(["git", "push", "-q"]).returncode == 0: return
+        time.sleep(wait)
+    sys.exit("could not save the change to GitHub after 5 tries")
 
 def check(spec):
     """Reasons that a script cannot be queued. Empty means it is fine."""
