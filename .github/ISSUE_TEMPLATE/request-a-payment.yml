@@ -1,6 +1,6 @@
 name: Request a payment
 description: Queue money that someone owes you.
-title: "Payment: "
+title: "Payment: new request"
 body:
   - type: markdown
     attributes: { value: "**Everyone on the internet can read this.** Use a code instead of a name, and keep your own list of who each code is. No names, emails, phone numbers or bank details." }
