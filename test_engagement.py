@@ -63,6 +63,12 @@ class Engagement(unittest.TestCase):
         with mock.patch.object(q, "run", run), mock.patch.object(q.time, "sleep"): REAL_COMMIT("mine")
         self.assertEqual(subprocess.run(["git", "log", "--format=%s", "origin/main"], capture_output=True, text=True).stdout.split(), ["mine", "two", "one"])
 
+    def test_feed_is_tried_again(self):
+        bad = urllib.error.HTTPError("u", 503, "busy", {}, None)
+        with mock.patch.object(q.time, "sleep"), mock.patch.object(q.urllib.request, "urlopen", side_effect=[bad, bad, io.BytesIO(b"<feed/>")]) as u:
+            self.assertEqual(q.channel_feed().tag, "feed"); self.assertEqual(u.call_count, 3)
+        with mock.patch.object(q.time, "sleep"), mock.patch.object(q.urllib.request, "urlopen", side_effect=bad), self.assertRaises(SystemExit): q.channel_feed()
+
     def test_request_is_saved_and_answered_once(self):
         env = {"ISSUE_NUMBER": "12", "ISSUE_TITLE": "Jarvis: more printers", "ISSUE_BODY": "Add `$(x)` please"}
         with mock.patch.dict(os.environ, env), mock.patch.object(q, "gh") as gh:
