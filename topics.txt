@@ -1,7 +1,6 @@
 File won't open: which app does it need?
 Browser running slowly: tabs and extensions
 A website looks broken: try a private window
-No sound from your computer: check the output device
 Email stuck in the outbox
 Finding a file you saved but can't see
 Video call lagging: what to close first
@@ -18,7 +17,6 @@ Airplane mode turned on by accident
 Mobile hotspot: a quick way to test your home internet
 Mouse pointer jumping or not moving
 Wireless keyboard stopped working: batteries, switch, then receiver
-Printer says offline
 Paper jam: how to clear it gently
 Scanning a document with your phone
 Copy, cut and paste shortcuts

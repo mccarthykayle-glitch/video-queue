@@ -22,6 +22,8 @@ GitHub can start these jobs late when it is busy.
 **Change your PayPal link:** put your PayPal.Me link in `paypal.txt`. It then goes into payment messages, new video descriptions and the Sponsor button.
 **Skool** has no free way to post automatically, so that step is copy and paste.
 
-`early/` holds Shorts already scheduled on YouTube for 3 to 16 January 2027. They only need their Skool posts.
+The queue posts every day from 1 January 2027.
+
+`early/` holds Shorts already scheduled on YouTube for 3 to 16 January 2027. They only need their Skool posts. The queue makes no video on those days.
 
 © 2027 Kayle McCarthy. All rights reserved.
