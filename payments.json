@@ -13,6 +13,20 @@
    "body": "38084f759436",
    "command": 8206658123,
    "closed": "2026-12-30"
+  },
+  "8": {
+   "code": "TEST-02",
+   "amount": "1.00",
+   "currency": "USD",
+   "due": "2027-01-15",
+   "repeat": "once",
+   "after": null,
+   "day": 15,
+   "status": "waiting",
+   "reminded": null,
+   "body": "14b9fc64b054",
+   "command": 0,
+   "closed": null
   }
  },
  "rejected": {}
