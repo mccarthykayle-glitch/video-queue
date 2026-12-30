@@ -1,0 +1,21 @@
+name: 6. Post to YouTube from GitHub
+# Off by default. It does nothing until the repository variable YOUTUBE_VIA is "github". See YOUTUBE.md first.
+on:
+  workflow_run: { workflows: ["1. Make today's video"], types: [completed] }
+  workflow_dispatch:
+permissions: { contents: write, issues: write }
+concurrency: queue
+jobs:
+  post:
+    if: vars.YOUTUBE_VIA == 'github' && (github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success')
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - run: python3 queue_tool.py upload
+        env:
+          GH_TOKEN: "${{ github.token }}"
+          YT_CLIENT_ID: "${{ secrets.YT_CLIENT_ID }}"
+          YT_CLIENT_SECRET: "${{ secrets.YT_CLIENT_SECRET }}"
+          YT_REFRESH_TOKEN: "${{ secrets.YT_REFRESH_TOKEN }}"

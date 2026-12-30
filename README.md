@@ -15,6 +15,7 @@ GitHub can start these jobs late when it is busy.
 **Add a video with GitHub Copilot:** open [this codespace](https://codespaces.new/mccarthykayle-glitch/video-queue), paste `ask-copilot.txt` into Copilot Chat in Agent mode, then read the pull request and merge it when its check is green. Delete the codespace afterwards to save your free hours.
 **Choose what Copilot writes about:** edit `topics.txt`. It takes the top line each day. When the list is empty it picks its own topic.
 **Pause the daily script:** Actions > 5. Write tomorrow's script > ... > Disable workflow.
+**Post without Zapier:** the code is here but switched off. Read `YOUTUBE.md` before turning it on.
 **Stop a video:** delete its file in `queue/` before its date.
 **Skool** has no free way to post automatically, so that step is copy and paste.
 

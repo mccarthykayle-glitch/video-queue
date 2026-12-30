@@ -8,7 +8,7 @@ jobs:
   make:
     runs-on: ubuntu-latest
     timeout-minutes: 30
-    env: { GH_TOKEN: "${{ github.token }}" }
+    env: { GH_TOKEN: "${{ github.token }}", YOUTUBE_VIA: "${{ vars.YOUTUBE_VIA }}" }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

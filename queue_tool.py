@@ -1,5 +1,5 @@
 """The daily queue. Commands: make (next due video), skool (send today's Skool post), add (queue a script from an issue), verify (check script files)."""
-import datetime as dt, glob, html, json, os, re, shutil, subprocess, sys, urllib.request
+import datetime as dt, glob, html, json, os, re, shutil, subprocess, sys, urllib.error, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 from email.utils import format_datetime
 
@@ -59,7 +59,7 @@ def make():
         open("notes.md", "w").write(f"{spec['youtube']['description']}\n\n**Skool: {sk['title']}**\n\n{sk['post']}\n")
         subprocess.run(["gh", "release", "delete", slug, "-R", REPO, "--yes", "--cleanup-tag"], capture_output=True)
         gh("release", "create", slug, f"{slug}.mp4", f"{slug}.srt", "-R", REPO, "--title", spec["youtube"]["title"], "--notes-file", "notes.md")
-        add_to_feed(spec, slug, os.path.getsize(f"{slug}.mp4"))
+        if os.environ.get("YOUTUBE_VIA") != "github": add_to_feed(spec, slug, os.path.getsize(f"{slug}.mp4"))   # Zapier posts from the feed
         spec["made"] = today; os.remove(path); save(f"done/{slug}.json", spec)
         commit(f"Make {slug}"); print("made", slug)
     else: print("nothing is due")
@@ -201,4 +201,29 @@ def failed():
     tell("The daily Copilot writer needs a look", "It tries again tomorrow by itself. Videos already in the queue are not affected.",
          f"@{OWNER} no script was added on {today}. The usual reason is that this month's free Copilot credits are used up; they come back on the 1st. Details: https://github.com/{REPO}/actions/runs/{os.environ['GITHUB_RUN_ID']}")
 
-if __name__ == "__main__": {"make": make, "skool": skool, "add": add, "verify": verify, "write": write, "accept": accept, "failed": failed}[sys.argv[1]]()
+def http(url, data=None, headers={}, method=None):
+    try: return urllib.request.urlopen(urllib.request.Request(url, data, headers, method=method), timeout=300)
+    except urllib.error.HTTPError as e: sys.exit(f"YouTube or Google refused ({e.code}): {e.read().decode(errors='replace')[:500]}")
+
+def upload():
+    """Post the newest made video on YouTube. Runs only when the YOUTUBE_VIA variable is "github"."""
+    state, live = load("state.json"), on_channel(); sent = state.setdefault("uploaded", {})
+    recent = [p for p in sorted(glob.glob("done/*.json")) if load(p).get("made", "") >= (now.date() - dt.timedelta(days=1)).isoformat()]
+    for path in recent:
+        slug = os.path.basename(path)[:-5]; yt = load(path)["youtube"]
+        if slug in sent or slug in state["posted"] or yt["title"].strip() in live: continue
+        gh("release", "download", slug, "-R", REPO, "-p", f"{slug}.mp4", "--clobber"); video = open(f"{slug}.mp4", "rb").read()
+        form = {"client_id": os.environ["YT_CLIENT_ID"], "client_secret": os.environ["YT_CLIENT_SECRET"], "refresh_token": os.environ["YT_REFRESH_TOKEN"], "grant_type": "refresh_token"}
+        auth = {"Authorization": "Bearer " + json.load(http("https://oauth2.googleapis.com/token", urllib.parse.urlencode(form).encode()))["access_token"]}
+        meta = {"snippet": {"title": yt["title"], "description": yt["description"], "categoryId": "27"}, "status": {"privacyStatus": "public", "selfDeclaredMadeForKids": False}}
+        start = http("https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status", json.dumps(meta).encode(),
+                     auth | {"Content-Type": "application/json", "X-Upload-Content-Type": "video/mp4", "X-Upload-Content-Length": str(len(video))})
+        done = json.load(http(start.headers["Location"], video, auth | {"Content-Type": "video/mp4"}, "PUT"))
+        sent[slug] = done["id"]; save("state.json", state); commit(f"Record YouTube upload of {slug}")   # saved first, so it is never posted twice
+        shown = done.get("status", {}).get("privacyStatus")
+        tell("YouTube posts from GitHub", "GitHub reports each video that it posts here. Leave this issue open.",
+             f"@{OWNER} **{yt['title']}** was uploaded: https://youtu.be/{done['id']}\n\n" + ("YouTube says it is public. Open the link to check." if shown == "public" else
+             f"**YouTube set it to {shown}, not public.** Google has probably not approved your project yet. Delete the YOUTUBE_VIA variable so that Zapier posts again, and upload this one yourself: https://github.com/{REPO}/releases/tag/{slug}"))
+        print("uploaded", slug, shown)
+
+if __name__ == "__main__": {"make": make, "skool": skool, "add": add, "verify": verify, "write": write, "accept": accept, "failed": failed, "upload": upload}[sys.argv[1]]()
