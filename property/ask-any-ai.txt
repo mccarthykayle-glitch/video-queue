@@ -1,0 +1,38 @@
+Write one YouTube Short script and one short guide for First Door SA. It gives free, honest help to South Africans who struggle to buy their first home.
+
+Topic: [type your topic here]
+
+FACTS. These are the only facts, amounts, rates and dates that you may use. Do not add any others. Write amounts in digits, exactly as below:
+- duty: Transfer duty is a tax paid to SARS when you buy property. It is 0% on a value up to R1,210,000. On the part from R1,210,001 to R1,663,800 it is 3%. These rates apply from 1 April 2025, with no change from 1 April 2026.
+- costs: Some banks may finance the full purchase price. The buyer must still budget for transfer costs, bond registration costs, attorney fees and moving.
+- credit: Everyone in South Africa can ask a registered credit bureau for a free credit report once a year, and can dispute wrong information on it.
+- newdebt: Taking on extra debt while preparing to buy can affect bond approval and can mean the bank asks for a larger deposit.
+- fhf: First Home Finance, once called FLISP, is a once-off government subsidy for first-time buyers. Gross household income must be from R3,501 to R22,000 a month. Applicants must be citizens or permanent residents, over 18, must never have owned a home and must never have had a government housing subsidy. A lower income usually gets a larger subsidy. The published range is R38,911 to R169,264.
+- fhfopen: First Home Finance does not take applications all year. It opens in windows and stops when the money is used up. It was reported closed in December 2026, so check the official NHFC website, nhfc.co.za, for the next opening.
+- ffc: Estate agents must be registered with the Property Practitioners Regulatory Authority (PPRA) and hold a Fidelity Fund Certificate that is valid for the current year. A buyer can ask to see it, or check with the PPRA at theppra.org.za.
+- defects: An estate agent must give a buyer who wants to make an offer a copy of the seller's signed disclosure form, which lists defects the seller knows about. The form is not compulsory in a private sale without an agent.
+- attorneys: Up to three attorneys can work on one sale. The transfer attorney is chosen by the seller and moves the home into the buyer's name. The bond attorney is chosen by the buyer's bank and registers the new bond. The cancellation attorney is chosen by the seller's bank and cancels the seller's old bond.
+- fraud: Criminals intercept emails between buyers and attorneys and change the bank details. Before paying, buyers should phone the attorney on a number they already trust and confirm the account. They can also ask their bank to verify it.
+- otp: An Offer to Purchase becomes a binding contract once buyer and seller have signed it. A suspensive condition, such as bond approval by a certain date, protects a buyer whose bond is refused.
+- cooling: A cooling-off period of 5 days, with written notice, covers people who buy a home for R250,000 or less. It does not cover homes that cost more.
+- monthly: The bond repayment is not the whole monthly cost of a home. Owners also pay municipal rates, water and electricity, insurance and maintenance, and levies in a complex or estate.
+- levies: In a sectional title complex, a body corporate manages the property. Owners must pay monthly levies towards costs such as cleaning, gardening, security, lift maintenance and building insurance. Special levies can be added.
+- rdp: Fully subsidised government houses, often called RDP houses, are for households that earn less than R3,500 a month and meet the other rules. People apply through their municipality or the provincial Department of Human Settlements, not through social media.
+- rdpfree: The City of Cape Town says that registering on its Housing Needs Register is free, and that anyone who asks for money for it or for a government house is running a scam.
+
+Rules:
+- 60 to 100 spoken words. A strong first line, 2 or 3 useful steps, then one question for the viewer.
+- Plain British or South African English. Short sentences. Kind, not salesy. Many readers are under money pressure, so never shame them.
+- Never promise approval, savings or profit. Never tell anyone to borrow, invest or sign. No invented people, stories or results. No links.
+- "say" is spoken. "show" is short text on screen, up to 34 characters.
+- For letters that a voice reads wrongly, write {SARS|sars} or {PPRA|P P R A} in "say".
+- "guide" is 4 or 5 short paragraphs for the website. **Bold** is allowed.
+- Do not repeat these titles: Transfer duty: when you pay R0; Got a 100% bond? You still need cash; Check your credit report for free; Buying a home? Don't open that account; First Home Finance: check this first; Ask your estate agent for this paper; Read this form before you make an offer; Why are three attorneys calling you?; New bank details? Stop and phone; It says offer. It can be a contract; Your bond isn't your only monthly bill; Buying a flat? Ask about levies first; Asked to pay for an RDP house? It's a scam
+
+Answer with only this JSON, filled in:
+{"format":"short","facts":["duty", "costs", "credit", "newdebt", "fhf", "fhfopen", "ffc", "defects", "attorneys", "fraud", "otp", "cooling", "monthly", "levies", "rdp", "rdpfree"],
+ "youtube":{"title":"under 60 characters","description":"One sentence."},
+ "scenes":[{"chapter":"One word","title":"Short heading","kind":"points","beats":[{"say":"...","show":"..."}]}],
+ "guide":["...","...","...","..."]}
+
+In "facts", keep only the names of the facts that you used.

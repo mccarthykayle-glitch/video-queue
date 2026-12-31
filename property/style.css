@@ -1,0 +1,49 @@
+:root{color-scheme:light;--ink:#17193a;--soft:#50537a;--line:#d5d7ea;--bg:#fff;--tint:#f1f2fb;--blue:#2b3fd1;--yellow:#ffc83d;--coral:#ff6b57;--teal:#17a69a;--green:#8ac640;--violet:#8d5fe0}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.0625rem/1.6 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",sans-serif}
+.w{max-width:66rem;margin:auto;padding:0 1.25rem}
+h1,h2,h3,p,ul,dl,dd{margin:0}ul{padding:0;list-style:none}
+h1{font-size:clamp(2.3rem,7vw,4.2rem);line-height:1.03;letter-spacing:-.035em;text-wrap:balance}
+h2{font-size:clamp(1.6rem,4vw,2.3rem);line-height:1.12;letter-spacing:-.02em;text-wrap:balance}
+a{color:var(--blue);text-underline-offset:3px}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+nav{display:flex;flex-wrap:wrap;gap:0 1.4rem;align-items:center;padding:.6rem 0}
+nav a{color:var(--ink);text-decoration:none;font-weight:600;padding:.6rem 0}nav a:hover{text-decoration:underline}
+nav a:first-child{margin-right:auto;font-size:1.15rem;font-weight:800}
+.button{display:inline-block;border:2px solid var(--ink);background:var(--ink);color:#fff;border-radius:.5rem;padding:.75rem 1.2rem;font:inherit;font-weight:700;text-decoration:none;cursor:pointer}
+.button.light{background:transparent;color:var(--ink)}
+.button:hover{background:var(--blue);border-color:var(--blue);color:#fff}
+[hidden]{display:none!important}
+.hero{background:var(--yellow);overflow:hidden}
+.hero .copy{padding:2.2rem 0 2rem;max-width:44rem}
+.hero p{font-size:1.2rem;margin:1.1rem 0 1.5rem;max-width:36rem}
+.row{display:flex;flex-wrap:wrap;gap:.7rem}
+.street{display:block;width:100%;height:clamp(9rem,24vw,17rem)}
+section{padding:clamp(2.8rem,7vw,5rem) 0}
+section>.w>p{color:var(--soft);margin:.7rem 0 1.8rem;max-width:40rem}
+.calc{display:grid;grid-template-columns:1fr 1fr;gap:2rem 3rem;align-items:start}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+label{display:block;font-weight:600;font-size:.98rem}
+label input{display:block;width:100%;margin-top:.3rem;padding:.7rem;border:2px solid var(--line);border-radius:.45rem;font:inherit;color:inherit;background:#fff}
+.out{background:var(--ink);color:#fff;border-radius:.8rem;padding:1.5rem}
+.out dl div{display:flex;justify-content:space-between;gap:1rem;padding:.55rem 0;border-top:1px solid #ffffff38}
+.out dl div:first-child{border:0}.out dd{font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+.out .big{font-size:1.35rem;color:var(--yellow)}
+.out p{font-size:.95rem;margin-top:1rem;color:#dcdef5}
+.tint{background:var(--tint)}
+.check li{border-top:1px solid var(--line)}.check li:last-child{border-bottom:1px solid var(--line)}
+.check label{display:flex;gap:.9rem;padding:.9rem 0;font-weight:500;font-size:1.05rem;cursor:pointer}
+.check input{width:1.5rem;height:1.5rem;flex:none;margin:0;accent-color:var(--teal)}
+.check input:checked+span{color:var(--soft);text-decoration:line-through}
+.guides{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,19rem),1fr));gap:0 2.5rem}
+.guides a{display:block;height:100%;padding:1.1rem 0;border-top:2px solid var(--ink);color:inherit;text-decoration:none}
+.guides b{display:block;font-size:1.15rem;line-height:1.3}.guides a:hover b{color:var(--blue);text-decoration:underline}
+.guides span{display:block;color:var(--soft);margin-top:.35rem;font-size:.98rem}
+footer{border-top:1px solid var(--line);padding:2rem 0 3rem;color:var(--soft);font-size:.95rem}footer p+p{margin-top:.7rem}
+article{max-width:41rem;padding:2rem 0 3rem}article h1{font-size:clamp(2rem,6vw,3.1rem)}
+article>p{margin-top:1.15rem}article .lead{font-size:1.2rem;color:var(--soft)}
+article h2{font-size:1.2rem;margin:2.2rem 0 .5rem}.sources{list-style:disc;padding-left:1.2rem;font-size:.97rem}
+.band{height:.7rem;background:linear-gradient(90deg,var(--coral) 0 20%,var(--teal) 0 40%,var(--yellow) 0 60%,var(--violet) 0 80%,var(--green) 0)}
+@media(max-width:720px){.calc{grid-template-columns:1fr}nav{gap:0 1rem}nav a:first-child{width:100%;padding-bottom:0}}
+@media(max-width:400px){.fields{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

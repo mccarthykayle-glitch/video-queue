@@ -1,0 +1,18 @@
+name: 18. Property video and website
+# Every day: makes the next due First Door SA video, adds it to property/feed.xml and refreshes the website.
+on:
+  schedule: [{ cron: "13 1 * * *" }]   # 03:13 in South Africa, so that a late start is still early
+  workflow_dispatch:
+permissions: { contents: write, issues: write, pages: write }
+concurrency: property
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env: { GH_TOKEN: "${{ github.token }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/video-tools
+      - run: python3 property/tool.py make
+      - if: failure()
+        run: python3 property/tool.py failed

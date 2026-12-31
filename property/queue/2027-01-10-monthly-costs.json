@@ -1,0 +1,64 @@
+{
+ "format": "short",
+ "footer": "First Door SA",
+ "facts": [
+  "monthly"
+ ],
+ "youtube": {
+  "title": "Your bond isn't your only monthly bill",
+  "description": "Many buyers budget for the bond and forget the rest. Add these to your sum.\n\nFree guide and calculator: https://mccarthykayle-glitch.github.io/video-queue/property/\n\nGeneral information, not financial or legal advice.\n\n#FirstTimeBuyer #SouthAfrica #Property\n\n© 2027 Kayle McCarthy, First Door SA. Please don't re-upload."
+ },
+ "scenes": [
+  {
+   "chapter": "Budget",
+   "title": "The bond is only the start",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "You can afford the bond. But can you afford the home?",
+     "show": "Bond repayment + what else?"
+    }
+   ]
+  },
+  {
+   "chapter": "Budget",
+   "title": "Add these every month",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Municipal rates.",
+     "show": "1. Municipal rates"
+    },
+    {
+     "say": "Water and electricity.",
+     "show": "2. Water and electricity"
+    },
+    {
+     "say": "Insurance, and money for repairs.",
+     "show": "3. Insurance and repairs"
+    },
+    {
+     "say": "And levies, if it's in a complex.",
+     "show": "4. Levies, in a complex"
+    }
+   ]
+  },
+  {
+   "chapter": "Budget",
+   "title": "Try it before you buy",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Put that full amount away for three months. If you cope, you're closer than you think. What's your number?",
+     "show": "Practise paying it for 3 months"
+    }
+   ]
+  }
+ ],
+ "guide": [
+  "A bank tells you what it may lend. It doesn't live on what is left of your salary. You do.",
+  "**Add up the full monthly cost:** the bond, municipal rates, water and electricity, insurance, repairs, and levies if the home is in a complex or estate.",
+  "Ask the seller for recent municipal and levy statements, so you use real numbers and not guesses.",
+  "**Try this:** take the full amount and subtract your rent. Save the difference every month for three months. You'll find out whether you can live on what's left, and you'll have saved towards your costs."
+ ]
+}

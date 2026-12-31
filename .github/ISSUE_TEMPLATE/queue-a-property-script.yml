@@ -1,0 +1,10 @@
+name: Queue a property script
+description: Paste a First Door SA script from ChatGPT, Gemini, Manus or Claude. This form works for the owner only.
+title: "Property script"
+body:
+  - type: markdown
+    attributes: { value: "Copy the request in `property/ask-any-ai.txt` into the AI first, with your topic. Do not paste private details: this page is public." }
+  - type: textarea
+    id: script
+    attributes: { label: Script, description: "Paste the AI's whole answer here.", render: json }
+    validations: { required: true }

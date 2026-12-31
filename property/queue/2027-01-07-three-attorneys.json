@@ -1,0 +1,61 @@
+{
+ "format": "short",
+ "footer": "First Door SA",
+ "facts": [
+  "attorneys"
+ ],
+ "youtube": {
+  "title": "Why are three attorneys calling you?",
+  "description": "One home, up to three attorneys. Here is who does what.\n\nFree guide and calculator: https://mccarthykayle-glitch.github.io/video-queue/property/\n\nGeneral information, not financial or legal advice.\n\n#FirstTimeBuyer #SouthAfrica #Property\n\n© 2027 Kayle McCarthy, First Door SA. Please don't re-upload."
+ },
+ "scenes": [
+  {
+   "chapter": "Transfer",
+   "title": "One home, three attorneys",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "You buy one home, and suddenly three attorneys are phoning you. Here's who they are.",
+     "show": "Who are all these people?"
+    }
+   ]
+  },
+  {
+   "chapter": "Transfer",
+   "title": "Who does what",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "The transfer attorney moves the home into your name. The seller chooses them.",
+     "show": "1. Transfer: puts it in your name"
+    },
+    {
+     "say": "The bond attorney registers your home loan. Your bank chooses them.",
+     "show": "2. Bond: registers your loan"
+    },
+    {
+     "say": "The cancellation attorney ends the seller's old bond.",
+     "show": "3. Cancellation: ends the old bond"
+    }
+   ]
+  },
+  {
+   "chapter": "Transfer",
+   "title": "Keep their numbers",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Save each number from the first official letter, and use only that number. Did you know there were three?",
+     "show": "Save the numbers early"
+    }
+   ]
+  }
+ ],
+ "guide": [
+  "After your offer is accepted, legal work starts, and up to three attorneys can be part of it.",
+  "**Transfer attorney:** moves the home into your name. The seller chooses them.",
+  "**Bond attorney:** registers your home loan. Your bank chooses them. If you pay cash, you won't have one.",
+  "**Cancellation attorney:** cancels the seller's old bond, if there is one. The seller's bank chooses them.",
+  "Write down each one's name and phone number at the start. Later, when somebody emails you about a payment, phone the number that you saved, not the number in the email."
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "format": "short",
+ "footer": "First Door SA",
+ "facts": [
+  "costs"
+ ],
+ "youtube": {
+  "title": "Got a 100% bond? You still need cash",
+  "description": "A bank may lend you the full price, but that isn't the full cost of buying.\n\nFree guide and calculator: https://mccarthykayle-glitch.github.io/video-queue/property/\n\nGeneral information, not financial or legal advice.\n\n#FirstTimeBuyer #SouthAfrica #Property\n\n© 2027 Kayle McCarthy, First Door SA. Please don't re-upload."
+ },
+ "scenes": [
+  {
+   "chapter": "Costs",
+   "title": "A full bond isn't the full cost",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "A bank may lend you the whole price of the home. You'll still need some cash.",
+     "show": "The bond may cover the price"
+    }
+   ]
+  },
+  {
+   "chapter": "Costs",
+   "title": "Budget for three more bills",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "First, transfer costs, to put the home in your name.",
+     "show": "1. Transfer costs"
+    },
+    {
+     "say": "Second, bond registration, to register the bank's loan.",
+     "show": "2. Bond registration costs"
+    },
+    {
+     "say": "Third, moving, and the first things that break.",
+     "show": "3. Moving and first repairs"
+    }
+   ]
+  },
+  {
+   "chapter": "Costs",
+   "title": "Ask before you sign",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Ask the attorney for a written quote before you sign an offer. Have you started a buying costs fund?",
+     "show": "Get the quote in writing"
+    }
+   ]
+  }
+ ],
+ "guide": [
+  "Some banks may finance the full purchase price. That helps if you have no deposit, but it doesn't make buying free.",
+  "**Plan for these as well:** transfer costs, bond registration costs, attorney fees and moving. A deposit is separate from all of these.",
+  "The amounts depend on the price and the size of the loan, so a number from a friend may be wrong for you. Ask the transferring attorney and the bank for written estimates before you make an offer.",
+  "Keep this money in its own savings account. If you can't save it yet, that is useful to know now, before you have signed anything."
+ ]
+}

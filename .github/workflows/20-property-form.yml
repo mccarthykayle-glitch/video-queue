@@ -1,0 +1,19 @@
+name: 20. Queue a property script
+on:
+  issues: { types: [opened, edited] }
+permissions: { contents: write, issues: write }
+concurrency: property
+jobs:
+  add:
+    # Only the owner of this repository can add scripts.
+    if: github.event.issue.user.login == github.repository_owner && github.actor == github.repository_owner && startsWith(github.event.issue.title, 'Property script')
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GH_TOKEN: "${{ github.token }}"
+      ISSUE_NUMBER: "${{ github.event.issue.number }}"
+      ISSUE_BODY: "${{ github.event.issue.body }}"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/video-tools
+      - run: python3 property/tool.py add

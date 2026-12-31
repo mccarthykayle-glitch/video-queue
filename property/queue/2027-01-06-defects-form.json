@@ -1,0 +1,60 @@
+{
+ "format": "short",
+ "footer": "First Door SA",
+ "facts": [
+  "defects"
+ ],
+ "youtube": {
+  "title": "Read this form before you make an offer",
+  "description": "The seller's disclosure form lists problems with the home. Ask for it before you offer.\n\nFree guide and calculator: https://mccarthykayle-glitch.github.io/video-queue/property/\n\nGeneral information, not financial or legal advice.\n\n#FirstTimeBuyer #SouthAfrica #Property\n\n© 2027 Kayle McCarthy, First Door SA. Please don't re-upload."
+ },
+ "scenes": [
+  {
+   "chapter": "Defects",
+   "title": "What isn't the seller telling you?",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Buying through an agent? Ask for the seller's disclosure form.",
+     "show": "Ask for the disclosure form"
+    }
+   ]
+  },
+  {
+   "chapter": "Defects",
+   "title": "What to do with it",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "It lists the problems that the seller knows about. Read it before you make an offer.",
+     "show": "1. Read it before you offer"
+    },
+    {
+     "say": "Then walk through the home with it in your hand. Look for damp, cracks and roof leaks.",
+     "show": "2. Check damp, cracks and the roof"
+    },
+    {
+     "say": "Ask about anything that doesn't match, in writing.",
+     "show": "3. Ask questions in writing"
+    }
+   ]
+  },
+  {
+   "chapter": "Defects",
+   "title": "Private sale? Still ask",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "In a private sale it isn't compulsory, so ask for one anyway. What would you check first?",
+     "show": "Ask for it in private sales too"
+    }
+   ]
+  }
+ ],
+ "guide": [
+  "When you buy through an estate agent, the agent must give you a copy of the seller's signed disclosure form if you plan to make an offer. It lists the defects that the seller knows about.",
+  "**Use it like a checklist.** Take it with you when you view the home. Look for damp, cracks, roof leaks, and electrical or plumbing problems. If you see something that isn't on the form, ask about it in writing.",
+  "The seller can only list what they know. For an older home, think about paying an independent inspector before you commit.",
+  "In a private sale without an agent, the form isn't compulsory. Ask the seller to fill one in anyway."
+ ]
+}

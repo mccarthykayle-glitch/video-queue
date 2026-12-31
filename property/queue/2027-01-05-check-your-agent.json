@@ -1,0 +1,60 @@
+{
+ "format": "short",
+ "footer": "First Door SA",
+ "facts": [
+  "ffc"
+ ],
+ "youtube": {
+  "title": "Ask your estate agent for this paper",
+  "description": "Before you pay or sign, ask to see the agent's Fidelity Fund Certificate.\n\nFree guide and calculator: https://mccarthykayle-glitch.github.io/video-queue/property/\n\nGeneral information, not financial or legal advice.\n\n#FirstTimeBuyer #SouthAfrica #Property\n\n© 2027 Kayle McCarthy, First Door SA. Please don't re-upload."
+ },
+ "scenes": [
+  {
+   "chapter": "Safety",
+   "title": "One question before you pay",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Before you trust an estate agent with your money, ask for one document.",
+     "show": "Ask for one document"
+    }
+   ]
+  },
+  {
+   "chapter": "Safety",
+   "title": "The Fidelity Fund Certificate",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "It must be valid for this year.",
+     "show": "1. Is it valid this year?"
+    },
+    {
+     "say": "The company needs one too, not only the person.",
+     "show": "2. Does the company have one?"
+    },
+    {
+     "say": "Not sure? Check with the property regulator, the {PPRA|P P R A}.",
+     "show": "3. Check at theppra.org.za"
+    }
+   ]
+  },
+  {
+   "chapter": "Safety",
+   "title": "No certificate? Walk away",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "A real agent won't mind you asking. Have you ever checked yours?",
+     "show": "Don't pay a deposit"
+    }
+   ]
+  }
+ ],
+ "guide": [
+  "Most agents are honest, but fake agents take deposits for homes that they have no right to sell or rent out.",
+  "Estate agents must be registered with the Property Practitioners Regulatory Authority, the PPRA. They must also hold a Fidelity Fund Certificate that is valid for the current year.",
+  "**Do this before you pay anything:** ask to see the agent's certificate and the company's certificate, check the year on both, and check with the PPRA at theppra.org.za if you aren't sure.",
+  "A real agent will be used to this question. If somebody gets angry, rushes you or asks for cash, stop there."
+ ]
+}

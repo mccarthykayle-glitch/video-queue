@@ -1,0 +1,62 @@
+{
+ "format": "short",
+ "footer": "First Door SA",
+ "facts": [
+  "rdp",
+  "rdpfree"
+ ],
+ "youtube": {
+  "title": "Asked to pay for an RDP house? It's a scam",
+  "description": "You should never pay somebody to get you a government house. Here is the real way to apply.\n\nFree guide and calculator: https://mccarthykayle-glitch.github.io/video-queue/property/\n\nGeneral information, not financial or legal advice.\n\n#FirstTimeBuyer #SouthAfrica #Property\n\n© 2027 Kayle McCarthy, First Door SA. Please don't re-upload."
+ },
+ "scenes": [
+  {
+   "chapter": "Scams",
+   "title": "Never pay for an RDP house",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Someone online says that they can get you an {RDP|R D P} house for a fee. It's a scam.",
+     "show": "A fee for a government house? Scam"
+    }
+   ]
+  },
+  {
+   "chapter": "Scams",
+   "title": "The real way to apply",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Go to your municipality, or the provincial Department of Human Settlements.",
+     "show": "1. Go to your municipality"
+    },
+    {
+     "say": "Not Facebook, and not WhatsApp.",
+     "show": "2. Not Facebook or WhatsApp"
+    },
+    {
+     "say": "It's for households that earn less than three thousand five hundred rand a month. Other rules apply too.",
+     "show": "3. Household under R3,500 a month"
+    }
+   ]
+  },
+  {
+   "chapter": "Scams",
+   "title": "Warn your family",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Send this to someone who is on the waiting list.",
+     "show": "Share this before they pay"
+    }
+   ]
+  }
+ ],
+ "guide": [
+  "Scammers use Facebook, WhatsApp and fake websites to promise government houses. They ask for a registration fee, a deposit or a payment to jump the queue.",
+  "**You should not have to pay.** The City of Cape Town, for example, says that registering on its Housing Needs Register is free, and that anyone who asks for money is running a scam.",
+  "**The real way:** apply through your municipality or the provincial Department of Human Settlements. These houses are for households that earn less than R3,500 a month and meet the other rules.",
+  "The wait can be very long, and nobody can sell you a faster place. Keep your proof of registration and update your details if you move.",
+  "If somebody has taken your money, report it to the police and to your municipality's fraud line."
+ ]
+}
