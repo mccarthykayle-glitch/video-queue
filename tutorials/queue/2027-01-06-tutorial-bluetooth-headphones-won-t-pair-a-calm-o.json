@@ -1,0 +1,369 @@
+{
+ "youtube": {
+  "title": "Bluetooth headphones won't pair? A calm order of checks",
+  "description": "Bluetooth headphones can appear nearby but still refuse to connect. This lesson follows a safe sequence to separate headphone, saved-pairing and source-device problems without resetting everything in a hurry.\n\n{chapters}\n\nPractise with a timed drill: https://fifteen-minute-fix.lovable.app\n\n#ITSupport #Bluetooth #TechTips\n\n© 2027 Kayle McCarthy, 15-Minute Fix. Please don't re-upload."
+ },
+ "skool": {
+  "title": "Which check comes next?",
+  "post": "Your headphones pair with a personal tablet but will not appear on your work laptop. What would you check next, and when would you involve the IT team?"
+ },
+ "scenes": [
+  {
+   "chapter": "Start Here",
+   "title": "The pairing dead end",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "You switch on your headphones, open the Bluetooth list, and wait. The headphones do not appear, or selecting them changes nothing."
+    },
+    {
+     "say": "It is tempting to tap every name, remove every saved device, or search for a reset button. Pause before doing that."
+    },
+    {
+     "say": "Pairing problems usually come from a small set of causes: the headphones are not discoverable, another device has connected, or the saved connection is stale."
+    },
+    {
+     "say": "We will check those causes in an order that starts with observation and ends with comparing devices. Each step should leave your settings understandable."
+    },
+    {
+     "say": "Nothing here requires opening equipment, installing a fixer app, or erasing your phone or computer. If a device or charger looks damaged or unusually hot, switch off power at the wall if safe, and do not touch it."
+    }
+   ]
+  },
+  {
+   "chapter": "Start Here",
+   "title": "What you will be able to do",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "By the end, you will be able to tell whether the problem is discovery, a saved pairing, or the device you are trying to connect."
+    },
+    {
+     "say": "You will also know how to try one fresh pairing without removing unrelated devices or changing settings you do not understand."
+    },
+    {
+     "say": "Most importantly, you will read each result. A name missing from the list means something different from a connection that fails after selection."
+    },
+    {
+     "say": "We will use headphones and one source device at a time. The source device is the phone, tablet, or computer sending audio."
+    },
+    {
+     "say": "If this is a work computer, your organisation may manage Bluetooth or restrict accessories. In that case, ask the IT team before changing managed settings."
+    }
+   ]
+  },
+  {
+   "chapter": "Pairing Basics",
+   "title": "Pairing is a two-way introduction",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Bluetooth is a short-range wireless connection. Pairing is the introduction that lets two devices recognise one another for later connections."
+    },
+    {
+     "say": "For a new introduction, headphones need to be in a discoverable or pairing state. Being switched on does not always mean they are advertising themselves."
+    },
+    {
+     "say": "A phone or computer scans for nearby devices, then asks to connect to the headphones you select. The headphones may show a light or play a tone."
+    },
+    {
+     "say": "After pairing, a device may reconnect automatically. That is convenient, but it can make the headphones connect to an older phone instead."
+    },
+    {
+     "say": "Pairing is not the same as choosing where sound plays. We will check that separately, only after the connection itself succeeds."
+    }
+   ]
+  },
+  {
+   "chapter": "Pairing Basics",
+   "title": "Name the exact failure",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Before changing anything, describe what you see. Are the headphones absent from the list, visible but refusing to connect, or connected with no sound?"
+    },
+    {
+     "say": "These are three different stopping points. Discovery happens before selection. Pairing happens after selection. Audio routing happens after a connection."
+    },
+    {
+     "say": "Write down the one you have. If the headphones never appear, focus first on their pairing state and nearby connections."
+    },
+    {
+     "say": "If they appear but the connection fails, look at saved pairings and whether another device already has them."
+    },
+    {
+     "say": "If the screen says connected, do not repeat the pairing steps yet. Check the selected sound output later, because the link may already be working."
+    }
+   ]
+  },
+  {
+   "chapter": "Headphone Checks",
+   "title": "Start with power and proximity",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Begin with the simplest check. Make sure the headphones have charge, are switched on, and are close to the phone or computer."
+    },
+    {
+     "say": "If the battery is low, charge them using their normal cable and a suitable power source. Do not use a damaged cable or connector."
+    },
+    {
+     "say": "Keep the first test nearby, with a clear space between the devices. Walls, distance, and other electronics can affect a wireless connection."
+    },
+    {
+     "say": "If you use a case or stand, move the headphones and source device into the open for this test. Change only their position."
+    },
+    {
+     "say": "Now check the result. If the headphones appear after charging or moving closer, you have found a simple cause; stop changing settings."
+    }
+   ]
+  },
+  {
+   "chapter": "Headphone Checks",
+   "title": "Put headphones into pairing mode",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Next, use the headphone maker's normal instructions to enter pairing mode. The button sequence varies, so do not guess from another model."
+    },
+    {
+     "say": "Look for a pairing indicator such as a flashing light, a spoken prompt, or a tone, if your model provides one."
+    },
+    {
+     "say": "Do not hold buttons at random or follow a factory-reset sequence. A reset may erase pairings, and its effect depends on the model."
+    },
+    {
+     "say": "If you cannot tell whether pairing mode started, stop and check the printed guide or the maker's support information when available."
+    },
+    {
+     "say": "If a pairing indicator appears and the headphones become visible, discovery is working. Move on to selecting the correct entry once, not tapping repeatedly."
+    }
+   ]
+  },
+  {
+   "chapter": "Source Checks",
+   "title": "Check for another connection",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Headphones may reconnect to a device they have used before. Check your own nearby phone, tablet, or computer for an active connection."
+    },
+    {
+     "say": "If you find one, disconnect the headphones there, or temporarily switch Bluetooth off on that device. Do not remove its saved pairing."
+    },
+    {
+     "say": "Return to the device you want to use and scan again. Give the list a moment to refresh rather than repeatedly opening and closing it."
+    },
+    {
+     "say": "If the headphones now appear or connect, another device was occupying the connection. You can restore Bluetooth on the other device afterwards."
+    },
+    {
+     "say": "If nothing changes, restore any setting you changed and continue. This result does not prove the headphones are faulty; it only rules out one cause."
+    }
+   ]
+  },
+  {
+   "chapter": "Source Checks",
+   "title": "Check the source device calmly",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Look at the source device. Confirm Bluetooth is on, and that it is not in a mode that disables wireless connections."
+    },
+    {
+     "say": "If you switch Bluetooth off and back on, wait between those actions. Then return to the device list and scan once."
+    },
+    {
+     "say": "Avoid changing several network settings at once. If the headphones appear after this check, you know the source device's wireless state was involved."
+    },
+    {
+     "say": "If other Bluetooth accessories also fail to appear, the source device is a stronger suspect than these particular headphones."
+    },
+    {
+     "say": "On a managed work computer, do not work around a policy or install drivers yourself. Tell the IT team what you observed and ask them to check."
+    }
+   ]
+  },
+  {
+   "chapter": "Refresh Pairing",
+   "title": "Try one ordinary reconnect",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "If the headphones were paired before, try the existing entry once. Select the headphones from the device's saved list and wait for a clear result."
+    },
+    {
+     "say": "A status such as connected means pairing succeeded, even if the audio is silent. Make a note of that before troubleshooting sound."
+    },
+    {
+     "say": "If it says connecting for a long time, or returns to disconnected, do not keep selecting the entry. Move to a fresh pairing attempt."
+    },
+    {
+     "say": "If there is no saved entry, skip this step. It is not useful to create one by selecting a different device with a similar name."
+    },
+    {
+     "say": "A single ordinary reconnect is a low-risk test. Repeated retries add little information and make it harder to know which change helped."
+    }
+   ]
+  },
+  {
+   "chapter": "Refresh Pairing",
+   "title": "Remove only this saved pairing",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "When an old pairing still fails, you can remove only the headphones' saved entry on your personal source device, then pair again."
+    },
+    {
+     "say": "Read the device name carefully before choosing its remove or forget option. Do not remove every accessory or clear the whole Bluetooth list."
+    },
+    {
+     "say": "This removes the local introduction between those two devices. It does not erase your photos, files, accounts, or other saved device pairings."
+    },
+    {
+     "say": "Now put the headphones into pairing mode using their normal instructions, scan on the source device, and select the matching name once."
+    },
+    {
+     "say": "If they pair, test the connection and stop. If the entry is unavailable or you are unsure what will be removed, do not proceed; get help."
+    }
+   ]
+  },
+  {
+   "chapter": "Isolate Faults",
+   "title": "Restart without resetting",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "If the fresh pairing fails, a normal restart can clear a temporary pause. Switch the headphones off, wait briefly, then switch them on."
+    },
+    {
+     "say": "Restart the phone or computer only if convenient, using its ordinary restart command. Save your open work first and let it finish normally."
+    },
+    {
+     "say": "A restart is not a factory reset. Do not choose options described as reset, erase, or restore just to test Bluetooth."
+    },
+    {
+     "say": "After restarting, repeat the pairing-mode check and scan once. If the headphones show up and connect, the temporary state has cleared."
+    },
+    {
+     "say": "If the same failure returns, stop repeating restarts. The next useful step is to compare which device combinations work."
+    }
+   ]
+  },
+  {
+   "chapter": "Isolate Faults",
+   "title": "Compare one device at a time",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "If available, test the headphones with another device that belongs to you and that you are allowed to use. Keep the first source nearby."
+    },
+    {
+     "say": "Pair them normally, without deleting anything from that second device. If the test succeeds, the headphones can pair with at least one source."
+    },
+    {
+     "say": "If they fail on both sources, check the maker's normal guidance or contact its support. The headphones may need model-specific help."
+    },
+    {
+     "say": "If they work on the second device but not the first, focus on the first device's saved entry, Bluetooth state, or management policy."
+    },
+    {
+     "say": "Do not use a stranger's device or connect to equipment you do not control. For a work computer, ask IT to run any further tests."
+    }
+   ]
+  },
+  {
+   "chapter": "Practice Cases",
+   "title": "Case one: missing from the list",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "First practice case. Your headphones are charged and switched on. They do not appear on your personal tablet's Bluetooth list."
+    },
+    {
+     "say": "A phone beside you has used the headphones before. The headphones show no clear pairing indicator, and nothing has been removed."
+    },
+    {
+     "say": "Pause and think: which two checks would you make first, and what would you avoid doing until you know more?",
+     "pause": 3
+    },
+    {
+     "say": "Start by checking whether the phone has reconnected to the headphones. If so, disconnect there temporarily and scan on the tablet again."
+    },
+    {
+     "say": "If they remain missing, follow the headphone maker's normal pairing-mode instructions. Do not guess a button hold or factory reset."
+    }
+   ]
+  },
+  {
+   "chapter": "Practice Cases",
+   "title": "Case two: visible but not connected",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Second case. The headphones appear on your personal laptop, but selecting their saved entry returns to disconnected."
+    },
+    {
+     "say": "They pair successfully with your own tablet. The laptop is managed by your employer, and its Bluetooth settings look different from home."
+    },
+    {
+     "say": "Pause and think: what does the tablet result tell you, and what is the safe next step for the laptop?",
+     "pause": 3
+    },
+    {
+     "say": "The tablet result shows the headphones can pair with at least one device. It points attention towards the laptop, not a proven hardware fault."
+    },
+    {
+     "say": "Do not bypass management or install anything. Tell IT the laptop sees the headphones but fails to connect, and that another personal device succeeds."
+    }
+   ]
+  },
+  {
+   "chapter": "Keep The Note",
+   "title": "Write down the useful facts",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Before you finish, make a short note. Include the headphone model name if it is visible, and the type of source device you tested."
+    },
+    {
+     "say": "Record the exact stage of failure: missing from the list, visible but disconnected, or connected with no sound."
+    },
+    {
+     "say": "Add what you tried, in order: charge and distance, pairing mode, other connections, one fresh pairing, and any comparison device."
+    },
+    {
+     "say": "Write down the result after each check. For example, pairing worked on a tablet, but the work laptop still refused."
+    },
+    {
+     "say": "Keep the note factual. Do not include account passwords, private audio, or personal information that support does not need."
+    }
+   ]
+  },
+  {
+   "chapter": "Keep The Note",
+   "title": "The calm order to remember",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Here is the order. Identify the failure, check charge and distance, enter pairing mode correctly, and rule out another connected device."
+    },
+    {
+     "say": "Then check Bluetooth on the source, try one normal reconnect, and remove only the matching saved pairing if you need a fresh start."
+    },
+    {
+     "say": "If it still fails, restart normally, compare with another device you control, and ask the maker or IT team for help where appropriate."
+    },
+    {
+     "say": "Read the result at each stage. Missing means discovery. Visible but disconnected means pairing. Connected with silence means check audio output next."
+    },
+    {
+     "say": "Which stage stopped your pairing, and which check gave you the clearest clue? Share that in the comments without posting private details."
+    }
+   ]
+  }
+ ],
+ "format": "wide",
+ "footer": "15-Minute Fix",
+ "by": "copilot"
+}
