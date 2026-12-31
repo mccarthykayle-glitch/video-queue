@@ -1,0 +1,98 @@
+{
+ "duty": {
+  "text": "Transfer duty is a tax paid to SARS when you buy property. It is 0% on a value up to R1,210,000. On the part from R1,210,001 to R1,663,800 it is 3%. These rates apply from 1 April 2025, with no change from 1 April 2026.",
+  "source": "SARS: transfer duty rates",
+  "url": "https://www.sars.gov.za/tax-rates/transfer-duty/",
+  "checked": "2026-12-31"
+ },
+ "costs": {
+  "text": "Some banks may finance the full purchase price. The buyer must still budget for transfer costs, bond registration costs, attorney fees and moving.",
+  "source": "Capitec: how to buy a home in South Africa",
+  "url": "https://www.capitecbank.co.za/blog/articles/buying-a-house/how-to-buy-a-home-in-south-africa/",
+  "checked": "2026-12-31"
+ },
+ "credit": {
+  "text": "Everyone in South Africa can ask a registered credit bureau for a free credit report once a year, and can dispute wrong information on it.",
+  "source": "SA Home Loans: the National Credit Act and your home loan",
+  "url": "https://www.sahomeloans.com/bond-talk/how-national-credit-act-affects-your-home-loan-south-africa",
+  "checked": "2026-12-31"
+ },
+ "newdebt": {
+  "text": "Taking on extra debt while preparing to buy can affect bond approval and can mean the bank asks for a larger deposit.",
+  "source": "EWN: first-time buyers warned about extra debt",
+  "url": "https://www.ewn.co.za/2026/11/23/first-time-buyers-warned-against-taking-on-extra-debt-when-purchasing-a-home",
+  "checked": "2026-12-31"
+ },
+ "fhf": {
+  "text": "First Home Finance, once called FLISP, is a once-off government subsidy for first-time buyers. Gross household income must be from R3,501 to R22,000 a month. Applicants must be citizens or permanent residents, over 18, must never have owned a home and must never have had a government housing subsidy. A lower income usually gets a larger subsidy. The published range is R38,911 to R169,264.",
+  "source": "Western Cape Government: First Home Finance",
+  "url": "https://www.westerncape.gov.za/service/first-home-finance",
+  "checked": "2026-12-31"
+ },
+ "fhfopen": {
+  "text": "First Home Finance does not take applications all year. It opens in windows and stops when the money is used up. It was reported closed in December 2026, so check the official NHFC website, nhfc.co.za, for the next opening.",
+  "source": "Rateweb: First Home Finance in 2026",
+  "url": "https://www.rateweb.co.za/first-home-finance-subsidy-2026/",
+  "checked": "2026-12-31"
+ },
+ "ffc": {
+  "text": "Estate agents must be registered with the Property Practitioners Regulatory Authority (PPRA) and hold a Fidelity Fund Certificate that is valid for the current year. A buyer can ask to see it, or check with the PPRA at theppra.org.za.",
+  "source": "PPRA press release, shared by STBB attorneys",
+  "url": "https://stbb.co.za/wp-content/uploads/2025/02/STBB_AAP_February2025_s3_PPRA-Press-Release_14February2025.pdf",
+  "checked": "2026-12-31"
+ },
+ "defects": {
+  "text": "An estate agent must give a buyer who wants to make an offer a copy of the seller's signed disclosure form, which lists defects the seller knows about. The form is not compulsory in a private sale without an agent.",
+  "source": "Private Property: the Property Practitioners Act",
+  "url": "https://www.privateproperty.co.za/advice/news/articles/property-practitioners-act/8312",
+  "checked": "2026-12-31"
+ },
+ "attorneys": {
+  "text": "Up to three attorneys can work on one sale. The transfer attorney is chosen by the seller and moves the home into the buyer's name. The bond attorney is chosen by the buyer's bank and registers the new bond. The cancellation attorney is chosen by the seller's bank and cancels the seller's old bond.",
+  "source": "Standard Bank: buying your first house",
+  "url": "https://www.standardbank.co.za/southafrica/personal/learn/A-guide-and-step-by-step-checklist-for-buying-your-first-house",
+  "checked": "2026-12-31"
+ },
+ "fraud": {
+  "text": "Criminals intercept emails between buyers and attorneys and change the bank details. Before paying, buyers should phone the attorney on a number they already trust and confirm the account. They can also ask their bank to verify it.",
+  "source": "Property Professional: protect your transaction from cybercrime",
+  "url": "https://propertyprofessional.co.za/2024/09/16/protect-your-property-transactions-from-cybercrime/",
+  "checked": "2026-12-31"
+ },
+ "otp": {
+  "text": "An Offer to Purchase becomes a binding contract once buyer and seller have signed it. A suspensive condition, such as bond approval by a certain date, protects a buyer whose bond is refused.",
+  "source": "Polity: before signing an offer to purchase",
+  "url": "https://www.polity.org.za/article/buying-a-property-in-south-africa-what-you-need-to-know-before-signing-an-offer-to-purchase-2026-08-24",
+  "checked": "2026-12-31"
+ },
+ "cooling": {
+  "text": "A cooling-off period of 5 days, with written notice, covers people who buy a home for R250,000 or less. It does not cover homes that cost more.",
+  "source": "Private Property: offer to purchase guide",
+  "url": "https://www.privateproperty.co.za/advice/property/articles/an-offer-to-purchase-guide-for-buyers-and-sellers/7801",
+  "checked": "2026-12-31"
+ },
+ "monthly": {
+  "text": "The bond repayment is not the whole monthly cost of a home. Owners also pay municipal rates, water and electricity, insurance and maintenance, and levies in a complex or estate.",
+  "source": "Property24: costs after you buy",
+  "url": "https://www.property24.com/articles/how-to-prepare-buyers-for-post-purchase-expenses/33044",
+  "checked": "2026-12-31"
+ },
+ "levies": {
+  "text": "In a sectional title complex, a body corporate manages the property. Owners must pay monthly levies towards costs such as cleaning, gardening, security, lift maintenance and building insurance. Special levies can be added.",
+  "source": "BusinessTech: sectional title and estates",
+  "url": "https://businesstech.co.za/news/property/836033/south-africans-warned-to-think-twice-before-buying-a-home-in-a-sectional-title-or-estate/",
+  "checked": "2026-12-31"
+ },
+ "rdp": {
+  "text": "Fully subsidised government houses, often called RDP houses, are for households that earn less than R3,500 a month and meet the other rules. People apply through their municipality or the provincial Department of Human Settlements, not through social media.",
+  "source": "Department of Human Settlements: housing scam warning",
+  "url": "https://www.gov.za/news/media-statements/human-settlements-warns-relentless-housing-scams-social-media-16-oct-2024",
+  "checked": "2026-12-31"
+ },
+ "rdpfree": {
+  "text": "The City of Cape Town says that registering on its Housing Needs Register is free, and that anyone who asks for money for it or for a government house is running a scam.",
+  "source": "City of Cape Town: you don't have to pay",
+  "url": "https://www.capetown.gov.za/Media-and-news/Housing%20Needs%20Register%20you%20don't%20have%20to%20pay",
+  "checked": "2026-12-31"
+ }
+}

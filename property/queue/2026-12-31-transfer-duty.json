@@ -1,0 +1,62 @@
+{
+ "format": "short",
+ "footer": "First Door SA",
+ "facts": [
+  "duty",
+  "costs"
+ ],
+ "youtube": {
+  "title": "Transfer duty: when you pay R0",
+  "description": "Many first homes in South Africa have no transfer duty at all. Here is where the line is.\n\nFree guide and calculator: https://mccarthykayle-glitch.github.io/video-queue/property/\n\nGeneral information, not financial or legal advice.\n\n#FirstTimeBuyer #SouthAfrica #Property\n\n© 2027 Kayle McCarthy, First Door SA. Please don't re-upload."
+ },
+ "scenes": [
+  {
+   "chapter": "Tax",
+   "title": "Is your first home tax free?",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Transfer duty is a tax you pay to {SARS|sars} when you buy a home.",
+     "show": "A tax paid to SARS"
+    }
+   ]
+  },
+  {
+   "chapter": "Tax",
+   "title": "The line is R1,210,000",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "If the home costs one million, two hundred and ten thousand rand or less, the duty is zero.",
+     "show": "Up to R1,210,000: R0"
+    },
+    {
+     "say": "Above that, you pay three percent, but only on the part over the line.",
+     "show": "Above it: 3% of the extra part"
+    },
+    {
+     "say": "So on a home of one point three million, that's two thousand seven hundred rand.",
+     "show": "R1,300,000 home: R2,700"
+    }
+   ]
+  },
+  {
+   "chapter": "Tax",
+   "title": "Duty is not the only cost",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "You still pay the attorneys, so ask for a written quote. What price are you looking at?",
+     "show": "Still budget for attorney fees"
+    }
+   ]
+  }
+ ],
+ "guide": [
+  "Transfer duty is a tax paid to SARS when property changes hands. It scares many first-time buyers, but a lot of first homes fall below the point where it starts.",
+  "If the home is worth R1,210,000 or less, the transfer duty is R0. Above that, you pay 3% on the part between R1,210,001 and R1,663,800. Higher prices have higher bands.",
+  "**Example:** on a home of R1,300,000, the part above the line is R90,000. The duty is 3% of R90,000, which is R2,700.",
+  "No transfer duty does not mean no costs. You still pay the transferring attorney, and the bond attorney if you use a home loan. Ask for both quotes in writing before you sign.",
+  "Rates can change in the national budget, so check the SARS page before you rely on these numbers."
+ ]
+}

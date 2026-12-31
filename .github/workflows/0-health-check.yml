@@ -2,7 +2,7 @@ name: 0. Health check
 # Tests the code, every queued script and the public channel feed. It posts and changes nothing.
 on:
   pull_request:
-  push: { branches: [main], paths: ["*.py", ".github/workflows/*.yml", "engagement.json"] }
+  push: { branches: [main], paths: ["*.py", ".github/workflows/*.yml", "engagement.json", "property/*.py"] }
   schedule: [{ cron: "7 4 * * *" }]   # 06:07 in South Africa, before the day's jobs
   workflow_dispatch:
 permissions: { contents: read }
@@ -20,6 +20,9 @@ jobs:
       - name: Check every queued tutorial
         if: always()
         run: python3 tutorial.py verify $(ls tutorials/queue/*.json 2>/dev/null || true)
+      - name: Check the property project
+        if: always()
+        run: python3 -m unittest property.test_tool && python3 property/tool.py verify
       - name: Read the YouTube channel
         if: always()
         run: python3 engagement.py check

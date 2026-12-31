@@ -1,0 +1,62 @@
+{
+ "format": "short",
+ "footer": "First Door SA",
+ "facts": [
+  "fhf",
+  "fhfopen"
+ ],
+ "youtube": {
+  "title": "First Home Finance: check this first",
+  "description": "There's a government subsidy for first-time buyers, but it isn't always open.\n\nFree guide and calculator: https://mccarthykayle-glitch.github.io/video-queue/property/\n\nGeneral information, not financial or legal advice.\n\n#FirstTimeBuyer #SouthAfrica #Property\n\n© 2027 Kayle McCarthy, First Door SA. Please don't re-upload."
+ },
+ "scenes": [
+  {
+   "chapter": "Subsidy",
+   "title": "Help you never pay back",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "First Home Finance is a government subsidy for first-time buyers. It used to be called flisp.",
+     "show": "Once called FLISP"
+    }
+   ]
+  },
+  {
+   "chapter": "Subsidy",
+   "title": "Who can qualify",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Your household must earn from three thousand five hundred and one rand to twenty-two thousand rand a month, before deductions.",
+     "show": "Household: R3,501 to R22,000 a month"
+    },
+    {
+     "say": "You must never have owned a home, or had a housing subsidy.",
+     "show": "First home, first subsidy"
+    }
+   ]
+  },
+  {
+   "chapter": "Subsidy",
+   "title": "It isn't open all year",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "It closes when the money runs out, and it was reported closed in December.",
+     "show": "Reported closed: December 2026"
+    },
+    {
+     "say": "Check the official {NHFC|N H F C} website before you plan around it. Would you qualify?",
+     "show": "Check nhfc.co.za"
+    }
+   ]
+  }
+ ],
+ "guide": [
+  "First Home Finance, once called FLISP, is a once-off government subsidy for first-time buyers. It is not a loan, so you don't pay it back.",
+  "**You may qualify if:** your gross household income is from R3,501 to R22,000 a month, you are over 18, you are a citizen or permanent resident, you have never owned a home, and you have never had a government housing subsidy. Other rules apply too.",
+  "The published amounts run from R38,911 to R169,264. A lower income usually gets a larger subsidy.",
+  "**Important:** it does not take applications all year. It opens in windows and stops when the money is used up. It was reported closed in December 2026. Check nhfc.co.za for the next opening, and don't sign an offer that only works if you get the subsidy.",
+  "While you wait, get your ID documents, payslips and credit report ready."
+ ]
+}

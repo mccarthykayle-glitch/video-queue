@@ -1,0 +1,60 @@
+{
+ "format": "short",
+ "footer": "First Door SA",
+ "facts": [
+  "fraud"
+ ],
+ "youtube": {
+  "title": "New bank details? Stop and phone",
+  "description": "Home buyers lose deposits to one fake email. One phone call can stop it.\n\nFree guide and calculator: https://mccarthykayle-glitch.github.io/video-queue/property/\n\nGeneral information, not financial or legal advice.\n\n#FirstTimeBuyer #SouthAfrica #Property\n\n© 2027 Kayle McCarthy, First Door SA. Please don't re-upload."
+ },
+ "scenes": [
+  {
+   "chapter": "Scams",
+   "title": "One email can take your deposit",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "An email says the attorney's bank details have changed. Stop. It may be a scam.",
+     "show": "Bank details changed? Stop"
+    }
+   ]
+  },
+  {
+   "chapter": "Scams",
+   "title": "Before you pay anyone",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Criminals get into email accounts and change the account number.",
+     "show": "The email can look perfect"
+    },
+    {
+     "say": "Phone the attorney on a number that you already trust. Never use the number in the email.",
+     "show": "1. Phone a number you trust"
+    },
+    {
+     "say": "Ask your bank to verify the account too.",
+     "show": "2. Ask your bank to verify it"
+    }
+   ]
+  },
+  {
+   "chapter": "Scams",
+   "title": "Two minutes can save your home",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Send this to somebody who is buying a home right now.",
+     "show": "Share this with a buyer"
+    }
+   ]
+  }
+ ],
+ "guide": [
+  "Criminals get into the emails between buyers, agents and attorneys. They wait until money is due. Then they send a message that looks real, with their own bank account in it.",
+  "**Before you pay:** phone the attorney or agency on a number that you already trust, read the account number back to them, and ask your bank to verify the account.",
+  "Never use the phone number in the email that gives you the bank details. That number may be fake too.",
+  "Do this for every payment, not only the first one. If you have already paid the wrong account, phone your bank's fraud line at once and report it to the police."
+ ]
+}

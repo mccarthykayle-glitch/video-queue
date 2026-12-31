@@ -8,6 +8,8 @@ Makes and sends one YouTube Short a day for [15-Minute Fix](https://fifteen-minu
 
 **Watch:** [Kayle McCarthy on YouTube](https://www.youtube.com/@kaylemccarthy9648)
 
+**Second project:** [First Door SA](property/README.md), free help for first-time home buyers in South Africa. It has its own queue, website and workflows 18 to 20.
+
 **Submit a request** (these forms only work for the owner of this repository): [Queue a video](https://github.com/mccarthykayle-glitch/video-queue/issues/new?template=queue-a-video.yml) or [Send Jarvis a request](https://github.com/mccarthykayle-glitch/video-queue/issues/new?template=ask-jarvis.yml)
 
 | When (South Africa) | What happens |

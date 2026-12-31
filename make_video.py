@@ -116,7 +116,7 @@ def recording(path):                              # Kayle's own voice: trim sile
     return a
 
 def main(src, out):
-    spec = json.load(open(src)); work = out + ".work"; os.makedirs(work, exist_ok=True)
+    spec = json.load(open(src)); globals().update(spec.get("colors", {})); work = out + ".work"; os.makedirs(work, exist_ok=True)
     os.makedirs("voice", exist_ok=True)
     tts, SR = None, 24000
     clips = []                                   # (scene, visible items, text, audio)

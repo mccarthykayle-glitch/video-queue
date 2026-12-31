@@ -1,0 +1,51 @@
+name: 19. Write a property script
+# Copilot writes one script from property/data/facts.json when fewer than ten are waiting.
+# To pause it: Actions > this workflow > ... > Disable workflow.
+on:
+  schedule: [{ cron: "47 5 * * *" }]   # 07:47 in South Africa
+  workflow_dispatch:
+permissions: {}
+concurrency: property
+jobs:
+  write:
+    # Copilot runs here. This job can read the repository but cannot change it.
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    permissions: { contents: read, copilot-requests: write }
+    outputs: { made: "${{ steps.look.outputs.made }}" }
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - run: npm install -g @github/copilot
+      - run: python3 property/tool.py write
+        env: { GITHUB_TOKEN: "${{ github.token }}" }
+      - id: look
+        run: "[ ! -f new-property.json ] || echo made=yes >> $GITHUB_OUTPUT"
+      - if: steps.look.outputs.made
+        uses: actions/upload-artifact@v4
+        with: { name: property-script, path: new-property.json, retention-days: 3 }
+  save:
+    needs: write
+    if: needs.write.outputs.made
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions: { contents: write, issues: write }
+    env: { GH_TOKEN: "${{ github.token }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { name: property-script, path: incoming }
+      - uses: ./.github/actions/video-tools
+      - run: python3 property/tool.py accept
+  report:
+    needs: [write, save]
+    if: failure()
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions: { contents: read, issues: write }
+    env: { GH_TOKEN: "${{ github.token }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 property/tool.py failed

@@ -1,0 +1,62 @@
+{
+ "format": "short",
+ "footer": "First Door SA",
+ "facts": [
+  "otp",
+  "cooling"
+ ],
+ "youtube": {
+  "title": "It says offer. It can be a contract",
+  "description": "An Offer to Purchase can bind you once both sides have signed. Read this first.\n\nFree guide and calculator: https://mccarthykayle-glitch.github.io/video-queue/property/\n\nGeneral information, not financial or legal advice.\n\n#FirstTimeBuyer #SouthAfrica #Property\n\n© 2027 Kayle McCarthy, First Door SA. Please don't re-upload."
+ },
+ "scenes": [
+  {
+   "chapter": "Contracts",
+   "title": "Offer sounds harmless. It isn't",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Once you and the seller have both signed, an Offer to Purchase is a contract.",
+     "show": "Signed by both = a contract"
+    }
+   ]
+  },
+  {
+   "chapter": "Contracts",
+   "title": "Check three things first",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Does it say that the sale depends on your bond being approved?",
+     "show": "1. Subject to bond approval?"
+    },
+    {
+     "say": "By what date?",
+     "show": "2. By what date?"
+    },
+    {
+     "say": "And is every promise the seller made written down?",
+     "show": "3. Are all promises in writing?"
+    }
+   ]
+  },
+  {
+   "chapter": "Contracts",
+   "title": "Changing your mind is hard",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "The five day cooling-off period only covers homes up to two hundred and fifty thousand rand. Would you sign on the same day?",
+     "show": "Cooling-off: up to R250,000 only"
+    }
+   ]
+  }
+ ],
+ "guide": [
+  "The name is confusing. Once you and the seller have both signed an Offer to Purchase, it is a binding contract.",
+  "**Look for the bond condition.** If you need a home loan, the offer should say that the sale depends on your bond being approved by a certain date. This is called a suspensive condition. It protects you if the bank says no.",
+  "**Get promises in writing.** If the seller says the stove stays or the roof will be fixed, it must be in the document.",
+  "**Cooling-off is limited.** People who buy a home for R250,000 or less can cancel in writing within 5 days. Most sales cost more than that, so the rule won't help.",
+  "Don't let anyone rush you. Take the document home, and ask an attorney about anything that you don't understand."
+ ]
+}
