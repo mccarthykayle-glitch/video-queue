@@ -1,0 +1,60 @@
+{
+ "format": "short",
+ "youtube": {
+  "title": "Slow browser? Try tabs and extensions",
+  "description": "A slow browser is often a resource problem, not a broken computer. Start with tabs and extensions, then practise the same safe checks.\n\nPractise with a timed drill: https://fifteen-minute-fix.lovable.app\n\n#Browser #Extensions #ITSupport\n\n© 2027 Kayle McCarthy, 15-Minute Fix. Please don't re-upload."
+ },
+ "skool": {
+  "title": "Browser running slowly",
+  "post": "Why might a browser run slowly when several tabs and extensions are open?"
+ },
+ "scenes": [
+  {
+   "chapter": "Quick checks",
+   "title": "Reduce the load",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Browser dragging? A lot of open tabs can use memory and slow every page.",
+     "show": "Too many tabs use memory"
+    },
+    {
+     "say": "Close tabs you no longer need. Keep the page you are checking open.",
+     "show": "Close unused tabs"
+    }
+   ]
+  },
+  {
+   "chapter": "Test extensions",
+   "title": "Extension check",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Extensions can also use processing power. Turn one off temporarily in the browser's extension area.",
+     "show": "Disable one extension"
+    },
+    {
+     "say": "Reload the page and test it again. If speed improves, leave that extension off or remove it.",
+     "show": "Reload. Test the difference"
+    }
+   ]
+  },
+  {
+   "chapter": "Keep it simple",
+   "title": "Close and reopen",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Next, close the browser completely and reopen it. This clears temporary work that may be slowing it down.",
+     "show": "Restart the browser"
+    },
+    {
+     "say": "Which change made the biggest difference: fewer tabs or fewer extensions?",
+     "show": "Check tabs and extensions"
+    }
+   ]
+  }
+ ],
+ "footer": "15-Minute Fix",
+ "by": "copilot"
+}

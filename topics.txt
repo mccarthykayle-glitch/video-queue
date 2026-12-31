@@ -1,4 +1,3 @@
-Browser running slowly: tabs and extensions
 A website looks broken: try a private window
 Email stuck in the outbox
 Finding a file you saved but can't see
