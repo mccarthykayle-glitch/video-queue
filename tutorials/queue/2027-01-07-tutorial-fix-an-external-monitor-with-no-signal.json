@@ -1,0 +1,546 @@
+{
+ "youtube": {
+  "title": "Fix an External Monitor with No Signal",
+  "description": "Learn a calm, safe way to find why an external monitor is showing no signal. You will test the cable, input, ports and display settings one step at a time.\n\n{chapters}\n\nPractise with a timed drill: https://fifteen-minute-fix.lovable.app\n\n#ITSupport #Monitor #Troubleshooting\n\n© 2027 Kayle McCarthy, 15-Minute Fix. Please don't re-upload."
+ },
+ "skool": {
+  "title": "No signal? Build the right test order",
+  "post": "A monitor has power, but the screen says no signal. You do not know which cable or setting is wrong. What result would you check first, and why?"
+ },
+ "scenes": [
+  {
+   "chapter": "The problem",
+   "title": "A screen with no picture",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "An external monitor says no signal, or it remains blank, even though it has power.",
+     "show": "No signal or blank screen"
+    },
+    {
+     "say": "This is a common connection problem. It can look serious when the answer is often simple.",
+     "show": "Connection problem"
+    },
+    {
+     "say": "Your job is not to guess and change several things together.",
+     "show": "Test one change at a time"
+    },
+    {
+     "say": "Your job is to find the first broken link in the path.",
+     "show": "Find the first broken link"
+    },
+    {
+     "say": "Start with safe checks. Leave the monitor and computer powered down until a step tells you to turn them on.",
+     "show": "Safe checks first"
+    }
+   ]
+  },
+  {
+   "chapter": "The problem",
+   "title": "What you will learn",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "By the end, you will be able to explain why a monitor has no picture.",
+     "show": "Explain the missing picture"
+    },
+    {
+     "say": "You will know how to test its power, cable, input and computer connection.",
+     "show": "Test the basic parts"
+    },
+    {
+     "say": "You will learn to read each result without jumping to the next unrelated setting.",
+     "show": "Read one result at a time"
+    },
+    {
+     "say": "You will also know when to stop and ask the IT team.",
+     "show": "Know when to escalate"
+    },
+    {
+     "say": "On a work computer, do not change managed settings or install drivers without permission.",
+     "show": "Work PC: involve IT"
+    }
+   ]
+  },
+  {
+   "chapter": "How it works",
+   "title": "The signal has one route",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "The computer creates a picture. That picture travels through a display cable.",
+     "show": "Computer creates picture"
+    },
+    {
+     "say": "The cable reaches a video port on the monitor. The port sends the picture to the panel.",
+     "show": "Cable reaches monitor"
+    },
+    {
+     "say": "The monitor must receive power and be set to the correct input.",
+     "show": "Power plus correct input"
+    },
+    {
+     "say": "If the cable is loose or the wrong input is selected, the panel cannot display the picture.",
+     "show": "One weak link stops the route"
+    },
+    {
+     "say": "A good route has power, a fitted cable, the right input and an active computer output.",
+     "show": "Four parts must work"
+    },
+    {
+     "say": "The checks below follow that route from the screen back to the computer.",
+     "show": "Screen to computer"
+    }
+   ]
+  },
+  {
+   "chapter": "How it works",
+   "title": "Know the most common results",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "No signal usually means the monitor is on, but it is not receiving a recognised picture.",
+     "show": "No signal means no picture"
+    },
+    {
+     "say": "A blank screen could mean power, input, cable or computer display output.",
+     "show": "Blank screen: several causes"
+    },
+    {
+     "say": "A cable with moving or flashing pixels is likely receiving some signal.",
+     "show": "Flicker can mean a link"
+    },
+    {
+     "say": "The monitor brand can control the exact words on screen. The general meaning is similar.",
+     "show": "Words vary; meaning does not"
+    },
+    {
+     "say": "Do not use a red or black mark in the cable as proof of a fault.",
+     "show": "Inspect fit, not colour"
+    }
+   ]
+  },
+  {
+   "chapter": "Basic checks",
+   "title": "Check the monitor itself",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Look for the monitor power button. Confirm that its status light is on.",
+     "show": "Monitor light is on"
+    },
+    {
+     "say": "If the light is off, check that the monitor power lead is seated securely.",
+     "show": "Check monitor power lead"
+    },
+    {
+     "say": "Check the wall socket only from the outside. If it is hot or damaged, do not touch it.",
+     "show": "Damaged socket: stop"
+    },
+    {
+     "say": "Use the known wall switch to turn power off and on again. Do not open the monitor.",
+     "show": "Do not open the monitor"
+    },
+    {
+     "say": "If the monitor remains off, contact the IT team or building support instead of testing inside it.",
+     "show": "No power: stop and escalate"
+    }
+   ]
+  },
+  {
+   "chapter": "Basic checks",
+   "title": "Match the screen to the cable",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Use the monitor's input or source button. This is a button on the monitor casing.",
+     "show": "Use monitor input button"
+    },
+    {
+     "say": "Choose the type written beside the cable end, such as HDMI or DisplayPort.",
+     "show": "Select HDMI or DisplayPort"
+    },
+    {
+     "say": "Wait a few seconds after each choice. The monitor may take time to search.",
+     "show": "Pause after choosing input"
+    },
+    {
+     "say": "If the picture appears, keep the chosen input and stop the no-signal test.",
+     "show": "Picture means input was wrong"
+    },
+    {
+     "say": "If it still says no signal, do not change inputs again until the cable is checked.",
+     "show": "Next, check the cable"
+    }
+   ]
+  },
+  {
+   "chapter": "Basic checks",
+   "title": "Inspect the visible route",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Follow the cable from the monitor to the computer. Find both ends.",
+     "show": "Follow cable end to end"
+    },
+    {
+     "say": "Disconnect and reconnect each end only if the cable is easy to reach.",
+     "show": "Check both fittings"
+    },
+    {
+     "say": "The connector should enter smoothly and sit firmly. Do not force a different shape.",
+     "show": "Firm fit, no force"
+    },
+    {
+     "say": "Look for a pinched area or an exposed wire. If found, stop using that cable.",
+     "show": "Damage means stop"
+    },
+    {
+     "say": "If it is safe, try a cable you know works. Use the same type at both ends.",
+     "show": "Try a known-good cable"
+    }
+   ]
+  },
+  {
+   "chapter": "Basic checks",
+   "title": "Read the cable result",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "No change after a known-good cable is useful. It weakens the cable and fitting theory.",
+     "show": "Cable is unlikely"
+    },
+    {
+     "say": "The picture returns only with the known-good cable. The old cable was the likely fault.",
+     "show": "Old cable failed"
+    },
+    {
+     "say": "Keep the good cable installed. Mark or set aside the faulty cable and report it.",
+     "show": "Replace the faulty cable"
+    },
+    {
+     "say": "Do not splice, tape or open a damaged cable. Its replacement is safer.",
+     "show": "Use a replacement cable"
+    },
+    {
+     "say": "If no spare cable is allowed on a work PC, stop and give the result to IT.",
+     "show": "Work cable: ask IT"
+    }
+   ]
+  },
+  {
+   "chapter": "Test the route",
+   "title": "Test another computer connection",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "A cable can fit, but the port at either end may be inactive or damaged.",
+     "show": "Check both video ports"
+    },
+    {
+     "say": "If the computer has a second matching video port, try it with the monitor.",
+     "show": "Try a second matching port"
+    },
+    {
+     "say": "Keep the same monitor input and cable. This isolates the computer port.",
+     "show": "Change only the port"
+    },
+    {
+     "say": "A dock or adapter can add another possible link. Test it only after the direct route.",
+     "show": "Direct cable first"
+    },
+    {
+     "say": "Do not force a thin adapter into a port. If it fights you, stop.",
+     "show": "No force, no damage"
+    }
+   ]
+  },
+  {
+   "chapter": "Test the route",
+   "title": "Read the port result",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "A picture through the second port suggests the original port or its connection has a problem.",
+     "show": "Second port worked"
+    },
+    {
+     "say": "The picture also works if the cable is moved to the laptop without a dock.",
+     "show": "Dock or cable route changed"
+    },
+    {
+     "say": "If the picture disappears when you use the dock, test the dock lead and ports next.",
+     "show": "Dock route now in doubt"
+    },
+    {
+     "say": "Do not push harder on loose ports or add several adapters to make them fit.",
+     "show": "Stop if the fit is wrong"
+    },
+    {
+     "say": "On managed equipment, leave port and dock faults for IT to inspect.",
+     "show": "Managed equipment: IT"
+    }
+   ]
+  },
+  {
+   "chapter": "Test the route",
+   "title": "Ask it to output a picture",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "A signal may exist, but the computer may be configured to use only its own screen.",
+     "show": "Computer may use its screen"
+    },
+    {
+     "say": "Use the standard operating system shortcut for switching display modes.",
+     "show": "Open display mode control"
+    },
+    {
+     "say": "Choose duplicate or extend, rather than a setting that hides all other screens.",
+     "show": "Choose duplicate or extend"
+    },
+    {
+     "say": "On an owned computer, open display settings and confirm that a second monitor is detected.",
+     "show": "Check detected displays"
+    },
+    {
+     "say": "If you do not see a second monitor, reconnect the cable and repeat that check.",
+     "show": "Reconnect, then detect"
+    }
+   ]
+  },
+  {
+   "chapter": "Test the route",
+   "title": "Try the safe restart check",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "A restart can clear a temporary display state. Save open work before doing it.",
+     "show": "Save work before restart"
+    },
+    {
+     "say": "Use the normal restart command. It does not reset user files or your applications.",
+     "show": "Use normal restart"
+    },
+    {
+     "say": "Keep the cable fitted and the monitor input selected while it starts.",
+     "show": "Keep cable and input ready"
+    },
+    {
+     "say": "If the picture appears before sign-in, the computer likely had a temporary display problem.",
+     "show": "Picture at start-up"
+    },
+    {
+     "say": "If it never appears, continue to the easiest remaining hardware checks, not random settings.",
+     "show": "No picture: continue orderly"
+    },
+    {
+     "say": "On a work PC, ask IT if restarting is not part of your approved practice.",
+     "show": "Follow work policy"
+    }
+   ]
+  },
+  {
+   "chapter": "Test the route",
+   "title": "Look for a monitor menu clue",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Open the monitor menu with the menu button. Keep its brightness and picture modes unchanged.",
+     "show": "Open monitor menu only"
+    },
+    {
+     "say": "A menu appearing proves the monitor panel can light and its controls work.",
+     "show": "Panel and controls respond"
+    },
+    {
+     "say": "The menu does not prove that a video cable is sending a valid picture.",
+     "show": "Menu proves only local parts"
+    },
+    {
+     "say": "Look only for the selected input. It may show HDMI, DisplayPort or another name.",
+     "show": "Check selected input"
+    },
+    {
+     "say": "Close the menu and wait for a result from the same input for a few seconds.",
+     "show": "Close menu and wait"
+    }
+   ]
+  },
+  {
+   "chapter": "Evidence",
+   "title": "Separate cable, port and computer",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "If one cable and one port work with a different monitor, the problem is less likely to be the cable.",
+     "show": "Test parts by combination"
+    },
+    {
+     "say": "If the same monitor works with a different computer, the monitor is unlikely to be the fault.",
+     "show": "Monitor works elsewhere"
+    },
+    {
+     "say": "If a monitor does not work with two computers and two known-good cables, stop changing settings.",
+     "show": "Stop random changes"
+    },
+    {
+     "say": "Record the monitor model, cable type and the exact symptom. Avoid private screen contents.",
+     "show": "Write the exact symptom"
+    },
+    {
+     "say": "That evidence helps IT test a hardware fault or replace a part.",
+     "show": "Evidence helps IT"
+    }
+   ]
+  },
+  {
+   "chapter": "Practice",
+   "title": "The wrong input is selected",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Case one: the monitor says no signal. The cable is HDMI and firmly fitted.",
+     "show": "Case: HDMI cable fitted"
+    },
+    {
+     "say": "The monitor has two inputs, but it is currently showing the wrong one.",
+     "pause": 3,
+     "show": "Pause: which check is first"
+    },
+    {
+     "say": "The correct answer is to use the input button and select HDMI.",
+     "show": "Answer: select HDMI"
+    },
+    {
+     "say": "If the picture appears, the cable and monitor panel have passed the useful test.",
+     "show": "Result: wrong input"
+    },
+    {
+     "say": "Do not replace the cable or restart the computer yet. The first test is complete.",
+     "show": "Stop after solved"
+    }
+   ]
+  },
+  {
+   "chapter": "Practice",
+   "title": "The cable is suspect",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Case two: the input is correct and both ends are firmly fitted.",
+     "show": "Case: input and fit correct"
+    },
+    {
+     "say": "The monitor still says no signal. A second matching port has not changed the result.",
+     "pause": 3,
+     "show": "Pause: try cable or computer"
+    },
+    {
+     "say": "The next useful test is a known-good cable of the same type.",
+     "show": "Answer: known-good cable"
+    },
+    {
+     "say": "If the picture returns, set aside the old cable and replace it if that is allowed.",
+     "show": "Result: cable fault"
+    },
+    {
+     "say": "If it stays blank, leave the cable fitted and report the no-picture result to IT.",
+     "show": "Result: test computer next"
+    }
+   ]
+  },
+  {
+   "chapter": "Write this down",
+   "title": "A four-line monitor note",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Write down one line for the exact message or blank state.",
+     "show": "1. Exact monitor message"
+    },
+    {
+     "say": "Write one line for the cable type and whether its ends sit firmly.",
+     "show": "2. Cable type and fit"
+    },
+    {
+     "say": "Write one line for the selected input and whether it appears in the monitor menu.",
+     "show": "3. Selected input"
+    },
+    {
+     "say": "Write one line for the last successful change, such as another input or cable.",
+     "show": "4. Last successful change"
+    },
+    {
+     "say": "Also note whether this is a personal or managed work device.",
+     "show": "Personal or work device"
+    },
+    {
+     "say": "Keep this note with the support ticket, but remove any personal screen details.",
+     "show": "Private details stay private"
+    }
+   ]
+  },
+  {
+   "chapter": "Recap",
+   "title": "Follow the order again",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "A no-signal problem starts with power and the monitor's selected input.",
+     "show": "Power, then input"
+    },
+    {
+     "say": "Next check the cable's fit and damage, then test a known-good cable.",
+     "show": "Cable fit and replacement"
+    },
+    {
+     "say": "Then test another port, and check the computer's display mode.",
+     "show": "Port, then display mode"
+    },
+    {
+     "say": "Read each result before changing anything else. That creates evidence.",
+     "show": "Change, read, record"
+    },
+    {
+     "say": "Only a reasonable, undoable test belongs in this order.",
+     "show": "Safe tests only"
+    }
+   ]
+  },
+  {
+   "chapter": "Final check",
+   "title": "Know when to stop",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Stop if a plug does not fit, a lead is damaged, or a socket looks unsafe.",
+     "show": "Stop for damage or force"
+    },
+    {
+     "say": "Stop if repeated checks leave no picture and you cannot identify the faulty part.",
+     "show": "Stop after basic checks"
+    },
+    {
+     "say": "For a work laptop or monitor, let IT test ports, docks, drivers and managed settings.",
+     "show": "Work equipment: contact IT"
+    },
+    {
+     "say": "A clear ticket is not a blame. It gives the next person useful facts.",
+     "show": "Facts make the next test faster"
+    },
+    {
+     "say": "Recap it simply: power, input, cable, port and computer.",
+     "show": "The five-part route"
+    },
+    {
+     "say": "Which check in this order would you try first for a monitor that says no signal?",
+     "show": "Comment with your first check"
+    }
+   ]
+  }
+ ],
+ "format": "wide",
+ "footer": "15-Minute Fix",
+ "by": "copilot"
+}
