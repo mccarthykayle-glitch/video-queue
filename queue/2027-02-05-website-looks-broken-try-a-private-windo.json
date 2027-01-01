@@ -1,0 +1,68 @@
+{
+ "format": "short",
+ "youtube": {
+  "title": "Website looks broken? Try a private window",
+  "description": "A private window gives you a cleaner browser test. It can reveal whether saved data or extensions are part of the problem.\n\nPractise with a timed drill: https://fifteen-minute-fix.lovable.app\n\n#ITSupport #Browser #Troubleshooting\n\n© 2027 Kayle McCarthy, 15-Minute Fix. Please don't re-upload."
+ },
+ "skool": {
+  "title": "Test a broken website",
+  "post": "A website is broken in your usual browser window. Would you open a private window, and what would you compare?"
+ },
+ "scenes": [
+  {
+   "chapter": "Start safely",
+   "title": "Test with a private window",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Is a website showing badly or not loading? Open a private window and try the same address.",
+     "show": "Open a private window"
+    },
+    {
+     "say": "Private windows start with no stored sign-in or site data, so they give you a cleaner test.",
+     "show": "Try the same address"
+    },
+    {
+     "say": "If the page works, saved browser data or an extension may be involved.",
+     "show": "Compare the private result"
+    }
+   ]
+  },
+  {
+   "chapter": "Try the normal window",
+   "title": "Check browser changes",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "In the normal window, disable extensions one at a time.",
+     "show": "Disable extensions one at a time"
+    },
+    {
+     "say": "You can also clear the stored data only for that site.",
+     "show": "Clear data for that site"
+    },
+    {
+     "say": "If it still fails, try another browser. On a work computer, contact the IT team.",
+     "show": "Still broken? Contact IT"
+    }
+   ]
+  },
+  {
+   "chapter": "One takeaway",
+   "title": "Private results guide the fix",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "A working private window points towards browser data or extensions, not the website alone.",
+     "show": "Private window works"
+    },
+    {
+     "say": "What did you find: working or still broken?",
+     "show": "What does the result show?"
+    }
+   ]
+  }
+ ],
+ "footer": "15-Minute Fix",
+ "by": "copilot"
+}
