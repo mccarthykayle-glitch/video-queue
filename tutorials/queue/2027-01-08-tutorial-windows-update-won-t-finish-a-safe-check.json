@@ -1,0 +1,453 @@
+{
+ "youtube": {
+  "title": "Windows update won't finish? A safe check order",
+  "description": "Learn a calm, step-by-step way to work through a Windows update that will not finish. You will also learn which results are normal, which actions are safe, and when to stop and ask IT.\n\n{chapters}\n\nPractise with a timed drill: https://fifteen-minute-fix.lovable.app\n\n#ITSupport #Windows #Troubleshooting\n\n© 2027 Kayle McCarthy, 15-Minute Fix. Please don't re-upload."
+ },
+ "skool": {
+  "title": "Windows update won't finish",
+  "post": "An update is downloading again, but it stops at the same percentage after a restart. What is your first safe check?"
+ },
+ "scenes": [
+  {
+   "chapter": "Update problem",
+   "title": "The update does not finish",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Windows update is reported as pending, stuck, failed, or partly installed.",
+     "show": "Update not finishing"
+    },
+    {
+     "say": "The screen may show a percentage that stays unchanged. It may restart once and return to the same message.",
+     "show": "Same message after restart"
+    },
+    {
+     "say": "Your goal is not to force the update through. Your goal is to find whether the device is waiting, blocked, or simply unable to start.",
+     "show": "Find what is blocked"
+    },
+    {
+     "say": "This matters because updates can take time, and interrupting a download is usually harmless, while interrupting an installed update is different."
+    }
+   ]
+  },
+  {
+   "chapter": "Update problem",
+   "title": "What you will learn",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "By the end, you will know how a basic update check works and how to move through it from easiest to hardest.",
+     "show": "Check from easy to hard"
+    },
+    {
+     "say": "You will learn to recognise a waiting download, a restart that has not happened, a failed installation, and a possible storage problem.",
+     "show": "Recognise the result"
+    },
+    {
+     "say": "You will also know what not to do, and when a work or managed computer needs the IT team.",
+     "show": "Know when to stop"
+    },
+    {
+     "say": "Keep this lesson for the problem itself, not for a particular screen or update name."
+    }
+   ]
+  },
+  {
+   "chapter": "Update basics",
+   "title": "Four stages, then restart",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "An update usually starts as a check for available updates. The computer then downloads the needed files.",
+     "show": "Check, then download"
+    },
+    {
+     "say": "Next, Windows prepares and installs those files. Preparation can include checks, temporary files, and a request to restart.",
+     "show": "Prepare, then install"
+    },
+    {
+     "say": "A restart can apply changes that the open desktop cannot replace. The same update page can appear while this is still happening.",
+     "show": "Restart applies changes"
+    },
+    {
+     "say": "The percentage is a progress marker, not always a precise measure of the remaining time.",
+     "show": "Percentage is a guide"
+    },
+    {
+     "say": "Do not use a work computer for unsupported removal or repair steps. Sign-off from the IT team may be required."
+    }
+   ]
+  },
+  {
+   "chapter": "Update basics",
+   "title": "Protect the device first",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Make sure the device is on mains power and has good ventilation. If it feels hot or smells unusual, switch it off at the wall if that is safely possible.",
+     "show": "Power, cooling, stop signs"
+    },
+    {
+     "say": "Save your work and close ordinary apps. Do not switch off an update while installation is actively restarting.",
+     "show": "Save work, close apps"
+    },
+    {
+     "say": "If the screen has gone black, wait a short time before trying anything. A restart stage can be quiet while it works.",
+     "show": "Wait for a restart stage"
+    },
+    {
+     "say": "Never open the case, remove components, clear system folders, or delete Windows update files by hand.",
+     "show": "No device opening or deletion"
+    },
+    {
+     "say": "For a managed work device, stop before changing policies or system settings and contact IT."
+    }
+   ]
+  },
+  {
+   "chapter": "Safe checks",
+   "title": "Check status and patience",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "First, return to the update status and read the exact message. Note the current percentage, the word beside it, and whether it has a retry option.",
+     "show": "Read the exact status"
+    },
+    {
+     "say": "Then leave the screen open for another interval. Downloads and preparation can be much slower on busy or weak connections.",
+     "show": "Allow a reasonable wait"
+    },
+    {
+     "say": "If the display says downloading, look for any progress change after several minutes. Steady progress is evidence that work is continuing.",
+     "show": "Look for progress change"
+    },
+    {
+     "say": "If the display says installing or preparing, do not repeatedly press restart. Wait for the computer to finish the stage it has clearly started."
+    },
+    {
+     "say": "A change in text or percentage is a useful clue. A completely frozen screen is a reason to continue later checks."
+    }
+   ]
+  },
+  {
+   "chapter": "Safe checks",
+   "title": "Check power and connection",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Next, confirm that the device is plugged in and using a stable internet connection. Start with the simplest display or status indicator available.",
+     "show": "Power and internet"
+    },
+    {
+     "say": "Open a trusted, familiar website. This proves only that the network and browser can reach a page, not that every update service is available.",
+     "show": "Try a familiar website"
+    },
+    {
+     "say": "If that page fails, the update may be waiting on internet access. Use the ordinary network connection controls and ask IT if the device is managed.",
+     "show": "No network: fix connection"
+    },
+    {
+     "say": "If a website opens but the update reports no progress, keep the internet test separate. It does not prove that the update download is working."
+    }
+   ]
+  },
+  {
+   "chapter": "Safe checks",
+   "title": "Look for free space",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Now check available storage in the device's ordinary storage view. Updates need temporary room and final room, even after downloads finish.",
+     "show": "Check free storage"
+    },
+    {
+     "say": "A warning near full or almost full is a strong clue that an update cannot prepare. Low storage can cause repeated failure.",
+     "show": "Low storage blocks updates"
+    },
+    {
+     "say": "Do not delete system folders or the Windows directory. Remove only your own large files if you are sure about their importance.",
+     "show": "Remove only your own files"
+    },
+    {
+     "say": "Moving copies to a backup can be safer than deleting originals. You can also postpone copying until you have enough known free space."
+    },
+    {
+     "say": "If you are unsure, stop and ask someone to check. A work computer may require IT-managed storage tools."
+    }
+   ]
+  },
+  {
+   "chapter": "Reading results",
+   "title": "Read the restart correctly",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "If the update page says restart required or ready to install, save work and restart normally.",
+     "show": "Save, then restart normally"
+    },
+    {
+     "say": "Allow the restart to complete. Do not unplug a laptop unless the battery is near empty or an IT policy tells you to do so.",
+     "show": "Allow restart to finish"
+    },
+    {
+     "say": "After the desktop returns, check the update status once. It may show installed, pending, or a recorded failure.",
+     "show": "Check status after restart"
+    },
+    {
+     "say": "A required restart may be the whole problem. A failure message after restart is a new clue, not proof that the restart caused the failure."
+    }
+   ]
+  },
+  {
+   "chapter": "Reading results",
+   "title": "Read a failed update",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Open the update history or failure details, if the ordinary interface offers them. Look for a short code or update name.",
+     "show": "Read the update history"
+    },
+    {
+     "say": "A code is a reference to a result. Do not guess a meaning from a single number, and do not search a code with a private serial number attached.",
+     "show": "Record code and update name"
+    },
+    {
+     "say": "Compare the failed update name with the available update. Match the date and name before changing anything.",
+     "show": "Match the same update"
+    },
+    {
+     "say": "If the details name a missing storage, connection, or restart requirement, use that clue first. It narrows the check."
+    },
+    {
+     "say": "If the update is clearly a work policy failure, take the code to IT rather than changing system rules."
+    }
+   ]
+  },
+  {
+   "chapter": "Reading results",
+   "title": "Make one controlled retry",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "After you have checked power, network, storage, and restart needs, use the retry or check button once.",
+     "show": "One controlled retry"
+    },
+    {
+     "say": "Leave the screen open and watch for the result. A retry that immediately repeats the same failure is evidence that another check is needed.",
+     "show": "Watch one retry"
+    },
+    {
+     "say": "Do not press retry every few seconds. Repeated requests may create extra downloads or make progress harder to judge.",
+     "show": "No rapid retries"
+    },
+    {
+     "say": "If retry begins downloading, follow the progress after a short interval. If it stops at the same point twice, prepare to stop."
+    },
+    {
+     "say": "For a personal device, an available reset option can be later support advice. It is not a first check."
+    }
+   ]
+  },
+  {
+   "chapter": "Support checks",
+   "title": "Look for repeated failures",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "A repeat failure means the device is failing the update at a consistent stage. Look for a pattern between attempts.",
+     "show": "Repeated failure is a pattern"
+    },
+    {
+     "say": "Ask whether all updates fail or only one update. One item failing may be different from the whole update service failing.",
+     "show": "One item or all items"
+    },
+    {
+     "say": "Ask whether the failure happens before or after restart. A download failure and an installation failure need different follow-up.",
+     "show": "Before or after restart"
+    },
+    {
+     "say": "Record the update name, result, and whether it changed. A clear note is more useful than a screenshot with no context."
+    },
+    {
+     "say": "Do not try several alternative system repair tools at once. One wrong deep change can create more problems."
+    }
+   ]
+  },
+  {
+   "chapter": "Support checks",
+   "title": "Know when to stop",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Stop if the device is powered by damaged equipment, if it feels hot, or if the update threatens a drive with active errors.",
+     "show": "Stop for damage or heat"
+    },
+    {
+     "say": "Stop if the company owns or manages the computer. IT may control updates, security, and restart times.",
+     "show": "Stop on a managed device"
+    },
+    {
+     "say": "Stop if you are asked to disable security controls, enter bypass commands, change system services, or delete update folders.",
+     "show": "No bypass or deep deletion"
+    },
+    {
+     "say": "You can still collect harmless facts: device model, update name, failure code, free storage, and network status."
+    },
+    {
+     "say": "A safe stop prevents a small problem becoming data loss or an unsupported configuration."
+    }
+   ]
+  },
+  {
+   "chapter": "Download practice",
+   "title": "Case: slow download",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Practice case one. The status says downloading, but the percentage has not moved for about ten minutes.",
+     "show": "Downloading, no change"
+    },
+    {
+     "say": "A familiar website also opens slowly. The laptop is on mains power and the available storage is above the update warning."
+    },
+    {
+     "say": "Pause and choose the first result. Is this a clear update failure, or a clue that the connection is weak?",
+     "pause": 3,
+     "show": "Think: what to check first"
+    },
+    {
+     "say": "The best first conclusion is that the connection is the leading clue. Test the connection carefully and do not repeatedly restart."
+    },
+    {
+     "say": "Only move to another update check after the network is stable or IT confirms that the network is outside the problem."
+    }
+   ]
+  },
+  {
+   "chapter": "Download practice",
+   "title": "What the result means",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "A slow site and no update progress support a network explanation. They do not prove a network problem, but they keep it in the lead.",
+     "show": "Network is the leading clue"
+    },
+    {
+     "say": "A website that loads normally does not make the update download healthy. The update service may be busy or unavailable.",
+     "show": "Separate browser and update"
+    },
+    {
+     "say": "A battery nearing empty can interrupt a restart stage, so mains power is important.",
+     "show": "Use stable power"
+    },
+    {
+     "say": "If the update later changes from downloading to installing, allow it to continue. That is a different stage."
+    }
+   ]
+  },
+  {
+   "chapter": "Restart practice",
+   "title": "Case: restart then fail",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Practice case two. You restart normally. The update reaches a restart stage, then returns with a failure code.",
+     "show": "Restart, then failure"
+    },
+    {
+     "say": "Storage is healthy, the internet loads normally, and the same update failed during one previous attempt.",
+     "show": "Storage and network are healthy"
+    },
+    {
+     "say": "Pause and decide: what should you record before making another retry?",
+     "pause": 3,
+     "show": "Think: record before retry"
+    },
+    {
+     "say": "Record the update name, failure code, and stage. Then use one controlled retry if the ordinary update page offers it.",
+     "show": "Record name, code, stage"
+    },
+    {
+     "say": "If the exact same result returns, stop deep troubleshooting and ask the IT team or support for the device."
+    }
+   ]
+  },
+  {
+   "chapter": "Restart practice",
+   "title": "Compare the two cases",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "The first case starts with no download progress and weak browsing. It points towards network and waiting time.",
+     "show": "Case one: network or wait"
+    },
+    {
+     "say": "The second case reaches installation and repeats after restart. It points towards a specific update or installation failure.",
+     "show": "Case two: installation"
+    },
+    {
+     "say": "The results do not mean the same thing. A change in stage changes the next safe check.",
+     "show": "Stage changes the check"
+    },
+    {
+     "say": "Both cases benefit from a record of what happened. Notes stop you from repeating guesswork."
+    }
+   ]
+  },
+  {
+   "chapter": "Final recap",
+   "title": "A six-line update note",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Write down six facts. First, what the status says. Second, whether it changes.",
+     "show": "1 Status  2 Does it change"
+    },
+    {
+     "say": "Third, whether mains power is stable. Fourth, whether a trusted website loads.",
+     "show": "3 Power  4 Website"
+    },
+    {
+     "say": "Fifth, how much usable storage remains. Sixth, whether a restart or repeated retry changed the result.",
+     "show": "5 Storage  6 Restart result"
+    },
+    {
+     "say": "Keep update names and failure codes in plain text. Do not include account details or private device numbers.",
+     "show": "Save only useful facts"
+    },
+    {
+     "say": "This note gives IT or support a useful starting point and helps you avoid the same checks twice."
+    }
+   ]
+  },
+  {
+   "chapter": "Final recap",
+   "title": "One order that stays safe",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Recap: recognise the stage, protect the device, and read the exact status.",
+     "show": "1 Recognise  2 Protect"
+    },
+    {
+     "say": "Then check power and internet, free storage, restart needs, and one controlled retry.",
+     "show": "3 Network  4 Storage  5 Retry"
+    },
+    {
+     "say": "Read each change as a stage result. Progress means continue watching, repeat failure means stop and support.",
+     "show": "Progress or repeat failure"
+    },
+    {
+     "say": "Use the six-line note and keep work computers with the IT team.",
+     "show": "Note facts, involve IT"
+    },
+    {
+     "say": "What was the exact status on the first attempt: downloading, preparing, restarting, or failed?"
+    }
+   ]
+  }
+ ],
+ "format": "wide",
+ "footer": "15-Minute Fix",
+ "by": "copilot"
+}
