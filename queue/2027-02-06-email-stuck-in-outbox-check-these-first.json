@@ -1,0 +1,82 @@
+{
+ "format": "short",
+ "youtube": {
+  "title": "Email stuck in Outbox? Check these first",
+  "description": "Check the connection and the email itself before sending again. At work, let IT handle sign-in or server settings.\n\nPractise with a timed drill: https://fifteen-minute-fix.lovable.app\n\n#Email #ITSupport #Outbox\n\n© 2027 Kayle McCarthy, 15-Minute Fix. Please don't re-upload."
+ },
+ "skool": {
+  "title": "Clear the stuck email",
+  "post": "An email remains in the Outbox. What connection and email checks would you make before sending it again?"
+ },
+ "scenes": [
+  {
+   "chapter": "Stuck",
+   "title": "It has not been sent",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Email stuck in the Outbox? It has not been delivered.",
+     "show": "Stuck = not delivered"
+    }
+   ]
+  },
+  {
+   "chapter": "Check",
+   "title": "Check the connection",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "First, confirm that your device has internet access.",
+     "show": "Check internet first"
+    },
+    {
+     "say": "If a call or website also fails, reconnect or wait for the network.",
+     "show": "Website or call failing?"
+    }
+   ]
+  },
+  {
+   "chapter": "Review",
+   "title": "Check the email",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Next, open the stuck email. Check that the address and attachment are correct.",
+     "show": "Address and attachment"
+    },
+    {
+     "say": "Look for a sign-in or server message.",
+     "show": "Sign-in or server message"
+    },
+    {
+     "say": "For a very large attachment, remove it and share a link instead.",
+     "show": "Large file? Share a link"
+    }
+   ]
+  },
+  {
+   "chapter": "Safe",
+   "title": "Then send once",
+   "kind": "points",
+   "beats": [
+    {
+     "say": "Do not repeatedly press Send; that can create duplicates.",
+     "show": "Avoid repeated sends"
+    },
+    {
+     "say": "At work, leave password and server settings to IT.",
+     "show": "Work email? Ask IT"
+    },
+    {
+     "say": "The fix is to clear the real problem, then send once.",
+     "show": "Fix it, then send once"
+    },
+    {
+     "say": "Did you see an attachment warning or an offline message?"
+    }
+   ]
+  }
+ ],
+ "footer": "15-Minute Fix",
+ "by": "copilot"
+}
